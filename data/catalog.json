@@ -1,0 +1,552 @@
+{
+  "version": 3,
+  "platform": "filosofia-livre",
+  "units": [
+    {
+      "id": "introducao",
+      "title": "Introdução à Filosofia",
+      "kind": "discipline",
+      "objectives": [
+        "Distinguir uma lista de casos de um critério geral."
+      ]
+    },
+    {
+      "id": "eixo-introducao",
+      "title": "Definições",
+      "kind": "axis",
+      "parents": [
+        "introducao"
+      ]
+    },
+    {
+      "id": "virtude",
+      "title": "Um exemplo define a virtude?",
+      "kind": "topic",
+      "parents": [
+        "eixo-introducao"
+      ],
+      "objectives": [
+        "Distinguir uma lista de casos de um critério geral."
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "logica",
+      "title": "Lógica",
+      "kind": "discipline",
+      "objectives": [
+        "Construir um contraexemplo à forma de uma inferência."
+      ]
+    },
+    {
+      "id": "eixo-logica",
+      "title": "Inferência dedutiva",
+      "kind": "axis",
+      "parents": [
+        "logica"
+      ]
+    },
+    {
+      "id": "validade",
+      "title": "Uma conclusão verdadeira garante validade?",
+      "kind": "topic",
+      "parents": [
+        "eixo-logica"
+      ],
+      "objectives": [
+        "Construir um contraexemplo à forma de uma inferência."
+      ],
+      "prerequisites": [
+        "virtude"
+      ]
+    },
+    {
+      "id": "escrita",
+      "title": "Leitura e escrita filosófica",
+      "kind": "discipline",
+      "objectives": [
+        "Separar citação, paráfrase e inferência."
+      ]
+    },
+    {
+      "id": "eixo-escrita",
+      "title": "Reconstrução",
+      "kind": "axis",
+      "parents": [
+        "escrita"
+      ]
+    },
+    {
+      "id": "caridade",
+      "title": "Como discordar sem distorcer?",
+      "kind": "topic",
+      "parents": [
+        "eixo-escrita"
+      ],
+      "objectives": [
+        "Separar citação, paráfrase e inferência."
+      ],
+      "prerequisites": [
+        "validade"
+      ]
+    },
+    {
+      "id": "antiga",
+      "title": "Filosofia Antiga",
+      "kind": "discipline",
+      "objectives": [
+        "Contrastar atividade e satisfação de desejos."
+      ]
+    },
+    {
+      "id": "eixo-antiga",
+      "title": "Vida boa",
+      "kind": "axis",
+      "parents": [
+        "antiga"
+      ]
+    },
+    {
+      "id": "prazer",
+      "title": "A ausência de dor basta para a felicidade?",
+      "kind": "topic",
+      "parents": [
+        "eixo-antiga"
+      ],
+      "objectives": [
+        "Contrastar atividade e satisfação de desejos."
+      ],
+      "prerequisites": [
+        "caridade"
+      ]
+    },
+    {
+      "id": "china",
+      "title": "Pensamento chinês clássico",
+      "kind": "discipline",
+      "objectives": [
+        "Investigar a relação entre prática ritual e humanidade."
+      ]
+    },
+    {
+      "id": "eixo-china",
+      "title": "Práticas rituais",
+      "kind": "axis",
+      "parents": [
+        "china"
+      ]
+    },
+    {
+      "id": "rito",
+      "title": "O rito pode educar o desejo?",
+      "kind": "topic",
+      "parents": [
+        "eixo-china"
+      ],
+      "objectives": [
+        "Investigar a relação entre prática ritual e humanidade."
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "medieval",
+      "title": "Filosofia Medieval e da Religião",
+      "kind": "discipline",
+      "objectives": [
+        "Distinguir contingência e necessidade."
+      ]
+    },
+    {
+      "id": "eixo-medieval",
+      "title": "Fé e razão",
+      "kind": "axis",
+      "parents": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "necessidade",
+      "title": "Tudo que existe exige uma causa?",
+      "kind": "topic",
+      "parents": [
+        "eixo-medieval"
+      ],
+      "objectives": [
+        "Distinguir contingência e necessidade."
+      ],
+      "prerequisites": [
+        "validade"
+      ]
+    },
+    {
+      "id": "metafisica",
+      "title": "Metafísica e filosofias indianas",
+      "kind": "discipline",
+      "objectives": [
+        "Distinguir vacuidade e inexistência."
+      ]
+    },
+    {
+      "id": "eixo-metafisica",
+      "title": "Dependência",
+      "kind": "axis",
+      "parents": [
+        "metafisica"
+      ]
+    },
+    {
+      "id": "vazio",
+      "title": "Depender de condições exclui existir?",
+      "kind": "topic",
+      "parents": [
+        "eixo-metafisica"
+      ],
+      "objectives": [
+        "Distinguir vacuidade e inexistência."
+      ],
+      "prerequisites": [
+        "validade"
+      ]
+    },
+    {
+      "id": "moderna",
+      "title": "Filosofia Moderna",
+      "kind": "discipline",
+      "objectives": [
+        "Delimitar o alcance da dúvida metódica."
+      ]
+    },
+    {
+      "id": "eixo-moderna",
+      "title": "Conhecimento",
+      "kind": "axis",
+      "parents": [
+        "moderna"
+      ]
+    },
+    {
+      "id": "duvida",
+      "title": "Como distinguir o sonho da vigília?",
+      "kind": "topic",
+      "parents": [
+        "eixo-moderna"
+      ],
+      "objectives": [
+        "Delimitar o alcance da dúvida metódica."
+      ],
+      "prerequisites": [
+        "caridade"
+      ]
+    },
+    {
+      "id": "epistemologia",
+      "title": "Teoria do Conhecimento",
+      "kind": "discipline",
+      "objectives": [
+        "Reconhecer circularidade na defesa da indução."
+      ]
+    },
+    {
+      "id": "eixo-epistemologia",
+      "title": "Experiência",
+      "kind": "axis",
+      "parents": [
+        "epistemologia"
+      ]
+    },
+    {
+      "id": "inducao",
+      "title": "O passado justifica previsões?",
+      "kind": "topic",
+      "parents": [
+        "eixo-epistemologia"
+      ],
+      "objectives": [
+        "Reconhecer circularidade na defesa da indução."
+      ],
+      "prerequisites": [
+        "duvida"
+      ]
+    },
+    {
+      "id": "etica",
+      "title": "Ética",
+      "kind": "discipline",
+      "objectives": [
+        "Testar a universalização de uma máxima."
+      ]
+    },
+    {
+      "id": "eixo-etica",
+      "title": "Autonomia",
+      "kind": "axis",
+      "parents": [
+        "etica"
+      ]
+    },
+    {
+      "id": "maxima",
+      "title": "Posso prometer sem intenção de cumprir?",
+      "kind": "topic",
+      "parents": [
+        "eixo-etica"
+      ],
+      "objectives": [
+        "Testar a universalização de uma máxima."
+      ],
+      "prerequisites": [
+        "validade"
+      ]
+    },
+    {
+      "id": "politica",
+      "title": "Filosofia Política e pensamento afro-brasileiro",
+      "kind": "discipline",
+      "objectives": [
+        "Examinar a relação entre direito e condições materiais."
+      ]
+    },
+    {
+      "id": "eixo-politica",
+      "title": "Liberdade",
+      "kind": "axis",
+      "parents": [
+        "politica"
+      ]
+    },
+    {
+      "id": "abolicao",
+      "title": "A liberdade jurídica elimina a dominação?",
+      "kind": "topic",
+      "parents": [
+        "eixo-politica"
+      ],
+      "objectives": [
+        "Examinar a relação entre direito e condições materiais."
+      ],
+      "prerequisites": [
+        "caridade"
+      ]
+    },
+    {
+      "id": "ciencia",
+      "title": "Filosofia da Ciência",
+      "kind": "discipline",
+      "objectives": [
+        "Identificar hipóteses auxiliares."
+      ]
+    },
+    {
+      "id": "eixo-ciencia",
+      "title": "Explicação",
+      "kind": "axis",
+      "parents": [
+        "ciencia"
+      ]
+    },
+    {
+      "id": "refutacao",
+      "title": "Uma experiência derruba uma teoria?",
+      "kind": "topic",
+      "parents": [
+        "eixo-ciencia"
+      ],
+      "objectives": [
+        "Identificar hipóteses auxiliares."
+      ],
+      "prerequisites": [
+        "inducao"
+      ]
+    },
+    {
+      "id": "social",
+      "title": "Idealismo e crítica social",
+      "kind": "discipline",
+      "objectives": [
+        "Comparar objetivação e alienação."
+      ]
+    },
+    {
+      "id": "eixo-social",
+      "title": "Trabalho",
+      "kind": "axis",
+      "parents": [
+        "social"
+      ]
+    },
+    {
+      "id": "alienacao",
+      "title": "O produto pode dominar quem o fez?",
+      "kind": "topic",
+      "parents": [
+        "eixo-social"
+      ],
+      "objectives": [
+        "Comparar objetivação e alienação."
+      ],
+      "prerequisites": [
+        "abolicao"
+      ]
+    },
+    {
+      "id": "linguagem",
+      "title": "Filosofia da Linguagem e análise",
+      "kind": "discipline",
+      "objectives": [
+        "Distinguir sentido e referência."
+      ]
+    },
+    {
+      "id": "eixo-linguagem",
+      "title": "Significado",
+      "kind": "axis",
+      "parents": [
+        "linguagem"
+      ]
+    },
+    {
+      "id": "referencia",
+      "title": "Como uma identidade pode informar?",
+      "kind": "topic",
+      "parents": [
+        "eixo-linguagem"
+      ],
+      "objectives": [
+        "Distinguir sentido e referência."
+      ],
+      "prerequisites": [
+        "validade"
+      ]
+    },
+    {
+      "id": "fenomenologia",
+      "title": "Fenomenologia e existência",
+      "kind": "discipline",
+      "objectives": [
+        "Interpretar a noção de situação."
+      ]
+    },
+    {
+      "id": "eixo-fenomenologia",
+      "title": "Experiência vivida",
+      "kind": "axis",
+      "parents": [
+        "fenomenologia"
+      ]
+    },
+    {
+      "id": "situacao",
+      "title": "O que limita uma escolha livre?",
+      "kind": "topic",
+      "parents": [
+        "eixo-fenomenologia"
+      ],
+      "objectives": [
+        "Interpretar a noção de situação."
+      ],
+      "prerequisites": [
+        "alienacao"
+      ]
+    },
+    {
+      "id": "estetica",
+      "title": "Estética e pensamento japonês",
+      "kind": "discipline",
+      "objectives": [
+        "Analisar a relação entre iluminação e juízo estético."
+      ]
+    },
+    {
+      "id": "eixo-estetica",
+      "title": "Forma e percepção",
+      "kind": "axis",
+      "parents": [
+        "estetica"
+      ]
+    },
+    {
+      "id": "sombra",
+      "title": "A beleza pertence ao objeto?",
+      "kind": "topic",
+      "parents": [
+        "eixo-estetica"
+      ],
+      "objectives": [
+        "Analisar a relação entre iluminação e juízo estético."
+      ],
+      "prerequisites": []
+    },
+    {
+      "id": "pesquisa",
+      "title": "Seminário de pesquisa",
+      "kind": "discipline",
+      "objectives": [
+        "Elaborar um ensaio com objeção e réplica."
+      ]
+    },
+    {
+      "id": "eixo-pesquisa",
+      "title": "Autoria e testemunho",
+      "kind": "axis",
+      "parents": [
+        "pesquisa"
+      ]
+    },
+    {
+      "id": "traducao",
+      "title": "Quem responde pela interpretação de uma narrativa?",
+      "kind": "topic",
+      "parents": [
+        "eixo-pesquisa"
+      ],
+      "objectives": [
+        "Elaborar um ensaio com objeção e réplica."
+      ],
+      "prerequisites": [
+        "caridade"
+      ]
+    }
+  ],
+  "resources": [],
+  "paths": [
+    {
+      "id": "percurso",
+      "structure": "periods",
+      "groups": [
+        [
+          "introducao",
+          "logica",
+          "escrita"
+        ],
+        [
+          "antiga",
+          "china"
+        ],
+        [
+          "medieval",
+          "metafisica"
+        ],
+        [
+          "moderna",
+          "epistemologia"
+        ],
+        [
+          "etica",
+          "politica"
+        ],
+        [
+          "ciencia",
+          "social"
+        ],
+        [
+          "linguagem",
+          "fenomenologia"
+        ],
+        [
+          "estetica",
+          "pesquisa"
+        ]
+      ]
+    }
+  ]
+}

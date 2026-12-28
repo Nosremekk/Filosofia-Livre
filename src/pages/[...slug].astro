@@ -1,0 +1,131 @@
+---
+import { routes, view, site, topics } from "../content.ts";
+export function getStaticPaths() {
+  return ["", ...routes].map(slug=>({params:{slug:slug || undefined}}));
+}
+const route = Astro.params.slug ?? "";
+import roteiros from "../../data/roteiros.json";
+const v = view(route);
+const roteiro = v.topic && roteiros[v.topic.id as keyof typeof roteiros];
+const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
+---
+<!doctype html>
+<html lang={site.language}>
+  <head>
+      <meta charset="utf-8"/>
+      <meta name="viewport" content="width=device-width, initial-scale=1"/>
+      <meta name="description" content={site.description}/>
+      <meta name="referrer" content="no-referrer"/>
+      <link rel="stylesheet" href="/tokens.css"/>
+      <link rel="stylesheet" href="/site.css"/>
+      <title>{route ? v.title + " · " + site.name : site.name}</title>
+      {site.domain && <link rel="canonical" href={new URL(Astro.url.pathname,site.domain).href}/>}
+      <script is:inline defer src="/progress.js"></script>
+  </head>
+  <body>
+<div class="academy" style={{"--brand": site.accent}}>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header>
+    <a class="brand" href="/">{site.name}</a>
+    <nav aria-label="Principal"><a href="/disciplinas/">Disciplinas</a><a href="#progresso">Progresso</a></nav>
+  </header>
+  <main id="conteudo">
+    {route && <nav aria-label="Caminho">
+      <a href="/">Início</a>
+      {v.item && <a href="/disciplinas/">Disciplinas</a>}
+      {v.parents.map(d => <a href={"/disciplinas/"+d.id+"/"}>{d.title}</a>)}
+    </nav>}
+    <div class={route ? "heading" : "hero"}>
+      <div>
+        <div class="kicker">{site.area} · Proposta em revisão</div>
+        <h1>{v.title}</h1>
+        {!route && <p>{site.description}</p>}
+        {!route && <a class="cta" href="/disciplinas/">Explorar disciplinas →</a>}
+        {route && !v.item && <p>Escolha uma disciplina. A ordem sugerida é opcional.</p>}
+        {v.item?.objectives.map(o => <p>{o}</p>)}
+      </div>
+      {!route && <div class="folio">
+        <div class="kicker">Oficina de argumentos · 01</div>
+        <h2>Uma conclusão verdadeira garante validade?</h2>
+        <p>Todos os gatos são animais. Alguns animais são pretos. Logo, alguns gatos são pretos.</p>
+        <a href="/topicos/validade/">Testar o argumento →</a>
+      </div>}
+    </div>
+    {!v.item && <nav class="periodos" aria-label="Ir ao período">
+      {v.groups.map((_,i)=><a href={"#periodo-"+(i+1)}>{i+1}º período</a>)}
+    </nav>}
+    <div class="columns">
+      <div>
+        {!v.item && v.groups.map((group,i) =>
+          <section id={"periodo-"+(i+1)}>
+            <h2>{i+1}º período</h2>
+            {group.map(d => <div class="line">
+              <a href={"/disciplinas/"+d.id+"/"}>{d.title} →</a>
+            </div>)}
+          </section>)}
+        {v.item && !v.topic && !v.axes.length && <p>Esta disciplina ainda não tem eixos.</p>}
+        {periodo >= 0 && <p><a href={"/disciplinas/#periodo-"+(periodo+1)}>{periodo+1}º período</a> · Ementa e bibliografia em revisão</p>}
+        {roteiro && <section>
+          <h2>Contexto</h2><p>{roteiro.contexto}</p>
+          <h3>Argumento e objeção</h3><p>{roteiro.atividade}</p>
+          <h3>Bibliografia em pesquisa</h3><p>{roteiro.leitura}</p>
+          <small>Referência candidata. Edição, tradução, acesso e direitos ainda precisam de conferência.</small>
+        </section>}
+        {v.axes.map(({axis,entries}) =>
+          <section>
+            <h2>{axis.title}</h2>
+            {!entries.length && <p>Ainda não há tópicos neste eixo.</p>}
+            {entries.map(t => <div class="line">
+              <a href={"/topicos/"+t.id+"/"}>{t.title} →</a>
+              <label hidden><input type="checkbox" data-complete={t.id} aria-label={"Concluir "+t.title}/> Concluído</label>
+            </div>)}
+          </section>)}
+        {v.topic && <section>
+          <h2>Preparação recomendada</h2>
+          {!v.requires.length && <p>Você pode começar por aqui.</p>}
+          {v.requires.map(t=><p><a href={"/topicos/"+t.id+"/"}>{t.title}</a> · opcional</p>)}
+          <label hidden><input type="checkbox" data-complete={v.topic.id}/> Marcar como concluído</label>
+        </section>}
+        {v.topic && <section>
+          <h2>Fontes e materiais</h2>
+          {!v.materials.length && <p>Ainda não há material selecionado para este tópico.</p>}
+          {v.materials.map(({r,l}) => <article>
+            <h3>{r.title}</h3>
+            <small>{r.author} · {r.type} · {r.language ?? "Idioma não informado"}</small>
+            <p>{l.reason}</p>
+            {site.demo ? <p>Obra fictícia para demonstração. Sem indicação de estudo real.</p> :
+              <a href={r.url} rel="noreferrer">Consultar original gratuito ↗</a>}
+          </article>)}
+          <nav aria-label="Outros tópicos">
+            {v.prev && <a href={"/topicos/"+v.prev.id+"/"}>← {v.prev.title}</a>}
+            {v.next && <a href={"/topicos/"+v.next.id+"/"}>{v.next.title} →</a>}
+          </nav>
+        </section>}
+      </div>
+      <aside id="progresso">
+        <h2>Seu progresso</h2>
+        <p>As marcações ficam só neste navegador. O estudo é livre, sem conta ou sequência obrigatória.</p>
+        <noscript>Ative JavaScript para marcar tópicos. Todos os textos e links continuam disponíveis.</noscript>
+        <div id="progress" hidden data-platform={site.id} data-ids={topics.map(t=>t.id).join(" ")}>
+          <div role="status" id="count"></div>
+          <progress id="meter" aria-label="Progresso geral" value="0" max={Math.max(1,topics.length)}></progress>
+          <p role="alert" id="warning"></p>
+          <details><summary>Gerenciar marcações</summary>
+            <p>O arquivo pode revelar seus interesses. Importe apenas dados desta plataforma. A união preserva as marcações atuais.</p>
+            <div class="actions"><button id="download">Exportar JSON</button><button id="erase">Apagar</button></div>
+            <label for="upload">Importar JSON (até 1 MiB)</label>
+            <input id="upload" type="file" accept=".json,application/json" />
+            <p role="status" id="result"></p>
+            <div id="confirm" hidden class="actions"><button id="apply">Confirmar união</button><button id="cancel">Cancelar</button></div>
+          </details>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer>{site.name} · {site.license}
+    {!site.demo && <nav aria-label="Instituições">{site.links.map(link =>
+      <a href={link.url} rel="noreferrer">{link.label} ↗</a>)}</nav>}
+  </footer>
+</div>
+  </body>
+</html>

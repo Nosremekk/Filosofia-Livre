@@ -1,0 +1,130 @@
+import { Ajv2020 } from "ajv/dist/2020.js";
+import { default as formats } from "ajv-formats";
+import { z } from "zod";
+import schema from "../schemas/catalog-v3.schema.json" with { type: "json" };
+import source from "../data/catalog.json" with { type: "json" };
+import config from "../data/site.json" with { type: "json" };
+
+const ajv = new Ajv2020({ strict: false });
+formats(ajv);
+const conforms = ajv.compile(schema);
+const text = z.string().trim().min(1);
+const url = z.url({protocol: /^https$/}).refine(value => {
+  const parsed = new URL(value);
+  return !parsed.username && !parsed.password && parsed.hostname.includes(".")
+    && !/\s/.test(value) && ![...parsed.searchParams.keys()].some(key => /^(utm_|fbclid|gclid)/i.test(key));
+});
+const settings = z.strictObject({
+  name: text, id: text, description: text, area: text,
+  domain: url.refine(s => new URL(s).origin === s).nullable(),
+  language: z.string().regex(/^[a-z]{2,3}(-[a-zA-Z0-9]+)*$/),
+  accent: z.string().regex(/^#[\da-fA-F]{6}$/), types: z.array(text),
+  links: z.array(z.strictObject({label:text, url})), license: text, demo: z.boolean()
+});
+const unit = z.object({
+  id:text, title:text, kind:z.enum(["discipline","axis","topic"]),
+  parents:z.array(text).default([]), prerequisites:z.array(text).default([]),
+  objectives:z.array(text).default([])
+});
+const review = z.object({
+  decision:z.string().optional(), publication:z.string().optional(),
+  identification:z.string().optional(), catalogued:z.boolean().optional(),
+  availability:z.string().optional(), rights:z.string().optional(),
+  academic:z.string().optional(), pedagogy:z.string().optional(),
+  independent:z.string().optional(), scope:z.string().optional(),
+  accessibility:z.string().optional(), evidence:z.array(text).optional()
+});
+const resource = z.object({
+  id:text, title:text, author:text.nullable(), url, access:text, language:text.nullable(),
+  type:text, checked:text.nullable(), links:z.array(z.object({
+    unit:text, role:text, reason:text, review
+  }))
+});
+
+export const site = settings.parse(config);
+export type Unit = z.infer<typeof unit>;
+
+// Perfil local deliberadamente menor que o contrato de intercâmbio.
+export function validate(input: unknown) {
+  if (!conforms(input)) throw Error(ajv.errorsText(conforms.errors));
+  const data = z.object({
+    platform:z.literal(site.id), units:z.array(unit).min(1), resources:z.array(resource),
+    paths:z.array(z.object({structure:z.literal("periods"),groups:z.array(z.array(text))})).length(1)
+  }).parse(input);
+  const units = new Map(data.units.map(u => [u.id, u]));
+  if (units.size !== data.units.length || new Set(data.resources.map(r => r.id)).size !== data.resources.length)
+    throw Error("ID duplicado");
+  const done = new Set<string>(), pending = new Set<string>();
+  function visit(id:string) {
+    if (done.has(id)) return;
+    const u = units.get(id);
+    if (!u || u.kind !== "topic" || pending.has(id)) throw Error("Pré-requisito inválido ou circular: " + id);
+    pending.add(id);
+    u.prerequisites.forEach(visit);
+    pending.delete(id);
+    done.add(id);
+  }
+  const groups = data.paths[0].groups.flat();
+  if (groups.length !== new Set(groups).size ||
+      groups.some(id => units.get(id)?.kind !== "discipline")) throw Error("Período inválido");
+  for (const u of data.units) {
+    if (u.kind === "discipline") {
+      if (!groups.includes(u.id) || u.parents.length) throw Error("Disciplina fora da grade: " + u.id);
+    } else {
+      const expected = u.kind === "axis" ? "discipline" : "axis";
+      if (!u.parents.length || u.parents.some(key => units.get(key)?.kind !== expected))
+        throw Error("Pai inválido: " + u.id);
+    }
+    if (u.kind === "topic") visit(u.id);
+    else if (u.prerequisites.length) throw Error("Preparação local apenas para tópicos");
+  }
+  for (const r of data.resources) {
+    if (!site.demo && new URL(r.url).hostname === "example.org")
+      throw Error("Substitua as obras de demonstração");
+    if (!site.types.includes(r.type)) throw Error("Tipo não configurado: " + r.type);
+    const seen = new Set<string>();
+    for (const link of r.links) {
+      if (units.get(link.unit)?.kind !== "topic" || seen.has(link.unit))
+        throw Error("Vínculo inválido: " + r.id);
+      seen.add(link.unit);
+      const v = link.review;
+      const demo = site.demo && v.publication === "listed" && v.decision === "pending"
+        && new URL(r.url).hostname === "example.org" && link.role === "study";
+      if (demo) continue;
+      if (v.decision !== "approved" || v.publication !== "recommended" || !v.catalogued ||
+          v.identification !== "confirmed" || v.scope !== "full" || v.availability !== "available" ||
+          ![v.rights, v.academic, v.pedagogy, v.independent, v.accessibility].every(x=>x==="passed") ||
+          !v.evidence?.some(e => !/^(http\s*)?\d{3}$/i.test(e)) || !r.author || !r.checked ||
+          r.access !== "free" || link.role === "curriculum")
+        throw Error("Recurso sem aprovação pública: " + r.id);
+    }
+  }
+  if (!site.demo && site.links.some(l => new URL(l.url).hostname === "example.org"))
+    throw Error("Substitua os links de demonstração");
+  return data;
+}
+
+export const catalog = validate(source);
+export const disciplines = catalog.units.filter(u=>u.kind==="discipline");
+export const topics = catalog.units.filter(u=>u.kind==="topic");
+export const routes = ["disciplinas", ...disciplines.map(u=>"disciplinas/"+u.id), ...topics.map(u=>"topicos/"+u.id)];
+export function view(route:string) {
+  const [section, id] = route.split("/");
+  const item = catalog.units.find(u=>u.id===id);
+  const topic = section === "topicos" ? item : undefined;
+  const axes = catalog.units.filter(u=>u.kind==="axis");
+  const belongs = (t:Unit,d:Unit) => axes.some(a=>t.parents.includes(a.id) && a.parents.includes(d.id));
+  const parents = topic ? disciplines.filter(d=>belongs(topic,d)) : [];
+  const discipline = topic ? parents[0] : item;
+  const list = discipline ? topics.filter(t=>belongs(t,discipline)) : topics;
+  const index = list.findIndex(t=>t.id===id);
+  return {
+    title: item?.title ?? (route ? "Disciplinas" : site.name), item, topic, parents,
+    groups: catalog.paths[0].groups.map(g=>g.map(k=>disciplines.find(d=>d.id===k)!)),
+    axes: topic ? [] : axes.filter(a=>discipline && a.parents.includes(discipline.id))
+      .map(axis=>({axis, entries:list.filter(t=>t.parents.includes(axis.id))})),
+    requires: topics.filter(t=>topic?.prerequisites.includes(t.id)),
+    prev:list[index-1], next:list[index+1],
+    materials:catalog.resources.flatMap(r=>r.links.filter(l=>l.unit===id).map(l=>({r,l})))
+  };
+}

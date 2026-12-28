@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Projeção de catálogo v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "platform", "units", "resources", "paths"],
+  "properties": {
+    "version": {"const": 3},
+    "platform": {"$ref": "#/$defs/id"},
+    "units": {"type": "array", "items": {"$ref": "#/$defs/unit"}},
+    "resources": {"type": "array", "items": {"$ref": "#/$defs/resource"}},
+    "paths": {"type": "array", "items": {"$ref": "#/$defs/path"}}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "not": {"pattern": "[^a-z0-9-]"}},
+    "ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "text": {"type": "string", "pattern": "\\S"},
+    "nullable": {"oneOf": [{"$ref": "#/$defs/text"}, {"type": "null"}]},
+    "unit": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "title", "kind"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "title": {"$ref": "#/$defs/text"},
+        "kind": {"enum": ["area", "discipline", "axis", "topic", "subtopic"]},
+        "parents": {"$ref": "#/$defs/ids"},
+        "prerequisites": {"$ref": "#/$defs/ids"},
+        "elective": {"type": "boolean"},
+        "objectives": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+        "specific": {"type": "object"}
+      }
+    },
+    "path": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "groups", "structure"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "structure": {"enum": ["periods", "trail"]},
+        "groups": {
+          "type": "array", "minItems": 1,
+          "items": {"$ref": "#/$defs/ids", "minItems": 1}
+        },
+        "specific": {"type": "object"}
+      }
+    },
+    "resource": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "title", "author", "url", "language", "type", "checked", "access", "license", "rights", "links"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "title": {"$ref": "#/$defs/text"},
+        "author": {"$ref": "#/$defs/nullable"},
+        "url": {"type": "string", "pattern": "^https://"},
+        "language": {"type": ["string", "null"], "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"},
+        "type": {"$ref": "#/$defs/nullable"},
+        "checked": {"type": ["string", "null"], "format": "date"},
+        "access": {"enum": ["free", "registration", "partial", "paid", "institutional", "unavailable", "unknown"]},
+        "license": {"$ref": "#/$defs/nullable"},
+        "rights": {"$ref": "#/$defs/nullable"},
+        "links": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/link"}},
+        "specific": {"type": "object"}
+      }
+    },
+    "link": {
+      "type": "object", "additionalProperties": false,
+      "required": ["unit", "role", "review"],
+      "properties": {
+        "unit": {"$ref": "#/$defs/id"},
+        "role": {"enum": ["curriculum", "study", "essential"]},
+        "locator": {"$ref": "#/$defs/text"},
+        "reason": {"$ref": "#/$defs/text"},
+        "review": {"$ref": "#/$defs/review"},
+        "specific": {"type": "object"}
+      }
+    },
+    "assessment": {"enum": ["pending", "partial", "passed", "failed", "not-applicable"]},
+    "review": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "identification": {"enum": ["located", "confirmed", "unavailable"]},
+        "catalogued": {"type": "boolean"},
+        "pedagogy": {"$ref": "#/$defs/assessment"},
+        "academic": {"$ref": "#/$defs/assessment"},
+        "accessibility": {"$ref": "#/$defs/assessment"},
+        "rights": {"$ref": "#/$defs/assessment"},
+        "availability": {"enum": ["available", "unavailable", "untested"]},
+        "independent": {"$ref": "#/$defs/assessment"},
+        "scope": {"enum": ["description", "sample", "full"]},
+        "decision": {"enum": ["pending", "approved", "suspended", "rejected"]},
+        "publication": {"enum": ["hidden", "listed", "recommended"]},
+        "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}}
+      }
+    }
+  }
+}

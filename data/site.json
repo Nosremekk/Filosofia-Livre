@@ -1,0 +1,18 @@
+{
+  "name": "Filosofia Livre",
+  "id": "filosofia-livre",
+  "description": "Aprenda a ler argumentos, formular objeções e escrever ensaios. Uma formação aberta e gratuita em oito períodos, sem matrícula, diploma ou créditos acadêmicos.",
+  "area": "Filosofia",
+  "domain": null,
+  "language": "pt-BR",
+  "accent": "#733342",
+  "types": [
+    "Texto primário",
+    "Artigo",
+    "Livro",
+    "Verbete"
+  ],
+  "links": [],
+  "license": "Licenciamento em revisão",
+  "demo": false
+}

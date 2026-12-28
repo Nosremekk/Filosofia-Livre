@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+.astro/
+.next/
+__pycache__/
+*.tsbuildinfo
+.env
+.env.*
+.venv/
+next-env.d.ts

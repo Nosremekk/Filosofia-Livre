@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Instantâneo de progresso local v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "platform", "completed", "updatedAt"],
+  "properties": {
+    "version": {"const": 2},
+    "platform": {"$ref": "#/$defs/id"},
+    "completed": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "updatedAt": {"type": "string", "format": "date-time", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "not": {"pattern": "[^a-z0-9-]"}}
+  }
+}
