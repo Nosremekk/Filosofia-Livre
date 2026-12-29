@@ -1,0 +1,29 @@
+---
+import Layout from "../components/Layout.astro";
+import { trilhas } from "../pathways.ts";
+import { view } from "../content.ts";
+---
+<Layout title="Trilhas de estudo" description="Percursos temáticos entre disciplinas com objetivos de leitura e perguntas em sequência livre.">
+  <div slot="intro" class="heading">
+    <div class="kicker">Percursos alternativos</div>
+    <h1>Trilhas de estudo</h1>
+    <p>Escolha uma questão e atravesse disciplinas. A sequência é uma sugestão. Um tópico concluído conta em todas as trilhas que o incluem.</p>
+    <nav class="periodos" aria-label="Escolher trilha">
+      {trilhas.map(t => <a href={"#"+t.id}>{t.titulo}</a>)}
+    </nav>
+  </div>
+  {trilhas.map(t => <section id={t.id}>
+    <h2>{t.titulo}</h2>
+    <p>{t.objetivo}</p>
+    <ol class="sequence">
+      {t.sequencia.map(id => {
+        const etapa = view("topicos/"+id);
+        return <li>
+          <a href={"/topicos/"+id+"/"}>{etapa.title}</a><br/>
+          <small>{etapa.parents.map(p => p.title).join(" · ")}</small>
+        </li>
+      })}
+    </ol>
+    <a href="#conteudo">Escolher outra trilha ↑</a>
+  </section>)}
+</Layout>

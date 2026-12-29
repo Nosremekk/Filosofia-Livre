@@ -55,3 +55,10 @@ footer {padding:2rem 0;border-top:1px solid var(--cl-line)}
 .periodos { margin-bottom:var(--cl-s8); gap:.25rem 1rem }
 .periodos a { font-size:var(--cl-small) }
 section:target { border-color:var(--cl-focus); scroll-margin-top:1rem }
+.workshop { margin-top:1.5rem; padding:1.25rem; background:var(--cl-highlight); border-left:3px solid var(--brand) }
+.workshop h3 { margin:.5rem 0 }
+.sequence { padding-inline-start:1.5rem }
+.sequence li { padding:.5rem 0 }
+.sequence li::marker { color:var(--brand); font-weight:600 }
+.related { margin-top:var(--cl-s8) }
+.columns > * { min-width:0 }

@@ -25,7 +25,7 @@ O percurso de referência combina núcleo fundamental, oficinas metodológicas, 
 
 | Disciplina | Formação | Eixo | Problema | ID |
 |---|---|---|---|---|
-| Filosofia Medieval e da Religião | Histórica | Fé e razão | Tudo que existe exige uma causa? | `necessidade` |
+| Filosofia Medieval e da Religião | Histórica | Fé e razão | Se cada coisa pode faltar, todas podem faltar ao mesmo tempo? | `necessidade` |
 | Filosofia Medieval e da Religião | Histórica | Tempo e criação | Como medir um tempo que já passou? | `tempo` |
 | Metafísica e filosofias indianas | Sistemática | Dependência | Depender de condições exclui existir? | `vazio` |
 
@@ -78,3 +78,5 @@ O percurso de referência combina núcleo fundamental, oficinas metodológicas, 
 - **Autoridade e liberdade** — rito, hábito, abolição, obediência e diálogo. Entrega sugerida — distinguir consentimento e participação em duas instituições.
 - **Experiência e linguagem** — dúvida, perspectiva, referência, situação e sombra. Descrever um mesmo objeto de duas perspectivas e discutir o que se preserva.
 - **Autoria e história** — autoria, conquista, tradução e ensaio. Construir um argumento sobre a escolha de um marco histórico a partir de fontes em conflito.
+
+Os quatro exemplos acima ilustram combinações livres. A página `/trilhas/` oferece [16 percursos guiados](data/trilhas.json), com perguntas, disciplinas e acesso direto. Consulte também as [oficinas por período](data/oficinas.json) e o [parecer de coerência](docs/COERENCIA.md).

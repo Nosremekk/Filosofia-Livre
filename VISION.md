@@ -6,4 +6,4 @@ O projeto é independente, sem cadastro, publicidade comportamental, cobrança o
 
 ## Escolhas curriculares
 
-A proposta em oito períodos oferece um caminho de referência e quatro trilhas de leitura. Uma optativa pode ser a porta de entrada. O estudante pode avaliar a proposta pelas justificativas, pelas fontes e pelas lacunas registradas. A equipe distingue sua curadoria das estruturas oficiais usadas para investigação. A plataforma não concede equivalência a graduação reconhecida pelo MEC.
+A proposta em oito períodos oferece um caminho de referência e dezesseis trilhas de leitura. Uma optativa pode ser a porta de entrada. O estudante pode avaliar a proposta pelas justificativas, pelas fontes e pelas lacunas registradas. A equipe distingue sua curadoria das estruturas oficiais usadas para investigação. A plataforma não concede equivalência a graduação reconhecida pelo MEC.

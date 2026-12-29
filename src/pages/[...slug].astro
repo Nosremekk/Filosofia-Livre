@@ -1,5 +1,7 @@
 ---
-import { routes, view, site, topics } from "../content.ts";
+import Layout from "../components/Layout.astro";
+import { oficinas, trilhas } from "../pathways.ts";
+import { routes, view, site } from "../content.ts";
 export function getStaticPaths() {
   return ["", ...routes].map(slug=>({params:{slug:slug || undefined}}));
 }
@@ -10,27 +12,8 @@ const roteiro = v.topic && roteiros[v.topic.id];
 const plano = v.item && planos[v.item.id];
 const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
 ---
-<!doctype html>
-<html lang={site.language}>
-  <head>
-      <meta charset="utf-8"/>
-      <meta name="viewport" content="width=device-width, initial-scale=1"/>
-      <meta name="description" content={site.description}/>
-      <meta name="referrer" content="no-referrer"/>
-      <link rel="stylesheet" href="/tokens.css"/>
-      <link rel="stylesheet" href="/site.css"/>
-      <title>{route ? v.title + " · " + site.name : site.name}</title>
-      {site.domain && <link rel="canonical" href={new URL(Astro.url.pathname,site.domain).href}/>}
-      <script is:inline defer src="/progress.js"></script>
-  </head>
-  <body>
-<div class="academy" style={{"--brand": site.accent}}>
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-  <header>
-    <a class="brand" href="/">{site.name}</a>
-    <nav aria-label="Principal"><a href="/disciplinas/">Disciplinas</a><a href="#progresso">Progresso</a></nav>
-  </header>
-  <main id="conteudo">
+<Layout title={v.title} description={v.item?.objectives[0]}>
+  <Fragment slot="intro">
     {route && <nav aria-label="Caminho">
       <a href="/">Início</a>
       {v.item && <a href="/disciplinas/">Disciplinas</a>}
@@ -55,8 +38,7 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
     {!v.item && <nav class="periodos" aria-label="Ir ao período">
       {v.groups.map((_,i)=><a href={"#periodo-"+(i+1)}>{i+1}º período</a>)}
     </nav>}
-    <div class="columns">
-      <div>
+  </Fragment>
         {!v.item && v.groups.map((group,i) =>
           <section id={"periodo-"+(i+1)}>
             <h2>{i+1}º período</h2>
@@ -64,6 +46,13 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
               <a href={"/disciplinas/"+d.id+"/"}>{d.title} →</a>
               <small>{planos[d.id].formacao}</small>
             </div>)}
+            <div class="workshop">
+              <small>Oficina do período</small>
+              <h3>{oficinas[i].titulo}</h3>
+              <p>{oficinas[i].proposta}</p>
+              <p><strong>Revisão</strong> · {oficinas[i].criterio}</p>
+              <a href={"/topicos/"+oficinas[i].topico+"/"}>Abrir problema →</a>
+            </div>
           </section>)}
         {v.item && !v.topic && !v.axes.length && <p>Esta disciplina ainda não tem eixos.</p>}
         {plano && <section>
@@ -115,31 +104,8 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
             {v.next && <a href={"/topicos/"+v.next.id+"/"}>{v.next.title} →</a>}
           </nav>
         </section>}
-      </div>
-      <aside id="progresso">
-        <h2>Seu progresso</h2>
-        <p>As marcações ficam só neste navegador. O estudo é livre, sem conta ou sequência obrigatória.</p>
-        <noscript>Ative JavaScript para marcar tópicos. Todos os textos e links continuam disponíveis.</noscript>
-        <div id="progress" hidden data-platform={site.id} data-ids={topics.map(t=>t.id).join(" ")}>
-          <div role="status" id="count"></div>
-          <progress id="meter" aria-label="Progresso geral" value="0" max={Math.max(1,topics.length)}></progress>
-          <p role="alert" id="warning"></p>
-          <details><summary>Gerenciar marcações</summary>
-            <p>O arquivo pode revelar seus interesses. Importe apenas dados desta plataforma. A união preserva as marcações atuais.</p>
-            <div class="actions"><button id="download">Exportar JSON</button><button id="erase">Apagar</button></div>
-            <label for="upload">Importar JSON (até 1 MiB)</label>
-            <input id="upload" type="file" accept=".json,application/json" />
-            <p role="status" id="result"></p>
-            <div id="confirm" hidden class="actions"><button id="apply">Confirmar união</button><button id="cancel">Cancelar</button></div>
-          </details>
-        </div>
-      </aside>
-    </div>
-  </main>
-  <footer>{site.name} · {site.license}
-    {!site.demo && <nav aria-label="Instituições">{site.links.map(link =>
-      <a href={link.url} rel="noreferrer">{link.label} ↗</a>)}</nav>}
-  </footer>
-</div>
-  </body>
-</html>
+        {v.topic && <nav class="related" aria-label="Trilhas que incluem este tópico">
+          {trilhas.filter(t => t.sequencia.includes(v.topic!.id)).map(t =>
+            <a href={"/trilhas/#"+t.id}>Trilha · {t.titulo}</a>)}
+        </nav>}
+</Layout>

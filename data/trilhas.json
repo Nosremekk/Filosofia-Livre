@@ -1,0 +1,18 @@
+[
+  {"id":"antiga","titulo":"Filosofia Antiga","objetivo":"Contrastar três respostas sobre como aprendemos a julgar e agir.","sequencia":["virtude","formas","habito","prazer"]},
+  {"id":"medieval","titulo":"Filosofia Medieval","objetivo":"Explicar por que medir o tempo e demonstrar a necessidade exigem argumentos distintos.","sequencia":["validade","tempo","necessidade"]},
+  {"id":"moderna","titulo":"Filosofia Moderna","objetivo":"Distinguir a origem de uma ideia da justificação de uma crença.","sequencia":["duvida","ideias","inducao","maxima"]},
+  {"id":"contemporanea","titulo":"Filosofia Contemporânea","objetivo":"Contrastar dependência econômica, reconhecimento e liberdade situada.","sequencia":["reconhecimento","alienacao","situacao"]},
+  {"id":"etica","titulo":"Ética e formação","objetivo":"Examinar se a ação correta depende do caráter, da regra ou da situação.","sequencia":["rito","habito","maxima","dialogo"]},
+  {"id":"politica","titulo":"Política e direito","objetivo":"Testar uma defesa da obrigação de obedecer quando o acesso à justiça é desigual.","sequencia":["abolicao","obediencia","situacao"]},
+  {"id":"metafisica","titulo":"Metafísica","objetivo":"Distinguir dependência, necessidade e identidade sem pressupor uma única noção de essência.","sequencia":["formas","necessidade","vazio"]},
+  {"id":"conhecimento","titulo":"Epistemologia","objetivo":"Formular critérios de justificação diante de três tipos de dúvida.","sequencia":["duvida","ideias","inducao","perspectiva"]},
+  {"id":"logica","titulo":"Lógica e argumentação","objetivo":"Testar uma inferência e identificar uma premissa ausente em uma analogia.","sequencia":["validade","caridade","necessidade"]},
+  {"id":"ciencia","titulo":"Filosofia da Ciência","objetivo":"Explicar por que uma previsão frustrada não identifica sozinha a hipótese falsa.","sequencia":["validade","inducao","refutacao"]},
+  {"id":"linguagem","titulo":"Filosofia da Linguagem","objetivo":"Distinguir definição, referência e interpretação em um caso de tradução.","sequencia":["virtude","referencia","traducao"]},
+  {"id":"mente","titulo":"Filosofia da Mente","objetivo":"Comparar o acesso à própria experiência com a descrição da percepção de outro ser.","sequencia":["duvida","perspectiva","sombra"]},
+  {"id":"fenomenologia","titulo":"Fenomenologia e existência","objetivo":"Descrever limites do agir em primeira pessoa e contrastá-los com os de uma explicação externa.","sequencia":["perspectiva","alienacao","situacao"]},
+  {"id":"analitica","titulo":"Filosofia Analítica","objetivo":"Separar identidade de objeto, informação e consequência lógica.","sequencia":["validade","referencia","perspectiva"]},
+  {"id":"estetica","titulo":"Estética e tecnologia","objetivo":"Investigar se a iluminação artificial modifica o juízo ou o próprio objeto de apreciação.","sequencia":["perspectiva","sombra","dialogo"]},
+  {"id":"historia","titulo":"Filosofias africanas e latino-americanas","objetivo":"Avaliar como a escolha de quem narra e de quando começar altera uma história da filosofia.","sequencia":["autoria","conquista","traducao","ensaio"]}
+]
