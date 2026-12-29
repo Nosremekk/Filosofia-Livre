@@ -1,0 +1,24 @@
+---
+import Layout from "../components/Layout.astro";
+import { view } from "../content.ts";
+import { topicIds } from "../pathways.ts";
+import { roteiros } from "../study.ts";
+---
+<Layout title="Bibliografia por disciplina" description="Índice das leituras candidatas por tópico, em ordem de período.">
+  <div slot="intro" class="heading">
+    <div class="kicker">Fontes em investigação</div>
+    <h1>Bibliografia por disciplina</h1>
+    <p>Estas obras são candidatas. Ainda não identificamos edições aprovadas. Cada link leva à pergunta de estudo correspondente.</p>
+    <a href="/fontes/">Como avaliamos as fontes →</a>
+  </div>
+  {view("").groups.map((group, i) => <section>
+    <h2>{i+1}º período</h2>
+    {group.map(d => <article>
+      <h3><a href={"/disciplinas/"+d.id+"/"}>{d.title}</a></h3>
+      <ul>{topicIds(d.id).map(id => <li>
+        {roteiros[id].leitura}<br/>
+        <a href={"/topicos/"+id+"/"}>{view("topicos/"+id).title}</a>
+      </li>)}</ul>
+    </article>)}
+  </section>)}
+</Layout>

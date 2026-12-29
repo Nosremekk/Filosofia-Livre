@@ -1,0 +1,24 @@
+---
+import Layout from "../components/Layout.astro";
+import paginas from "../../data/institucional.json";
+
+export function getStaticPaths() {
+  return Object.entries(paginas).map(([pagina, info]) => ({params:{pagina}, props:info}));
+}
+const {titulo, resumo, secoes} = Astro.props;
+---
+<Layout title={titulo} description={resumo}>
+  <div slot="intro" class="heading">
+    <a href="/">Início</a>
+    <h1>{titulo}</h1>
+    <p>{resumo}</p>
+  </div>
+  {secoes.map(([heading, body]) => <section>
+    <h2>{heading}</h2>
+    <p>{body}</p>
+  </section>)}
+  <nav class="related" aria-label="Continuar os estudos">
+    <a href="/topicos/validade/">Oficina de validade →</a>
+    <a href="/bibliografia/">Bibliografia por disciplina →</a>
+  </nav>
+</Layout>

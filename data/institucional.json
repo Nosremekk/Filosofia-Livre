@@ -1,0 +1,53 @@
+{
+  "sobre": {
+    "titulo": "Sobre o Filosofia Livre",
+    "resumo": "Uma formação independente e gratuita para ler argumentos, comparar interpretações e defender uma posição própria.",
+    "secoes": [
+      ["Como começar", "Se é sua primeira visita, experimente a oficina de validade. Para um percurso mais longo, escolha uma disciplina ou uma trilha. Oito períodos organizam os problemas em uma ordem possível. Nenhuma marcação é exigida para avançar."],
+      ["Qual é o alcance da proposta?", "O projeto oferece estudo aberto e não exige conta, matrícula, pagamento ou certificado. Não concede diploma, créditos ou equivalência a uma graduação reconhecida pelo MEC. A proposta curricular é da equipe editorial."],
+      ["Créditos e direitos", "A base é o template Astro Acadêmico 0.1.0 do projeto Conhecimento Livre. As oficinas e perguntas são propostas editoriais do Filosofia Livre. A aplicação das licenças de código e documentação aguarda conferência de titularidade. Obras externas, edições, traduções e marcas conservam seus direitos próprios."]
+    ]
+  },
+  "metodologia": {
+    "titulo": "Como estudar",
+    "resumo": "Um roteiro para transformar uma pergunta em um argumento revisável.",
+    "secoes": [
+      ["1. Escreva uma primeira resposta", "Escolha uma pergunta. Formule sua resposta em uma frase e indique o sentido de uma palavra que possa gerar desacordo. Se usar uma passagem, anote edição, tradutor e seção."],
+      ["2. Reconstrua as razões", "Numere as premissas e a conclusão. Sublinhe a razão acrescentada por você para preencher uma lacuna. Separe as palavras da fonte da sua paráfrase."],
+      ["3. Procure uma objeção", "Tente conservar as razões e negar a conclusão. Em argumentos que exprimem probabilidade, avalie também a força da evidência. Compare sua tentativa com a resolução quando houver."],
+      ["4. Reescreva", "Uma resposta inicial declara uma posição. Uma resposta fundamentada explicita a passagem das razões à tese. Uma resposta crítica enfrenta a melhor objeção e diz o que a faria mudar. Guarde as duas versões e explique a diferença."],
+      ["Ao longo dos períodos", "As oficinas passam do fichamento à análise de passagens, comparação, parecer, projeto e ensaio. A marcação de conclusão é sua. Não há correção automática de textos ou avaliação por diploma."]
+    ]
+  },
+  "fontes": {
+    "titulo": "Fontes e curadoria",
+    "resumo": "Veja como distinguimos uma pista de leitura de um material recomendado.",
+    "secoes": [
+      ["Leitura candidata", "Os títulos nos roteiros indicam obras a localizar. Um título em português não identifica uma tradução específica. A lista atual não exige a compra de nenhum livro."],
+      ["O que conta como revisão?", "Verificamos primeiro autoria, edição, origem, tradutor e recorte. A avaliação deve registrar o que foi lido ou assistido, a relação com o exercício, a integridade, a acessibilidade, os direitos e o parecer independente. Uma página disponível não assegura a qualidade do material."],
+      ["Como se decide?", "A equipe distingue identificação, revisão, aprovação e publicação. Uma indicação pode ser suspensa ou rejeitada. Um texto primário, um comentário e uma obra de aprofundamento cumprem funções diferentes. A licença de uma obra antiga não determina os direitos de uma edição recente."],
+      ["O que está disponível?", "Os exercícios do projeto estão abertos. Até esta revisão, nenhuma edição ou videoaula externa recebeu aprovação. Confira as candidatas na bibliografia por disciplina."]
+    ]
+  },
+  "privacidade": {
+    "titulo": "Privacidade e progresso",
+    "resumo": "As marcações de estudo ficam no armazenamento local deste navegador, neste endereço.",
+    "secoes": [
+      ["O que fica salvo?", "Ao marcar um tópico, o site grava seu identificador na lista filosofia-livre:progresso:v1. Não há conta nem sincronização com um servidor. O laboratório não grava respostas. O site não usa anúncios, medição de audiência ou rastreadores de terceiros."],
+      ["Quem pode ver?", "Quem usa o mesmo perfil de navegador pode acessar as marcações. O arquivo JSON exportado contém a plataforma, a versão do formato, os tópicos concluídos e a data de exportação. Proteja o arquivo, pois ele revela interesses de estudo."],
+      ["Como transferir ou apagar?", "Em Progresso, abra Gerenciar marcações. Exporte antes de mudar de dispositivo, navegador ou domínio. A importação aceita até 1 MiB e oferece uma prévia antes de unir marcações. Apagar remove o progresso desta plataforma neste navegador após confirmação. Exclua cópias exportadas separadamente."],
+      ["Se o armazenamento falhar", "Sem acesso ao armazenamento, as novas marcações duram somente nesta página. Se o navegador bloquear a exclusão, use as configurações de dados do site. Sem JavaScript, os textos e links permanecem disponíveis."],
+      ["Acesso à rede", "O servidor de hospedagem pode registrar requisições, conforme sua política. Ao seguir um link externo, você passa a usar o serviço de destino. O site não carrega vídeos nem incorpora páginas externas automaticamente."]
+    ]
+  },
+  "limitacoes": {
+    "titulo": "Limitações desta versão",
+    "resumo": "O currículo está em revisão. Os roteiros têm níveis diferentes de desenvolvimento.",
+    "secoes": [
+      ["Fontes universitárias", "A comparação inicial utiliza informações fornecidas ao projeto. A leitura direta dos documentos oficiais ainda está pendente. As ementas são propostas editoriais sem chancela das universidades mencionadas na pesquisa."],
+      ["Profundidade das aulas", "Validade, necessidade e indução têm aulas piloto com exemplos, guias e resoluções em revisão. Os demais tópicos oferecem roteiros de trabalho. Uma pergunta isolada não esgota uma disciplina ou uma tradição."],
+      ["Edições, vídeos e comentários", "Os títulos servem para orientar a pesquisa. Faltam edições verificadas, contrapontos críticos e avaliação independente. Nenhuma obra externa está hospedada aqui."],
+      ["Testes e acessibilidade", "Os testes técnicos cobrem amostras de navegação e uso local. A experiência ainda precisa ser avaliada por estudantes e por pessoas que usam tecnologias assistivas. Não há declaração de conformidade integral."]
+    ]
+  }
+}

@@ -1,5 +1,6 @@
 ---
 import { site, topics } from "../content.ts";
+import paginas from "../../data/institucional.json";
 interface Props { title: string; description?: string }
 const { title, description = site.description } = Astro.props;
 ---
@@ -9,6 +10,7 @@ const { title, description = site.description } = Astro.props;
       <meta charset="utf-8"/>
       <meta name="viewport" content="width=device-width, initial-scale=1"/>
       <meta name="description" content={description}/>
+      {!site.domain && <meta name="robots" content="noindex, nofollow"/>}
       <meta name="referrer" content="no-referrer"/>
       <link rel="stylesheet" href="/tokens.css"/>
       <link rel="stylesheet" href="/site.css"/>
@@ -21,7 +23,7 @@ const { title, description = site.description } = Astro.props;
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header>
     <a class="brand" href="/">{site.name}</a>
-    <nav aria-label="Principal"><a href="/disciplinas/">Disciplinas</a><a href="/trilhas/">Trilhas</a><a href="/glossario/">Glossário</a><a href="#progresso">Progresso</a></nav>
+    <nav aria-label="Principal"><a href="/disciplinas/">Disciplinas</a><a href="/trilhas/">Trilhas</a><a href="/glossario/">Glossário</a><a href="/bibliografia/">Bibliografia</a><a href="#progresso">Progresso</a></nav>
   </header>
   <main id="conteudo">
     <slot name="intro" />
@@ -47,8 +49,12 @@ const { title, description = site.description } = Astro.props;
       </aside>
     </div>
   </main>
-  <footer>{site.name} · {site.license}
-    {!site.demo && <nav aria-label="Instituições">{site.links.map(link =>
+  <footer>
+    <nav aria-label="Projeto">
+      {Object.entries(paginas).map(([id, info]) => <a href={"/"+id+"/"}>{info.titulo}</a>)}
+    </nav>
+    <p>{site.name} · {site.license}</p>
+    {!site.demo && site.links.length > 0 && <nav aria-label="Instituições">{site.links.map(link =>
       <a href={link.url} rel="noreferrer">{link.label} ↗</a>)}</nav>}
   </footer>
 </div>

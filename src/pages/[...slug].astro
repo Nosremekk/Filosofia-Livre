@@ -28,6 +28,7 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
         <div class="kicker">{site.area} · Proposta em revisão</div>
         <h1>{v.title}</h1>
         {!route && <p>{site.description}</p>}
+        {!route && <p class="notice"><a href="/metodologia/">Como estudar</a> · <a href="/limitacoes/">O que está em revisão</a></p>}
         {!route && <a class="cta" href="/disciplinas/">Explorar disciplinas →</a>}
         {route && !v.item && <p>Escolha uma disciplina. A ordem sugerida é opcional. As categorias indicam o papel de cada disciplina na proposta.</p>}
         {v.item?.objectives.map(o => <p>{o}</p>)}

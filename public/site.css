@@ -68,3 +68,6 @@ fieldset p { margin-bottom:0 }
 .lesson { font:1.17rem/1.7 var(--cl-serif); max-width:58ch }
 .lesson p:first-child { font-weight:bold }
 .count { display:block; color:var(--cl-secondary); font-size:var(--cl-small) }
+.hero .notice { font-size:var(--cl-small) }
+footer nav a { display:inline-flex; align-items:center; min-height:var(--cl-target) }
+article li + li { margin-top:1rem }
