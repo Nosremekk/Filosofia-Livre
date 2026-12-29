@@ -1,3 +1,38 @@
+# Avaliação intermediária · Missões 003 a 008
+
+**O projeto não está pronto para lançamento.** A série avançou nas tarefas independentes, em ordem. Os aceites acadêmicos continuam abertos desde a Missão 003. Não houve publicação, release ou alteração de DNS.
+
+## Resultados por missão
+
+| Etapa e objetivo | Entrega verificada | Pendência e próxima decisão |
+|---|---|---|
+| 003 · verificar fontes | [Evidências](research/EVIDENCIAS_003.md), [matriz](UNIVERSITY_COMPARISON.md) e [26 fichas de triagem](research/EDICOES.md). 28 relações de leitura conferidas internamente. | O proxy recusou 50 consultas. Nenhum original foi recuperado. Obter arquivos oficiais e fichas editoriais. |
+| 004 · revisar progressão | [Parecer de coerência](COERENCIA.md), 16 trilhas e oito oficinas sobre os 28 tópicos. 17 testes e 52 páginas na etapa. | Conferir a hipótese curricular e aprofundar áreas representadas por um único caso. |
+| 005 · experimentar aulas | [Piloto](PILOTO.md) de três aulas, guias e resoluções, dez termos, laboratório local, [rubrica](../METHODOLOGY.md) e progresso por período e disciplina. 18 testes, 53 páginas e oito combinações do laboratório. | Faltam edições e revisão independente. Os demais 25 tópicos continuam roteiros. |
+| 006 · ampliar curadoria | [Cobertura](COBERTURA.md) de todas as disciplinas. As cinco indicações audiovisuais permanecem candidatas. | Não foi possível ampliar a seleção verificada. Nenhum texto, comentário, curso ou vídeo externo aprovado. |
+| 007 · testar a experiência | [Auditoria técnica e pedagógica](AUDITORIA.md), páginas institucionais, índice de leituras e verificador estático. | A avaliação foi interna e automatizada. Faltam especialistas, leitores reais e testes assistidos. |
+| 008 · preparar entrega | [Checklist e instruções de implantação e reversão](LANCAMENTO.md). Build local de avaliação, domínio nulo. | Revisão acadêmica e jurídica, avaliação do mantenedor e autorização específica antes de publicação. |
+
+## Escopo e validação
+
+Os oito períodos mantêm 21 disciplinas e 28 eixos. A aula piloto acrescenta orientação a uma atividade já existente em cada um dos três tópicos. Há 28 atividades de roteiro, oito oficinas e um laboratório. As respostas comentadas são propostas internas. O site não corrige redações. Não foi acrescentada busca.
+
+npm ci, npm run verify e npm audit concluídos. O conjunto mais recente passou em 20 testes. Conferidos 59 HTML e 1.261 links de navegação, sem transbordamento horizontal nas seis larguras e no zoom nativo de 200% no Chromium. Não há certificação de acessibilidade. O relatório técnico detalha amostra, privacidade, licenças e limitações. GPL v3 e CC BY-SA 4.0 continuam diretrizes sujeitas à revisão de titularidade.
+
+## Sincronização incremental
+
+Os seguintes commits foram confirmados em main no GitHub durante a execução.
+
+- [1d9c7e7](https://github.com/Nosremekk/Filosofia-Livre/commit/1d9c7e758d4dce15860a099398bcc1a3683005dd) · docs: separa evidência curricular de relato e revisa os 28 recortes de leitura
+- [1dd1637](https://github.com/Nosremekk/Filosofia-Livre/commit/1dd16379eaf7e31e5410e3e3e6b2863407767a2b) · feat: organiza 16 trilhas, integra oficinas aos oito períodos e delimita a questão de necessidade
+- [66d9e73](https://github.com/Nosremekk/Filosofia-Livre/commit/66d9e73c27b5553ff14ad6f45a8a6c7fc605948b) · feat: oferece piloto de argumentação, glossário e progresso por período e disciplina
+- [4a2441b](https://github.com/Nosremekk/Filosofia-Livre/commit/4a2441b66a4595ec4c7d0a7b3279af332f5d3984) · docs: avalia cobertura e prioridades de curadoria das 21 disciplinas
+- [fb8fa26](https://github.com/Nosremekk/Filosofia-Livre/commit/fb8fa2694a14bc8119ecc00bee1a7aeb2b0c7d0a) · feat: inclui páginas institucionais e bibliografia com auditoria da saída estática
+
+O commit de consolidação inclui este relatório e a lista de conferência. Consulte o histórico do arquivo para obter seu SHA.
+
+---
+
 # Missão 002 · relatório de validação e pendências
 
 **Situação em 29/12/2026 pelo relógio da instância** — implementação e testes concluídos para a proposta provisória. A pesquisa documental permanece incompleta. Nenhum site publicado.
