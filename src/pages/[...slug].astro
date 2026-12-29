@@ -97,7 +97,7 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
             {!entries.length && <p>Ainda não há tópicos neste eixo.</p>}
             {entries.map(t => <div class="line">
               <a href={"/topicos/"+t.id+"/"}>{t.title} →</a>
-              <label hidden><input type="checkbox" data-complete={t.id} aria-label={"Concluir "+t.title}/> Concluído</label>
+              <label hidden><input type="checkbox" data-complete={t.id} aria-label={"Concluído — "+t.title}/> Concluído</label>
             </div>)}
           </section>)}
         {plano && <section>
@@ -122,11 +122,18 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
             {site.demo ? <p>Obra fictícia para demonstração. Sem indicação de estudo real.</p> :
               <a href={r.url} rel="noreferrer">Consultar original gratuito ↗</a>}
           </article>)}
-          <nav aria-label="Outros tópicos">
-            {v.prev && <a href={"/topicos/"+v.prev.id+"/"}>← {v.prev.title}</a>}
-            {v.next && <a href={"/topicos/"+v.next.id+"/"}>{v.next.title} →</a>}
-          </nav>
         </section>}
+        {v.topic && <nav class="steps" aria-label="Sequência sugerida dos oito períodos">
+          {[v.prev, v.next].map((step, index) => {
+            if (!step) return null;
+            const parent = view("topicos/" + step.id).parents[0];
+            const number = v.groups.findIndex(group => group.includes(parent)) + 1;
+            return <a href={"/topicos/"+step.id+"/"} rel={index ? "next" : "prev"}>
+              <small>{index ? "Próximo →" : "← Anterior"} · {number}º período · {parent.title}</small>
+              {step.title}
+            </a>
+          })}
+        </nav>}
         {v.topic && <nav class="related" aria-label="Trilhas que incluem este tópico">
           {trilhas.filter(t => t.sequencia.includes(v.topic!.id)).map(t =>
             <a href={"/trilhas/#"+t.id}>Trilha · {t.titulo}</a>)}

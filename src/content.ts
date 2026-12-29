@@ -108,23 +108,31 @@ export const catalog = validate(source);
 export const disciplines = catalog.units.filter(u=>u.kind==="discipline");
 export const topics = catalog.units.filter(u=>u.kind==="topic");
 export const routes = ["disciplinas", ...disciplines.map(u=>"disciplinas/"+u.id), ...topics.map(u=>"topicos/"+u.id)];
+const groups = catalog.paths[0].groups.map(group =>
+  group.map(id => disciplines.find(d => d.id === id)!));
+const axes = catalog.units.filter(u => u.kind === "axis");
+const sections = new Map(disciplines.map(d => [
+  d.id,
+  axes.filter(axis => axis.parents.includes(d.id))
+    .map(axis => ({axis, entries: topics.filter(t => t.parents.includes(axis.id))}))
+]));
+
+// A primeira ocorrência curricular define a posição de um tópico compartilhado.
+const itinerary = [...new Set(groups.flatMap(group => group.flatMap(d =>
+  sections.get(d.id)!.flatMap(a => a.entries))))];
+
 export function view(route:string) {
   const [section, id] = route.split("/");
   const item = catalog.units.find(u=>u.id===id);
   const topic = section === "topicos" ? item : undefined;
-  const axes = catalog.units.filter(u=>u.kind==="axis");
-  const belongs = (t:Unit,d:Unit) => axes.some(a=>t.parents.includes(a.id) && a.parents.includes(d.id));
-  const parents = topic ? disciplines.filter(d=>belongs(topic,d)) : [];
-  const discipline = topic ? parents[0] : item;
-  const list = discipline ? topics.filter(t=>belongs(t,discipline)) : topics;
-  const index = list.findIndex(t=>t.id===id);
+  const parents = topic ? groups.flat().filter(d =>
+    sections.get(d.id)!.some(a => a.entries.includes(topic))) : [];
+  const index = topic ? itinerary.indexOf(topic) : -1;
   return {
     title: item?.title ?? (route ? "Disciplinas" : site.name), item, topic, parents,
-    groups: catalog.paths[0].groups.map(g=>g.map(k=>disciplines.find(d=>d.id===k)!)),
-    axes: topic ? [] : axes.filter(a=>discipline && a.parents.includes(discipline.id))
-      .map(axis=>({axis, entries:list.filter(t=>t.parents.includes(axis.id))})),
+    groups, axes: sections.get(id) ?? [],
     requires: topics.filter(t=>topic?.prerequisites.includes(t.id)),
-    prev:list[index-1], next:list[index+1],
+    prev: itinerary[index-1], next: topic ? itinerary[index+1] : undefined,
     materials:catalog.resources.flatMap(r=>r.links.filter(l=>l.unit===id).map(l=>({r,l})))
   };
 }

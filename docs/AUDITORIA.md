@@ -10,8 +10,8 @@ Para um teste futuro, pedir a voluntários que encontrem uma disciplina, expliqu
 
 ## Engenharia e integridade
 
-- Node 24.22.3, npm 11.19.1. npm ci instalou 197 pacotes. npm run verify completou 20 testes sem falhas ou omissões, validação de 77 unidades, verificações locais com Zod, TypeScript e build de 59 páginas.
-- O servidor estático local respondeu nas 59 rotas. Foram conferidos 1.261 links de navegação e seus fragmentos. O verificador reproduzível `python3 tools/check_static.py` também confere arquivos locais referenciados, IDs, título principal, canonical, robots e sitemap. Requer Python 3.10 ou superior apenas no desenvolvimento.
+- Node 24.22.3, npm 11.19.1. npm ci instalou 197 pacotes. npm run verify completou 21 testes sem falhas ou omissões, validação de 77 unidades, verificações locais com Zod, TypeScript e build de 59 páginas.
+- O servidor estático local respondeu nas 59 rotas. Foram conferidos 1.301 links de navegação e seus fragmentos. O verificador reproduzível `python3 tools/check_static.py` também confere arquivos locais referenciados, IDs, título principal, canonical, robots e sitemap. Requer Python 3.10 ou superior apenas no desenvolvimento.
 - Em cópia temporária sem publicação, o domínio reservado https://estudo.invalid gerou 59 entradas absolutas e os respectivos canônicos. O build do checkout continua sem domínio, com sitemap sem URLs, meta noindex e robots restritivo.
 - Conclusão de tópico, recarga, totais por disciplina e período, download, exclusão, cancelamento e confirmação de importação passaram. Ao simular armazenamento bloqueado houve aviso e atualização apenas na página. As oito combinações do laboratório produziram os estados esperados.
 - npm audit não apontou vulnerabilidades conhecidas no instante da consulta. O lockfile contém dependências com licenças distintas, entre elas MIT, Apache, LGPL, MPL e BSD, incluindo pacotes opcionais de plataforma. A inspeção de metadados não certifica compatibilidade jurídica nem substitui a identificação de componentes efetivamente redistribuídos.
@@ -20,7 +20,17 @@ Para um teste futuro, pedir a voluntários que encontrem uma disciplina, expliqu
 
 As 59 páginas foram testadas em Chromium nas larguras de 320, 375, 390, 768, 1024 e 1440 px, e em perfil com zoom nativo de 200% (janela de 1440 px, largura útil de 720 px). Não foi observado transbordamento horizontal. A árvore de acessibilidade expôs navegações Principal e Projeto, conteúdo principal e medidor de progresso com nome. Houve um h1 por página. Tab e Enter ativaram o salto para o conteúdo. Sem JavaScript foi possível abrir uma resolução, consultar a atividade em papel e percorrer o seminário até o tópico de tradução.
 
-Faltam leitura de tela assistida, navegação integral por teclado, avaliações de contraste em estados interativos, dispositivos físicos e outros motores. Os testes automatizados não medem carga cognitiva nem garantem conformidade WCAG.
+### Continuidade dos estudos
+
+A primeira inspeção identificou 15 tópicos sem vizinho na própria disciplina. A sequência agora segue a ordem dos períodos, das disciplinas e dos eixos, indicando a disciplina e o período de destino. Uma passagem completa em 320 px sem JavaScript visitou os 28 tópicos exatamente uma vez, de virtude a ensaio, e conferiu cada link de retorno. Os atalhos das trilhas continuam disponíveis.
+
+Na amostra de teclado, Tab, Enter e Espaço permitiram acessar o laboratório, construir um contraexemplo, abrir a resolução, registrar progresso, passar de validade a caridade e chegar ao segundo período em prazer. O retorno a caridade também funcionou. O nome acessível da caixa de conclusão passou a incluir o texto visível “Concluído” junto ao título do tópico.
+
+### Verificação automatizada e limites
+
+Em Chromium, axe-core 4.14.1 executado localmente nas 59 páginas com os painéis de detalhes abertos não registrou violações nas regras selecionadas (WCAG 2.0, 2.1 e 2.2, níveis A e AA disponíveis e boas práticas). O ensaio não incorpora a ferramenta ao site. Em seis controles amostrados, o contraste mínimo do texto foi de 8,00 para 1 nos estados normal, sob o ponteiro e com foco. O contorno de foco apresentou pelo menos 7,32 para 1 contra o fundo adjacente. Foram amostrados o botão de entrada, o link da oficina, o primeiro link da navegação principal e os controles de gerenciar, exportar e apagar.
+
+Continuam pendentes o teste assistido com leitor de tela, a avaliação integral dos fluxos, dispositivos físicos e outros motores. A análise automatizada não mede compreensão, não substitui pessoas com deficiência e não certifica conformidade WCAG.
 
 ## Privacidade e segurança
 

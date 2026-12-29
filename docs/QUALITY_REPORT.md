@@ -17,7 +17,7 @@
 
 Os oito períodos mantêm 21 disciplinas e 28 eixos. A aula piloto acrescenta orientação a uma atividade já existente em cada um dos três tópicos. Há 28 atividades de roteiro, oito oficinas e um laboratório. As respostas comentadas são propostas internas. O site não corrige redações. Não foi acrescentada busca.
 
-npm ci, npm run verify e npm audit concluídos. O conjunto mais recente passou em 20 testes. Conferidos 59 HTML e 1.261 links de navegação, sem transbordamento horizontal nas seis larguras e no zoom nativo de 200% no Chromium. Não há certificação de acessibilidade. O relatório técnico detalha amostra, privacidade, licenças e limitações. GPL v3 e CC BY-SA 4.0 continuam diretrizes sujeitas à revisão de titularidade.
+npm ci, npm run verify e npm audit concluídos. O conjunto mais recente passou em 21 testes. Conferidos 59 HTML e 1.301 links de navegação, sem transbordamento horizontal nas seis larguras e no zoom nativo de 200% no Chromium. Não há certificação de acessibilidade. O relatório técnico detalha amostra, privacidade, licenças e limitações. GPL v3 e CC BY-SA 4.0 continuam diretrizes sujeitas à revisão de titularidade.
 
 ## Sincronização incremental
 

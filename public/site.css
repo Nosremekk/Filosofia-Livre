@@ -71,3 +71,6 @@ fieldset p { margin-bottom:0 }
 .hero .notice { font-size:var(--cl-small) }
 footer nav a { display:inline-flex; align-items:center; min-height:var(--cl-target) }
 article li + li { margin-top:1rem }
+.steps { margin-top:var(--cl-s8); align-items:stretch; gap:1rem }
+.steps a { flex:1 1 15rem; padding:1rem; border:1px solid var(--cl-line); background:var(--cl-surface) }
+.steps small { display:block; margin-bottom:.5rem }

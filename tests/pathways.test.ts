@@ -23,3 +23,17 @@ test("o piloto oferece guia, resposta e revisão sem promover uma fonte", async 
     for (const key of aula.termos) assert.ok(view("topicos/" + termos[key][3]).topic);
   }
 });
+
+test("a navegação linear visita cada tópico uma vez e atravessa os períodos", () => {
+  const {groups} = view("");
+  const sequence = [...new Set(groups.flatMap(group => group.flatMap(d => topicIds(d.id))))];
+  assert.equal(sequence.length, topics.length);
+  for (const [index, id] of sequence.entries()) {
+    const page = view("topicos/" + id);
+    assert.equal(page.prev?.id, sequence[index - 1]);
+    assert.equal(page.next?.id, sequence[index + 1]);
+  }
+  assert.equal(view("topicos/validade").next?.id, "caridade");
+  assert.equal(view("topicos/caridade").next?.id, "prazer");
+  assert.equal(view("topicos/ensaio").next, undefined);
+});
