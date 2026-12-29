@@ -38,3 +38,7 @@ Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes
 ## Pesquisa complementar
 
 A [lista de consultas](research/CONSULTAS.md) registra os alvos 34–44. Buscar na Brasiliana e nos repositórios a tradição textual da carta de Gama. Confrontar o recorte de lógica com as entradas indicadas de Stanford e da Internet Encyclopedia of Philosophy. Consultar SciELO e PhilPapers para identificar divergências interpretativas e retornar ao periódico ou editora de origem. Conferir edição, acesso e direitos individualmente nos acervos digitais. Os dois alvos de enciclopédia tampouco foram recuperados. Nenhuma das buscas fornece, por si, uma leitura recomendada.
+
+## Triagem de recortes · Missão 003
+
+A [revisão por obra e registro de direitos](research/EDICOES.md) distingue hipóteses de leitura, passagens que precisam de ampliação e dados de edição ausentes. O parecer é interno. Nenhuma promoção a catalogado ou aprovado.

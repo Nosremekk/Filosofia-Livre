@@ -51,3 +51,7 @@ Philosophy BA (Hons) como alvo. O resumo associa fundamentos de metafísica, ét
 | University of Toronto | Canadá | 33 | Distinguir requisitos por tipo de programa. |
 
 São pontos de partida, alguns apenas portais gerais. Sem documento recuperado, nenhuma das 21 áreas ou características curriculares dessas nove instituições pode ser classificada. Sorbonne, Humboldt e Edinburgh ficaram fora do recorte seletivo desta rodada.
+
+## Nova verificação · Missão 003
+
+Na rodada de 29/12/2026, 50 tentativas de consulta foram interrompidas pelo proxy antes da entrega de conteúdo. A [trilha de evidências](research/EVIDENCIAS_003.md) registra o alcance e as novas instituições. Para USP, Unicamp, UFMG, UFRJ, Harvard, Oxford e Cambridge não houve suporte para converter as hipóteses em regras confirmadas. Os títulos descritivos na lista de consultas são rótulos de pesquisa. Permanecem desconhecidos os títulos formais, datas de publicação, páginas, versões e vigência dos documentos não recuperados.

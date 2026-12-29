@@ -1,11 +1,17 @@
-# Comparação provisória de áreas
+# Comparação curricular · Missão 003
 
-Fonte indireta única para esta matriz — levantamento do mantenedor transcrito criticamente nas [fichas](CURRICULAR_RESEARCH.md). **O** indica obrigatoriedade expressamente relatada, **I** integração, **M** menção sem regra de oferta identificada e **?** informação insuficiente. Reservamos **E** para optativa e **A** para aprofundamento quando houver evidência específica. Nenhuma classificação foi confirmada diretamente. Uma interrogação nunca prova ausência. As instituições apenas triadas têm todas as células indeterminadas.
+## Resultado documental
+
+Para as 21 áreas abaixo, a classificação **oficial** continua indeterminada em todas as instituições. Nenhum documento chegou ao ambiente. A tabela seguinte registra pistas do mantenedor, separadas dos resultados confirmados. As siglas O (obrigatória), E (optativa), I (integrada) e A (aprofundamento) ficam reservadas para regras verificadas por modalidade e versão. Uma menção (M) orienta a busca. O sinal ? registra classificação indeterminada.
+
+## Matriz de pistas indiretas
+
+A [descrição recebida](CURRICULAR_RESEARCH.md) fala em requisito fixo para Lógica I na UFRJ, pesquisa articulada à escrita na Unicamp e cursos combinados em Oxford. Classificamos esses quatro indícios como menções enquanto não houver leitura direta. Isso evita usar um relatório de segunda mão como prova de obrigatoriedade ou integração.
 
 | Área | USP | Unicamp | UFMG | UFRJ | Harvard | Oxford | Cambridge |
 |---|---|---|---|---|---|---|---|
 | Introdução | M | ? | ? | ? | M | ? | ? |
-| Lógica | M | ? | ? | O | M | ? | M |
+| Lógica | M | ? | ? | M | M | ? | M |
 | Antiga | M | ? | ? | ? | ? | ? | M |
 | Medieval | M | ? | ? | ? | ? | ? | ? |
 | Moderna | M | ? | ? | ? | ? | ? | M |
@@ -21,10 +27,10 @@ Fonte indireta única para esta matriz — levantamento do mantenedor transcrito
 | Religião | ? | ? | ? | ? | ? | ? | ? |
 | Direito | ? | ? | ? | ? | ? | ? | ? |
 | Educação | ? | ? | ? | ? | ? | ? | ? |
-| Metodologia de pesquisa | ? | I | ? | ? | ? | ? | ? |
-| Escrita | ? | I | ? | ? | ? | ? | ? |
+| Metodologia de pesquisa | ? | M | ? | ? | ? | ? | ? |
+| Escrita | ? | M | ? | ? | ? | ? | ? |
 | Línguas clássicas | ? | ? | ? | ? | ? | ? | ? |
-| Interdisciplinaridade | ? | ? | ? | ? | ? | I | ? |
+| Interdisciplinaridade | ? | ? | ? | ? | ? | M | ? |
 
 “Significado” foi agrupado em linguagem e “teoria do conhecimento” em epistemologia como aproximações analíticas. História em Harvard não foi desmembrada em períodos. A menção de estudos clássicos em Oxford não estabelece exigência de grego ou latim.
 
