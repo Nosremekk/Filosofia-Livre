@@ -1,3 +1,4 @@
+import "./lessons.ts";
 import "./pathways.ts";
 import "./study.ts";
 import { catalog } from "./content.ts";

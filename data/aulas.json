@@ -1,0 +1,44 @@
+{
+  "validade": {
+    "titulo": "Um mundo com dois animais",
+    "pergunta": "Se a conclusão descreve algo que você já viu, por que ainda examinar o raciocínio?",
+    "desenvolvimento": [
+      "Imagine que você viu um gato preto ontem. Isso basta para aceitar que há gatos pretos. Agora cubra essa lembrança e leia apenas as razões do exercício. Elas obrigam você a aceitar a mesma conclusão?",
+      "A primeira premissa inclui todos os gatos entre os animais. A segunda exige pelo menos um animal preto. Nada exige que a testemunha da segunda frase esteja entre os gatos. O argumento precisa funcionar inclusive em situações que nunca ocorreram, desde que respeitem suas premissas.",
+      "Um contraexemplo à validade conserva todas as premissas e torna falsa a conclusão. Um exemplo em que tudo dá certo mostra compatibilidade. Para estabelecer validade seria preciso excluir cada caso em que só a conclusão falha."
+    ],
+    "guia": "Ao localizar Analíticos anteriores I.1, procure o que pertence ao ponto de partida e o que decorre dele. Anote como a edição traduz a relação de necessidade. O exercício de conjuntos é uma reconstrução didática contemporânea.",
+    "resolucao": "Considere um gato branco e um cão preto como únicos animais. O gato é animal e existe um animal preto. Nenhum gato é preto. Esse caso satisfaz as razões e nega a conclusão, logo a inferência falha. Um mundo sem nenhum animal preto seria uma resposta inadequada, pois perderia a segunda premissa.",
+    "limite": "Este teste decide a forma dada. Ele não refuta a existência de gatos pretos no mundo real. Para obter uma inferência válida, experimente substituir a segunda razão por duas afirmações, que todos os animais são pretos e que existe pelo menos um gato.",
+    "revisao": "Escreva uma frase para cada premissa e outra para a conclusão. Indique qual animal torna cada frase verdadeira ou falsa.",
+    "termos": ["premissa", "validade", "contraexemplo"]
+  },
+  "necessidade": {
+    "titulo": "A escala de plantão",
+    "pergunta": "Se cada pessoa da equipe pode folgar, o serviço pode ficar sem ninguém?",
+    "desenvolvimento": [
+      "A biblioteca tem duas responsáveis, Lia e Eva. A regra exige ao menos uma por turno. Há uma escala permitida em que Lia folga e outra em que Eva folga. Para cada pessoa podemos indicar uma possibilidade de ausência.",
+      "Agora procure uma única escala em que as duas folguem. A regra a proíbe. Na primeira tarefa, podíamos mudar de escala ao mudar de pessoa. Na segunda, precisamos conservar uma possibilidade comum. A mudança na ordem das expressões altera o que conta como prova.",
+      "Uma objeção diria que as folgas podem ser escolhidas independentemente. Nesse caso a regra de cobertura já teria sido abandonada. É preciso justificar a possibilidade de combinar as ausências antes de usá-la."
+    ],
+    "guia": "Na terceira via da Suma, identifique os trechos que tratam do que pode deixar de ser e os que tratam de uma situação conjunta. Compare as expressões temporais e modais. Anote se a tradução permite mais de uma reconstrução.",
+    "resolucao": "Registre os pares possíveis de presença. Com Lia apenas, Eva pode faltar. Com Eva apenas, Lia pode faltar. Com ambas, o serviço também funciona. Não há par permitido sem presença. A conclusão conjunta não se segue da possibilidade individual sozinha.",
+    "limite": "A escala é um modelo lógico finito. Uma regra de plantão não é uma lei sobre a existência das coisas. O exercício não resolve a interpretação histórica nem decide a tese teológica.",
+    "revisao": "Apresente a premissa adicional que permitiria reunir as ausências. Diga por que aceitá-la exigiria outra razão.",
+    "termos": ["escopo", "necessidade", "contraexemplo"]
+  },
+  "inducao": {
+    "titulo": "O relógio que nunca atrasou",
+    "pergunta": "Cem manhãs de pontualidade justificam confiar no alarme amanhã?",
+    "desenvolvimento": [
+      "Uma estudante relata cem toques às sete horas. Seu colega conclui que o aparelho tocará amanhã. A descrição das manhãs passadas é compatível com uma bateria que falha esta noite. A previsão acrescenta informação ao registro.",
+      "O colega responde que aparelhos com esse histórico costumam continuar funcionando. A defesa usa uma regularidade de segunda ordem. Se a questão era por que projetar regularidades passadas para o futuro, a resposta já usa o procedimento que se propunha justificar.",
+      "Há uma objeção prática. Não precisamos de certeza para pôr o alarme. Essa réplica muda a questão com proveito. Quanto risco aceitamos e que evidência adicional tornaria prudente confiar no aparelho?"
+    ],
+    "guia": "Na seção IV da Investigação, diferencie descrição de casos passados e inferência sobre um caso novo. Antes de atribuir ao autor uma solução pelo hábito, localize e compare a seção V. Verifique que papel é explicativo e qual seria justificativo.",
+    "resolucao": "A frase 'a indução funcionou até aqui, portanto seguirá funcionando' passa do desempenho observado ao desempenho futuro. Ela pode persuadir quem já aceita esse tipo de passagem, mas não oferece uma justificativa independente a quem o questiona. Inspecionar a bateria melhora a previsão local sem resolver por si o problema geral.",
+    "limite": "Falhar como demonstração dedutiva deixa em aberto a força probabilística da previsão. Uma crítica à circularidade de uma defesa não elimina toda possibilidade de justificar expectativas.",
+    "revisao": "Defenda a decisão de usar um segundo alarme. Separe o risco de falha, o custo de se atrasar e o grau de confiança nas observações.",
+    "termos": ["inducao", "circularidade", "validade"]
+  }
+}

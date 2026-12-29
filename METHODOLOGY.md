@@ -22,3 +22,16 @@ Critérios de autoavaliação — uma leitora consegue localizar a passagem, rec
 | 8 | Projeto, ensaio, réplica e nota de revisão | Delimita contribuição própria e explicita o que a faria falhar. |
 
 Antes de usar uma passagem, confira obra, livro ou seção, edição e tradutor. Registre termos cuja tradução decide uma interpretação. Quando houver duas versões, compare a função do termo no argumento. No estudo individual, deixe um intervalo entre a primeira versão e a réplica. Refaça o argumento na voz de um crítico e indique a passagem que impede a leitura mais fácil.
+
+## Rubrica de escrita · revisão pelo estudante
+
+Aplique os critérios em duas leituras separadas. Na primeira, sublinhe o que de fato está no texto. Na segunda, escreva uma revisão. Não há nota ou correção automática.
+
+| Produção | Em construção | Adequada ao objetivo | Para avançar |
+|---|---|---|---|
+| Resposta curta | Expressa preferência. | Defende uma tese com razão pertinente. | Explicita quando a razão seria insuficiente. |
+| Análise de passagem | Resume o assunto. | Localiza uma distinção e explica sua função. | Compara outra tradução e justifica uma escolha. |
+| Reconstrução | Enumera frases sem indicar dependência. | Liga premissas e conclusão e sinaliza pressupostos. | Testa um contraexemplo e delimita o resultado. |
+| Comparação | Justapõe autores. | Aplica uma pergunta comum sem apagar diferenças. | Mostra onde o critério de comparação falha. |
+| Ensaio | Repete uma posição. | Responde à objeção mais forte que consegue formular. | Indica o que a resposta concede ao crítico. |
+| Projeto | Nomeia uma área ampla. | Delimita questão, fontes e procedimento. | Define evidência que mudaria a hipótese e plano de revisão. |

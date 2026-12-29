@@ -1,4 +1,7 @@
 ---
+import Count from "../components/Count.astro";
+import Laboratorio from "../components/Laboratorio.astro";
+import { aulas, termos } from "../lessons.ts";
 import Layout from "../components/Layout.astro";
 import { oficinas, trilhas } from "../pathways.ts";
 import { routes, view, site } from "../content.ts";
@@ -8,6 +11,7 @@ export function getStaticPaths() {
 const route = Astro.params.slug ?? "";
 import { planos, roteiros } from "../study.ts";
 const v = view(route);
+const aula = v.topic && aulas[v.topic.id];
 const roteiro = v.topic && roteiros[v.topic.id];
 const plano = v.item && planos[v.item.id];
 const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
@@ -42,9 +46,10 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
         {!v.item && v.groups.map((group,i) =>
           <section id={"periodo-"+(i+1)}>
             <h2>{i+1}º período</h2>
+            <Count disciplines={group.map(d => d.id)}/>
             {group.map(d => <div class="line">
               <a href={"/disciplinas/"+d.id+"/"}>{d.title} →</a>
-              <small>{planos[d.id].formacao}</small>
+              <div><small>{planos[d.id].formacao}</small><Count disciplines={[d.id]}/></div>
             </div>)}
             <div class="workshop">
               <small>Oficina do período</small>
@@ -57,6 +62,7 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
         {v.item && !v.topic && !v.axes.length && <p>Esta disciplina ainda não tem eixos.</p>}
         {plano && <section>
           <p><a href={"/disciplinas/#periodo-"+(periodo+1)}>{periodo+1}º período</a> · {plano.formacao}</p>
+          <Count disciplines={[v.item!.id]}/>
           <h2>Ementa editorial provisória</h2>
           <p>{plano.ementa}</p>
           <h3>Por que estudar?</h3>
@@ -64,7 +70,23 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
         </section>}
         {roteiro && <section>
           <h2>Contexto</h2><p>{roteiro.contexto}</p>
+          {aula && <>
+            <div class="kicker">Aula piloto · Em revisão</div>
+            <h2>{aula.titulo}</h2>
+            <div class="lesson"><p>{aula.pergunta}</p>{aula.desenvolvimento.map(p => <p>{p}</p>)}</div>
+            <nav aria-label="Conceitos da aula">{aula.termos.map(id =>
+              <a href={"/glossario/#"+id}>{termos[id][0]}</a>)}</nav>
+          </>}
           <h3>Argumento e objeção</h3><p>{roteiro.atividade}</p>
+          {v.topic?.id === "validade" && <Laboratorio/>}
+          {aula && <>
+            <details>
+              <summary>Consultar uma resolução comentada</summary>
+              <p>{aula.resolucao}</p><p><strong>Alcance da resposta</strong> · {aula.limite}</p>
+            </details>
+            <h3>Revise seu argumento</h3><p>{aula.revisao}</p>
+            <h3>Guia de leitura</h3><p>{aula.guia}</p>
+          </>}
           <h3>Bibliografia em pesquisa</h3><p>{roteiro.leitura}</p>
           <small>Referência candidata. Edição, tradução, acesso e direitos ainda precisam de conferência.</small>
         </section>}

@@ -1,0 +1,28 @@
+<div class="workshop">
+  <h3>Laboratório de contraexemplos</h3>
+  <p>Há três animais, dois gatos e um cão. Todos são animais por construção. Escolha quais são pretos e tente manter a segunda premissa verdadeira e a conclusão falsa.</p>
+  <noscript>No papel, liste oito combinações de cores. Para cada uma, verifique se há um animal preto e se há um gato preto. Compare com a resolução.</noscript>
+  <fieldset hidden id="animais">
+    <legend>Quais são pretos?</legend>
+    <label><input type="checkbox" /> Gato A</label>
+    <label><input type="checkbox" /> Gato B</label>
+    <label><input type="checkbox" /> Cão</label>
+    <p role="status" aria-live="polite" aria-atomic="true"></p>
+  </fieldset>
+</div>
+<script>
+  const campo = document.querySelector<HTMLFieldSetElement>("#animais")!;
+  const [a,b,cao] = campo.querySelectorAll("input");
+  function conferir() {
+    const gato = a.checked || b.checked;
+    const animal = gato || cao.checked;
+    campo.querySelector("p")!.textContent = !animal
+      ? "A segunda premissa e a conclusão são falsas. Falta um animal preto."
+      : gato
+        ? "A segunda premissa e a conclusão são verdadeiras. Este caso não decide a validade."
+        : "Contraexemplo encontrado. O cão torna a segunda premissa verdadeira e nenhum gato é preto. A conclusão é falsa.";
+  }
+  campo.addEventListener("change", conferir);
+  campo.hidden = false;
+  conferir();
+</script>

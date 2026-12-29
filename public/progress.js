@@ -7,6 +7,9 @@ window.addEventListener("load", () => {
   const key = platform + ":progresso:v1";
   const known = new Set(panel.dataset.ids.split(" ").filter(Boolean));
   const controls = [...document.querySelectorAll("[data-complete]")];
+  const scopes = [...document.querySelectorAll("[data-scope]")].map(element => ({
+    element, topics: element.dataset.scope.split(" ").filter(Boolean)
+  }));
   const valid = id => typeof id === "string" && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(id);
   let temporary = false;
   let memory = new Set();
@@ -32,6 +35,11 @@ window.addEventListener("load", () => {
     const count = [...known].filter(id => ids.has(id)).length;
     get("count").textContent = count + " de " + known.size + " tópicos concluídos";
     get("meter").value = count;
+    for (const {element, topics} of scopes) {
+      const n = topics.filter(id => ids.has(id)).length;
+      element.textContent = n + " de " + topics.length + " tópicos concluídos";
+      element.hidden = false;
+    }
     for (const input of controls) input.checked = ids.has(input.dataset.complete);
   }
   function save(ids) {

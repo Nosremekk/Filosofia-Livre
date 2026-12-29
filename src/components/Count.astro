@@ -1,0 +1,6 @@
+---
+import { topicIds } from "../pathways.ts";
+interface Props { disciplines: string[] }
+const ids = [...new Set(Astro.props.disciplines.flatMap(topicIds))];
+---
+<span hidden class="count" data-scope={ids.join(" ")}></span>

@@ -14,3 +14,12 @@ test("trilhas remetem aos mesmos tópicos da grade e incluem todas as áreas", (
   assert.deepEqual(new Set(ids), new Set(topics.map(t => t.id)));
   for (const id of ids) assert.ok(view("topicos/" + id).parents.length);
 });
+
+test("o piloto oferece guia, resposta e revisão sem promover uma fonte", async () => {
+  const { aulas, termos } = await import("../src/lessons.ts");
+  for (const id of ["validade", "necessidade", "inducao"]) {
+    const aula = aulas[id];
+    assert.ok(aula.guia && aula.resolucao && aula.limite && aula.revisao);
+    for (const key of aula.termos) assert.ok(view("topicos/" + termos[key][3]).topic);
+  }
+});

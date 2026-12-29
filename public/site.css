@@ -62,3 +62,9 @@ section:target { border-color:var(--cl-focus); scroll-margin-top:1rem }
 .sequence li::marker { color:var(--brand); font-weight:600 }
 .related { margin-top:var(--cl-s8) }
 .columns > * { min-width:0 }
+fieldset { margin:1rem 0 0; padding:1rem; border:1px solid var(--cl-border); min-inline-size:0 }
+fieldset label { display:flex; align-items:center; gap:.4rem }
+fieldset p { margin-bottom:0 }
+.lesson { font:1.17rem/1.7 var(--cl-serif); max-width:58ch }
+.lesson p:first-child { font-weight:bold }
+.count { display:block; color:var(--cl-secondary); font-size:var(--cl-small) }
