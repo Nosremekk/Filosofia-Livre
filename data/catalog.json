@@ -505,6 +505,280 @@
       "prerequisites": [
         "caridade"
       ]
+    },
+    {
+      "id": "mente",
+      "title": "Filosofia da Mente",
+      "kind": "discipline",
+      "objectives": [
+        "Distinguir a explicação de uma capacidade do relato de uma experiência."
+      ]
+    },
+    {
+      "id": "direito",
+      "title": "Filosofia do Direito",
+      "kind": "discipline",
+      "objectives": [
+        "Analisar a distância entre validade de uma lei e dever de obediência."
+      ]
+    },
+    {
+      "id": "educacao",
+      "title": "Filosofia da Educação",
+      "kind": "discipline",
+      "objectives": [
+        "Avaliar como relações de autoridade afetam a produção de conhecimento."
+      ]
+    },
+    {
+      "id": "historiografia",
+      "title": "Filosofias africanas e latino-americanas",
+      "kind": "discipline",
+      "objectives": [
+        "Investigar quem define a autoria e o ponto de partida de uma história da filosofia."
+      ]
+    },
+    {
+      "id": "eixo-formas",
+      "title": "Mudança e conhecimento",
+      "kind": "axis",
+      "parents": [
+        "antiga"
+      ]
+    },
+    {
+      "id": "formas",
+      "title": "Aprender é recordar?",
+      "kind": "topic",
+      "parents": [
+        "eixo-formas"
+      ],
+      "objectives": [
+        "Testar a passagem da comparação sensível à ideia de igualdade."
+      ],
+      "prerequisites": [
+        "virtude"
+      ]
+    },
+    {
+      "id": "eixo-habito",
+      "title": "Caráter e ação",
+      "kind": "axis",
+      "parents": [
+        "antiga"
+      ]
+    },
+    {
+      "id": "habito",
+      "title": "É possível tornar-se justo antes de agir com justiça?",
+      "kind": "topic",
+      "parents": [
+        "eixo-habito"
+      ],
+      "objectives": [
+        "Resolver uma aparente circularidade distinguindo ato e disposição."
+      ],
+      "prerequisites": [
+        "rito"
+      ]
+    },
+    {
+      "id": "eixo-tempo",
+      "title": "Tempo e criação",
+      "kind": "axis",
+      "parents": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "tempo",
+      "title": "Como medir um tempo que já passou?",
+      "kind": "topic",
+      "parents": [
+        "eixo-tempo"
+      ],
+      "objectives": [
+        "Reconstruir o papel da memória na duração."
+      ],
+      "prerequisites": [
+        "caridade"
+      ]
+    },
+    {
+      "id": "eixo-experiencia",
+      "title": "Ideias e experiência",
+      "kind": "axis",
+      "parents": [
+        "moderna"
+      ]
+    },
+    {
+      "id": "ideias",
+      "title": "O assentimento universal provaria ideias inatas?",
+      "kind": "topic",
+      "parents": [
+        "eixo-experiencia"
+      ],
+      "objectives": [
+        "Distinguir uma disposição de um conteúdo consciente."
+      ],
+      "prerequisites": [
+        "duvida"
+      ]
+    },
+    {
+      "id": "eixo-mente",
+      "title": "Experiência subjetiva",
+      "kind": "axis",
+      "parents": [
+        "mente"
+      ]
+    },
+    {
+      "id": "perspectiva",
+      "title": "Uma descrição física esgota o ponto de vista de um ser vivo?",
+      "kind": "topic",
+      "parents": [
+        "eixo-mente"
+      ],
+      "objectives": [
+        "Distinguir limite de imaginação e impossibilidade de explicação."
+      ],
+      "prerequisites": [
+        "duvida"
+      ]
+    },
+    {
+      "id": "eixo-direito",
+      "title": "Autoridade e justiça",
+      "kind": "axis",
+      "parents": [
+        "direito"
+      ]
+    },
+    {
+      "id": "obediencia",
+      "title": "Uma lei injusta obriga?",
+      "kind": "topic",
+      "parents": [
+        "eixo-direito"
+      ],
+      "objectives": [
+        "Comparar reciprocidade, consentimento e resistência."
+      ],
+      "prerequisites": [
+        "abolicao"
+      ]
+    },
+    {
+      "id": "eixo-reconhecimento",
+      "title": "Idealismo alemão",
+      "kind": "axis",
+      "parents": [
+        "social"
+      ]
+    },
+    {
+      "id": "reconhecimento",
+      "title": "O reconhecimento pode ser unilateral?",
+      "kind": "topic",
+      "parents": [
+        "eixo-reconhecimento"
+      ],
+      "objectives": [
+        "Distinguir dependência material de reconhecimento recíproco."
+      ],
+      "prerequisites": [
+        "abolicao"
+      ]
+    },
+    {
+      "id": "eixo-educacao",
+      "title": "Diálogo e autoridade",
+      "kind": "axis",
+      "parents": [
+        "educacao"
+      ]
+    },
+    {
+      "id": "dialogo",
+      "title": "Ensinar exige transferir conhecimento?",
+      "kind": "topic",
+      "parents": [
+        "eixo-educacao"
+      ],
+      "objectives": [
+        "Avaliar o que muda quando o estudante formula o problema."
+      ],
+      "prerequisites": [
+        "caridade"
+      ]
+    },
+    {
+      "id": "eixo-autoria",
+      "title": "Crítica da etnofilosofia",
+      "kind": "axis",
+      "parents": [
+        "historiografia"
+      ]
+    },
+    {
+      "id": "autoria",
+      "title": "Quem pode falar por uma tradição?",
+      "kind": "topic",
+      "parents": [
+        "eixo-autoria"
+      ],
+      "objectives": [
+        "Distinguir atribuição coletiva de autoria argumentativa."
+      ],
+      "prerequisites": [
+        "caridade"
+      ]
+    },
+    {
+      "id": "eixo-modernidade",
+      "title": "Colonialidade e periodização",
+      "kind": "axis",
+      "parents": [
+        "historiografia"
+      ]
+    },
+    {
+      "id": "conquista",
+      "title": "O que muda ao narrar a modernidade a partir de 1492?",
+      "kind": "topic",
+      "parents": [
+        "eixo-modernidade"
+      ],
+      "objectives": [
+        "Comparar duas periodizações e explicitar os critérios de cada uma."
+      ],
+      "prerequisites": [
+        "autoria"
+      ]
+    },
+    {
+      "id": "eixo-ensaio",
+      "title": "Trabalho final",
+      "kind": "axis",
+      "parents": [
+        "pesquisa"
+      ]
+    },
+    {
+      "id": "ensaio",
+      "title": "Que evidência faria você revisar a tese?",
+      "kind": "topic",
+      "parents": [
+        "eixo-ensaio"
+      ],
+      "objectives": [
+        "Defender um argumento próprio com fontes e limites explícitos."
+      ],
+      "prerequisites": [
+        "traducao"
+      ]
     }
   ],
   "resources": [],
@@ -528,19 +802,23 @@
         ],
         [
           "moderna",
-          "epistemologia"
+          "epistemologia",
+          "mente"
         ],
         [
           "etica",
-          "politica"
+          "politica",
+          "direito"
         ],
         [
           "ciencia",
-          "social"
+          "social",
+          "educacao"
         ],
         [
           "linguagem",
-          "fenomenologia"
+          "fenomenologia",
+          "historiografia"
         ],
         [
           "estetica",

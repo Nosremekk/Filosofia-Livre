@@ -4,9 +4,10 @@ export function getStaticPaths() {
   return ["", ...routes].map(slug=>({params:{slug:slug || undefined}}));
 }
 const route = Astro.params.slug ?? "";
-import roteiros from "../../data/roteiros.json";
+import { planos, roteiros } from "../study.ts";
 const v = view(route);
-const roteiro = v.topic && roteiros[v.topic.id as keyof typeof roteiros];
+const roteiro = v.topic && roteiros[v.topic.id];
+const plano = v.item && planos[v.item.id];
 const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
 ---
 <!doctype html>
@@ -41,7 +42,7 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
         <h1>{v.title}</h1>
         {!route && <p>{site.description}</p>}
         {!route && <a class="cta" href="/disciplinas/">Explorar disciplinas →</a>}
-        {route && !v.item && <p>Escolha uma disciplina. A ordem sugerida é opcional.</p>}
+        {route && !v.item && <p>Escolha uma disciplina. A ordem sugerida é opcional. As categorias indicam o papel de cada disciplina na proposta.</p>}
         {v.item?.objectives.map(o => <p>{o}</p>)}
       </div>
       {!route && <div class="folio">
@@ -61,10 +62,17 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
             <h2>{i+1}º período</h2>
             {group.map(d => <div class="line">
               <a href={"/disciplinas/"+d.id+"/"}>{d.title} →</a>
+              <small>{planos[d.id].formacao}</small>
             </div>)}
           </section>)}
         {v.item && !v.topic && !v.axes.length && <p>Esta disciplina ainda não tem eixos.</p>}
-        {periodo >= 0 && <p><a href={"/disciplinas/#periodo-"+(periodo+1)}>{periodo+1}º período</a> · Ementa e bibliografia em revisão</p>}
+        {plano && <section>
+          <p><a href={"/disciplinas/#periodo-"+(periodo+1)}>{periodo+1}º período</a> · {plano.formacao}</p>
+          <h2>Ementa editorial provisória</h2>
+          <p>{plano.ementa}</p>
+          <h3>Por que estudar?</h3>
+          <p>{plano.justificativa}</p>
+        </section>}
         {roteiro && <section>
           <h2>Contexto</h2><p>{roteiro.contexto}</p>
           <h3>Argumento e objeção</h3><p>{roteiro.atividade}</p>
@@ -80,10 +88,16 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
               <label hidden><input type="checkbox" data-complete={t.id} aria-label={"Concluir "+t.title}/> Concluído</label>
             </div>)}
           </section>)}
+        {plano && <section>
+          <h2>Bibliografia em pesquisa</h2>
+          <p>Textos primários candidatos. A seleção básica e complementar aguarda revisão.</p>
+          <ul>{v.axes.flatMap(a => a.entries).map(t =>
+            <li><a href={"/topicos/"+t.id+"/"}>{roteiros[t.id].leitura}</a></li>)}</ul>
+        </section>}
         {v.topic && <section>
           <h2>Preparação recomendada</h2>
           {!v.requires.length && <p>Você pode começar por aqui.</p>}
-          {v.requires.map(t=><p><a href={"/topicos/"+t.id+"/"}>{t.title}</a> · opcional</p>)}
+          {v.requires.map(t=><p><a href={"/topicos/"+t.id+"/"}>{t.title}</a> · opcional<br/>{roteiro?.preparacao[t.id]}</p>)}
           <label hidden><input type="checkbox" data-complete={v.topic.id}/> Marcar como concluído</label>
         </section>}
         {v.topic && <section>

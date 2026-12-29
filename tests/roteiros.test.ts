@@ -12,3 +12,28 @@ test("oito períodos com roteiro para cada tópico", () => {
     for (const field of [item.contexto, item.atividade, item.leitura]) assert.ok(field.trim());
   }
 });
+
+import planos from "../data/planos.json" with { type: "json" };
+import { validateStudy } from "../src/study.ts";
+import { view } from "../src/content.ts";
+
+test("IDs da primeira versão continuam acessíveis para o progresso salvo", () => {
+  const ids = "virtude validade caridade prazer rito necessidade vazio duvida inducao maxima abolicao refutacao alienacao referencia situacao sombra traducao";
+  for (const id of ids.split(" ")) assert.equal(view("topicos/" + id).topic?.id, id);
+});
+
+test("todo eixo tem tópico e toda disciplina tem eixo", () => {
+  for (const id of catalog.paths[0].groups.flat()) {
+    const { axes } = view("disciplinas/" + id);
+    assert.ok(axes.length && axes.every(a => a.entries.length));
+  }
+});
+
+test("rejeita plano órfão, justificativa ausente e leitura vazia", () => {
+  assert.throws(() => validateStudy({...planos, extra: planos.logica}, roteiros), /planos/);
+  const semMotivo = structuredClone(roteiros);
+  semMotivo.validade.preparacao = {virtude: "  "};
+  assert.throws(() => validateStudy(planos, semMotivo));
+  assert.throws(() => validateStudy(planos, {...roteiros, validade: {...roteiros.validade, preparacao: {}}}), /validade/);
+  assert.throws(() => validateStudy(planos, {...roteiros, rito: {...roteiros.rito, leitura: ""}}));
+});

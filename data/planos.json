@@ -1,0 +1,128 @@
+{
+  "introducao": {
+    "formacao": "Fundamental",
+    "ementa": "Exemplos, critérios e definições no diálogo socrático. Reconstrução de uma resposta e teste por caso limite.",
+    "justificativa": "A análise de definições fornece um método comum à ética e à interpretação de textos.",
+    "referencial": "USP"
+  },
+  "logica": {
+    "formacao": "Fundamental",
+    "ementa": "Premissa, conclusão e validade dedutiva. Diagramas de classes e construção de contramodelos.",
+    "justificativa": "Testar inferências ajuda tanto a avaliar demonstrações matemáticas quanto a revisar ensaios.",
+    "referencial": "UFRJ, Harvard"
+  },
+  "escrita": {
+    "formacao": "Metodológica",
+    "ementa": "Citação, paráfrase, premissas implícitas e argumento por analogia. Revisão da leitura após uma objeção.",
+    "justificativa": "A filologia e a redação exigem separar a voz de uma fonte da interpretação proposta.",
+    "referencial": "Unicamp"
+  },
+  "antiga": {
+    "formacao": "Histórica",
+    "ementa": "Formas, aprendizagem, formação do caráter e prazer. Comparação entre diálogo, tratado e carta.",
+    "justificativa": "A variação de gênero literário permite confrontar explicações antigas da aprendizagem e da vida boa.",
+    "referencial": "USP, Cambridge"
+  },
+  "china": {
+    "formacao": "Histórica",
+    "ementa": "Rito, humanidade e educação pelo exemplo nos Analectos. Comparação de traduções de conceitos relacionais.",
+    "justificativa": "Ler práticas rituais junto à história da educação questiona a redução da ética à escolha individual.",
+    "referencial": "Missão 002 §5.3"
+  },
+  "medieval": {
+    "formacao": "Histórica",
+    "ementa": "Tempo e memória na passagem da Antiguidade ao medievo. Causalidade, contingência e demonstração na escolástica.",
+    "justificativa": "O encontro entre teologia e lógica exige distinguir convicção religiosa e validade de uma inferência.",
+    "referencial": "USP, Missão 002 §5.2"
+  },
+  "metafisica": {
+    "formacao": "Sistemática",
+    "ementa": "Dependência, essência e vacuidade na tradição Madhyamaka. Reconstrução de uma objeção sobre causalidade.",
+    "justificativa": "A leitura de uma controvérsia budista mostra como a tradução altera a formulação de problemas ontológicos.",
+    "referencial": "Harvard, Missão 002 §5.3"
+  },
+  "moderna": {
+    "formacao": "Histórica",
+    "ementa": "Dúvida, inatismo e experiência. Comparação entre o projeto de fundamentação e a investigação da origem das ideias.",
+    "justificativa": "Distinguir gênese psicológica e justificação prepara a análise do conhecimento.",
+    "referencial": "USP, Cambridge"
+  },
+  "epistemologia": {
+    "formacao": "Sistemática",
+    "ementa": "Experiência, expectativa e circularidade na inferência indutiva. Reconstrução da defesa da uniformidade.",
+    "justificativa": "Explicar previsões aproxima a análise da crença do método das ciências naturais.",
+    "referencial": "Harvard, USP"
+  },
+  "mente": {
+    "formacao": "Optativa",
+    "ementa": "Consciência, primeira pessoa e explicação objetiva. Experimento mental sobre percepção não humana.",
+    "justificativa": "O intervalo entre explicar um mecanismo e descrever a experiência interessa à neurociência e à metafísica.",
+    "referencial": "Cambridge"
+  },
+  "etica": {
+    "formacao": "Sistemática",
+    "ementa": "Dever, intenção e universalização de máximas. Análise de uma promessa enganosa em circunstâncias variáveis.",
+    "justificativa": "Comparar consistência e consequência fundamenta a avaliação de deveres profissionais e jurídicos.",
+    "referencial": "Harvard, USP"
+  },
+  "politica": {
+    "formacao": "Sistemática",
+    "ementa": "Liberdade, escravidão e acesso à defesa no Brasil. Leitura argumentativa de uma fonte autobiográfica.",
+    "justificativa": "A história social oferece um teste para a suficiência da liberdade formal.",
+    "referencial": "USP, Missão 002 §5.3"
+  },
+  "direito": {
+    "formacao": "Optativa",
+    "ementa": "Obrigação política, consentimento e injustiça. Análise das razões atribuídas às Leis em um julgamento antigo.",
+    "justificativa": "A distinção entre legalidade e legitimidade articula direito e ética sem confundir épocas.",
+    "referencial": "Missão 002 §5.2"
+  },
+  "ciencia": {
+    "formacao": "Sistemática",
+    "ementa": "Teste de previsões, instrumentos e hipóteses auxiliares. Desenho de controles para isolar uma explicação.",
+    "justificativa": "O diálogo com a física mostra por que um resultado negativo admite interpretações concorrentes.",
+    "referencial": "USP, Cambridge"
+  },
+  "social": {
+    "formacao": "Histórica",
+    "ementa": "Reconhecimento e assimetria em Hegel. Trabalho, estranhamento e controle da produção em Marx.",
+    "justificativa": "A interlocução com a economia política permite distinguir relações de produção e dependência entre sujeitos.",
+    "referencial": "Missão 002 §5.1"
+  },
+  "educacao": {
+    "formacao": "Optativa",
+    "ementa": "Autoridade, diálogo e formulação de problemas. Reconstrução da crítica à educação bancária.",
+    "justificativa": "A pedagogia testa os limites da exposição como método da própria formação filosófica.",
+    "referencial": "Missão 002 §5.2"
+  },
+  "linguagem": {
+    "formacao": "Sistemática",
+    "ementa": "Identidade, sentido, referência e valor cognitivo. Construção de pares de expressões correferenciais.",
+    "justificativa": "Uma questão da semântica mostra como nomes da astronomia podem informar de modos diferentes.",
+    "referencial": "Cambridge"
+  },
+  "fenomenologia": {
+    "formacao": "Histórica",
+    "ementa": "Escolha, opressão e situação no existencialismo francês. Descrição comparada de possibilidades de ação.",
+    "justificativa": "A descrição da experiência complementa a análise sociológica de restrições externas.",
+    "referencial": "Missão 002 §5.1"
+  },
+  "historiografia": {
+    "formacao": "Aprofundamento",
+    "ementa": "Etnofilosofia, autoria e crítica da narrativa da modernidade. Comparação das unidades de análise e dos arquivos mobilizados.",
+    "justificativa": "A leitura conjunta de história e antropologia permite revisar os critérios de inclusão no cânone.",
+    "referencial": "Missão 002 §5.3"
+  },
+  "estetica": {
+    "formacao": "Sistemática",
+    "ementa": "Percepção, iluminação e juízo estético no ensaio japonês moderno. Variação experimental do contexto visual.",
+    "justificativa": "O exame da arquitetura e dos objetos cotidianos amplia o estudo da experiência para além da arte de museu.",
+    "referencial": "Harvard, Cambridge, Missão 002 §5.3"
+  },
+  "pesquisa": {
+    "formacao": "Metodológica",
+    "ementa": "Oralidade, tradução e responsabilidade de interpretação. Delimitação de um problema, bibliografia anotada, ensaio e réplica.",
+    "justificativa": "O diálogo com a antropologia exige documentar autoria e limites de uma hipótese independente.",
+    "referencial": "Unicamp, Oxford"
+  }
+}

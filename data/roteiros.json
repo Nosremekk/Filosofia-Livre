@@ -2,86 +2,219 @@
   "virtude": {
     "contexto": "No diálogo grego, a diversidade dos papéis sociais desafia a procura de uma só definição.",
     "atividade": "Se todos os casos são virtudes, precisam compartilhar uma propriedade? Proponha um contraexemplo por semelhança parcial.",
-    "leitura": "Platão, Mênon, 71e–73c"
+    "leitura": "Platão, Mênon, 71e–73c",
+    "preparacao": {}
   },
   "validade": {
     "contexto": "A investigação antiga do silogismo distingue o que se admite do que se segue necessariamente.",
     "atividade": "Todos os gatos são animais. Alguns animais são pretos. Logo, alguns gatos são pretos. Desenhe um universo em que só cães sejam pretos e explique o resultado.",
-    "leitura": "Aristóteles, Analíticos anteriores I.1"
+    "leitura": "Aristóteles, Analíticos anteriores I.1",
+    "preparacao": {
+      "virtude": "Separar um caso de uma regra prepara o teste por contraexemplo."
+    }
   },
   "caridade": {
     "contexto": "Na prisão, Sócrates examina o peso da opinião da maioria.",
     "atividade": "Se só o especialista julga bem, a maioria pode errar. Reconstrua o passo da medicina à justiça e conteste a analogia.",
-    "leitura": "Platão, Críton, 46b–48b"
+    "leitura": "Platão, Críton, 46b–48b",
+    "preparacao": {
+      "validade": "Reconhecer a forma da inferência ajuda a tornar explícita uma premissa omitida."
+    }
   },
   "prazer": {
     "contexto": "Na ética helenística, escolher prazeres exige avaliar suas consequências.",
     "atividade": "Se uma dor evita sofrimento maior, vale aceitá-la. Discuta um caso em que a amizade altere esse cálculo.",
-    "leitura": "Epicuro, Carta a Meneceu, §§127–132"
+    "leitura": "Epicuro, Carta a Meneceu, §§127–132",
+    "preparacao": {
+      "caridade": "Distinguir afirmação de interpretação evita confundir prazer e excesso."
+    }
   },
   "rito": {
     "contexto": "Na tradição confuciana, lǐ e rén articulam formação pessoal e convivência. As traduções exigem comparação.",
     "atividade": "O gesto repetido pode formar uma disposição. Uma cerimônia insincera seria um contraexemplo? Delimite o alcance da tese.",
-    "leitura": "Confúcio, Analectos, 3.3 e 12.1"
+    "leitura": "Confúcio, Analectos, 3.3 e 12.1",
+    "preparacao": {}
   },
   "necessidade": {
     "contexto": "A escolástica latina discute diferentes vias para demonstrar a existência de Deus.",
     "atividade": "Se cada coisa pode deixar de existir, segue-se que todas poderiam faltar simultaneamente? Examine a passagem do indivíduo ao conjunto.",
-    "leitura": "Tomás de Aquino, Suma teológica I, q. 2, a. 3"
+    "leitura": "Tomás de Aquino, Suma teológica I, q. 2, a. 3",
+    "preparacao": {
+      "validade": "O teste de validade permite examinar trocas de quantificadores."
+    }
   },
   "vazio": {
     "contexto": "No debate budista indiano sobre as quatro verdades, discute-se a possibilidade de mudança.",
     "atividade": "Se uma essência fixa impediria a mudança, que sentido resta para a causalidade? Responda à objeção de niilismo sem pressupor equivalência com a escolástica.",
-    "leitura": "Nāgārjuna, Versos fundamentais do caminho do meio, XXIV"
+    "leitura": "Nāgārjuna, Versos fundamentais do caminho do meio, XXIV",
+    "preparacao": {
+      "validade": "Reconstruir a hipótese do oponente ajuda a acompanhar uma redução ao absurdo."
+    }
   },
   "duvida": {
     "contexto": "Na busca seiscentista de fundamentos, a dúvida põe à prova a confiança nos sentidos.",
     "atividade": "Se um sonho pode parecer real, a vivacidade basta como critério? Teste a continuidade da memória como alternativa.",
-    "leitura": "Descartes, Meditações, I"
+    "leitura": "Descartes, Meditações, I",
+    "preparacao": {
+      "caridade": "A paráfrase distingue uma hipótese provisória de uma crença do autor."
+    }
   },
   "inducao": {
     "contexto": "O empirismo britânico investiga o fundamento das expectativas causais.",
     "atividade": "Usar sucessos passados para provar a uniformidade futura já presume essa uniformidade? Distinga hábito de justificação.",
-    "leitura": "Hume, Investigação sobre o entendimento humano, IV"
+    "leitura": "Hume, Investigação sobre o entendimento humano, IV",
+    "preparacao": {
+      "duvida": "O exame da certeza permite avaliar uma inferência apenas provável."
+    }
   },
   "maxima": {
     "contexto": "A filosofia moral iluminista pergunta pela força obrigatória do dever.",
     "atividade": "Se a promessa enganosa universal destrói a confiança, ainda há promessa? Reformule a máxima para uma emergência e compare.",
-    "leitura": "Kant, Fundamentação da metafísica dos costumes, II"
+    "leitura": "Kant, Fundamentação da metafísica dos costumes, II",
+    "preparacao": {
+      "validade": "Distinguir contradição e resultado indesejável evita confundir dois testes da máxima."
+    }
   },
   "abolicao": {
     "contexto": "No Brasil escravista, a narrativa de Gama permite investigar o papel da alfabetização e da ação judicial.",
     "atividade": "Se a defesa de um direito depende do acesso à escrita, a igualdade formal basta? Confronte essa hipótese com a atuação coletiva.",
-    "leitura": "Luiz Gama, Carta a Lúcio de Mendonça"
+    "leitura": "Luiz Gama, Carta a Lúcio de Mendonça",
+    "preparacao": {
+      "caridade": "Separar relato e inferência evita atribuir ao autor uma tese do leitor."
+    }
   },
   "refutacao": {
     "contexto": "Na física do início do século XX, o teste envolve instrumentos e pressupostos teóricos.",
     "atividade": "Se a previsão falha, qual premissa abandonar? Proponha um controle experimental que isole uma delas.",
-    "leitura": "Pierre Duhem, A teoria física, parte II, cap. VI"
+    "leitura": "Pierre Duhem, A teoria física, parte II, cap. VI",
+    "preparacao": {
+      "inducao": "O problema da previsão prepara o exame de hipóteses auxiliares."
+    }
   },
   "alienacao": {
     "contexto": "A crítica da economia política retoma problemas do idealismo alemão em condições industriais.",
     "atividade": "Se perder o controle do produto gera estranhamento, uma cooperativa resolve o problema? Examine a divisão do trabalho.",
-    "leitura": "Marx, Manuscritos econômico-filosóficos de 1844, Trabalho estranhado"
+    "leitura": "Marx, Manuscritos econômico-filosóficos de 1844, Trabalho estranhado",
+    "preparacao": {
+      "abolicao": "Comparar autonomia jurídica e controle material distingue dois sentidos de liberdade."
+    }
   },
   "referencia": {
     "contexto": "Na lógica do fim do século XIX, a igualdade desafia uma teoria puramente referencial.",
     "atividade": "Dois nomes de Vênus designam o mesmo astro. Explique por que descobrir isso ensina algo e teste uma explicação apenas linguística.",
-    "leitura": "Frege, Sobre o sentido e a referência"
+    "leitura": "Frege, Sobre o sentido e a referência",
+    "preparacao": {
+      "validade": "A forma da identidade permite isolar o problema do ganho de informação."
+    }
   },
   "situacao": {
     "contexto": "O existencialismo francês do pós-guerra interroga a liberdade diante da opressão.",
     "atividade": "Se escolhas dependem de possibilidades sociais, ainda podemos atribuir responsabilidade? Compare dois casos com opções desiguais.",
-    "leitura": "Simone de Beauvoir, Por uma moral da ambiguidade"
+    "leitura": "Simone de Beauvoir, Por uma moral da ambiguidade",
+    "preparacao": {
+      "alienacao": "A análise das condições do trabalho prepara a discussão da liberdade situada."
+    }
   },
   "sombra": {
     "contexto": "O ensaio japonês dos anos 1930 confronta práticas arquitetônicas e eletrificação.",
     "atividade": "Compare uma tigela sob duas luzes. A mudança na experiência implica mudança de valor? Conteste a generalização cultural.",
-    "leitura": "Tanizaki Jun’ichirō, Em louvor da sombra"
+    "leitura": "Tanizaki Jun’ichirō, Em louvor da sombra",
+    "preparacao": {}
   },
   "traducao": {
     "contexto": "A colaboração entre um pensador yanomami e um antropólogo envolve oralidade, escrita e tradução.",
     "atividade": "A mediação editorial reduz necessariamente a autoridade do narrador? Distinga as vozes, procure evidência contrária e revise a tese.",
-    "leitura": "Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico"
+    "leitura": "Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico",
+    "preparacao": {
+      "caridade": "Separar citação e reconstrução ajuda a distinguir as vozes na narrativa."
+    }
+  },
+  "formas": {
+    "contexto": "No Fédon, o debate sobre a alma mobiliza o contraste entre coisas iguais e o igual em si.",
+    "atividade": "Se perceber uma falta exige um padrão, seria preciso conhecê-lo antes de toda experiência? Confronte a hipótese com a aprendizagem por aproximações.",
+    "leitura": "Platão, Fédon, 74a–76e",
+    "preparacao": {
+      "virtude": "A distinção entre exemplo e definição ajuda a separar um padrão de suas instâncias."
+    }
+  },
+  "habito": {
+    "contexto": "A ética aristotélica relaciona educação na pólis, hábito e deliberação.",
+    "atividade": "A prática de atos justos forma o caráter. Se só o justo pratica tais atos, por onde começar? Compare um aprendiz e um agente que escolhe por convicção.",
+    "leitura": "Aristóteles, Ética a Nicômaco, II.1 e II.4",
+    "preparacao": {
+      "rito": "Compare duas explicações do exercício sem traduzir lǐ automaticamente por hábito."
+    }
+  },
+  "tempo": {
+    "contexto": "Na Antiguidade tardia, Agostinho interroga a criação e o tempo por meio do exemplo de um canto.",
+    "atividade": "Se o passado deixou de ser, como comparar dois intervalos? Experimente recitar uma frase e distinga a marca presente da duração externa.",
+    "leitura": "Agostinho, Confissões, XI, 26–28",
+    "preparacao": {
+      "caridade": "Separar a voz da pergunta da resposta evita tomar uma dificuldade como conclusão."
+    }
+  },
+  "ideias": {
+    "contexto": "No debate moderno sobre o inatismo, Locke discute o que se pode atribuir à mente antes da experiência.",
+    "atividade": "A falta de assentimento explícito refuta o inatismo? Formule a defesa por disposições e teste se ela torna toda verdade inata.",
+    "leitura": "John Locke, Ensaio sobre o entendimento humano, I.ii",
+    "preparacao": {
+      "duvida": "A dúvida sobre o que sabemos permite separar origem e certeza de uma ideia."
+    }
+  },
+  "perspectiva": {
+    "contexto": "O debate sobre consciência na década de 1970 interroga o alcance de uma descrição objetiva da ecolocalização.",
+    "atividade": "Saber como funciona um sentido permite saber como é vivê-lo? Distinga a objeção a um método da objeção a toda explicação física.",
+    "leitura": "Thomas Nagel, What Is It Like to Be a Bat?",
+    "preparacao": {
+      "duvida": "O contraste entre experiência em primeira pessoa e evidência externa orienta o experimento mental."
+    }
+  },
+  "obediencia": {
+    "contexto": "O diálogo platônico encena as Leis de Atenas diante da possibilidade de fuga de Sócrates.",
+    "atividade": "Receber benefícios implica consentir com toda decisão judicial? Examine a possibilidade real de saída e contraste uma recusa pública com a fuga.",
+    "leitura": "Platão, Críton, 50a–54d",
+    "preparacao": {
+      "abolicao": "O problema do acesso desigual à defesa testa o pressuposto de consentimento."
+    }
+  },
+  "reconhecimento": {
+    "contexto": "Hegel aborda a formação da consciência de si em uma relação assimétrica de dominação e trabalho.",
+    "atividade": "Se o senhor depende de quem desautoriza, que valor tem a confirmação que recebe? Discuta se a dependência econômica basta para explicar o impasse.",
+    "leitura": "Hegel, Fenomenologia do espírito, §§178–196",
+    "preparacao": {
+      "abolicao": "O contraste com a história brasileira ajuda a marcar os limites de uma figura conceitual."
+    }
+  },
+  "dialogo": {
+    "contexto": "Na pedagogia brasileira de Paulo Freire, a crítica à educação bancária põe em questão quem pode nomear a experiência.",
+    "atividade": "Se memorizar uma resposta não ensina a investigar, toda exposição impede autonomia? Transforme uma definição pronta em pergunta e explicite o papel docente.",
+    "leitura": "Paulo Freire, Pedagogia do oprimido, cap. 2",
+    "preparacao": {
+      "caridade": "Reconstruir uma tese antes de criticá-la evita identificar exposição com imposição."
+    }
+  },
+  "autoria": {
+    "contexto": "Na filosofia africana do século XX, Hountondji contesta a apresentação de povos inteiros como sujeitos de um pensamento unânime.",
+    "atividade": "Uma descrição de crenças comuns preserva o dissenso? Reconstrua a crítica e formule uma objeção que reconheça debate em tradições orais.",
+    "leitura": "Paulin Hountondji, Sur la philosophie africaine",
+    "preparacao": {
+      "caridade": "Distinguir a posição descrita da posição do intérprete permite localizar o desacordo."
+    }
+  },
+  "conquista": {
+    "contexto": "Na América Latina, Dussel investiga a relação entre a conquista e a narrativa europeia de emancipação.",
+    "atividade": "Se a expansão colonial condiciona a centralidade europeia, uma explicação interna basta? Teste também os limites de escolher um único marco continental.",
+    "leitura": "Enrique Dussel, 1492: El encubrimiento del Otro, conferência 1",
+    "preparacao": {
+      "autoria": "A crítica à voz coletiva ajuda a perguntar quais agentes desaparecem de cada narrativa."
+    }
+  },
+  "ensaio": {
+    "contexto": "Retome o debate sobre tradução e autoridade na colaboração yanomami e antropológica.",
+    "atividade": "Escolha uma passagem e duas interpretações rivais. Redija uma tese, indique a evidência que a enfraqueceria e responda à melhor objeção. Anexe uma nota explicando uma mudança entre versões.",
+    "leitura": "Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico",
+    "preparacao": {
+      "traducao": "A distinção entre narrador e mediador oferece um problema delimitado para o ensaio."
+    }
   }
 }

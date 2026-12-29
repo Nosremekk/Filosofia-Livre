@@ -1,23 +1,80 @@
-# Oito períodos em investigação
+# Oito períodos · proposta editorial da Missão 002
 
-Hipótese do mantenedor adaptada para testar navegação. Cada linha é um recorte de trabalho. As obras são candidatas sem edição validada. Veja a [justificativa provisória](docs/CURRICULUM_JUSTIFICATION.md).
+Uma sequência para organizar estudos independentes, sem matrícula, créditos, diploma ou equivalência formal. A conferência das matrizes oficiais continua pendente. Consulte as [razões por disciplina](docs/CURRICULUM_JUSTIFICATION.md) e a [comparação](docs/UNIVERSITY_COMPARISON.md).
 
-| Período | Disciplina | Eixo | Problema | Texto a conferir |
+O percurso de referência combina núcleo fundamental, oficinas metodológicas, história e problemas sistemáticos. Aprofundamentos investigam debates com maior autonomia. Optativas são caminhos de escolha. Nenhuma classe restringe o acesso. Cada tópico tem contexto, atividade, obra candidata e, quando útil, preparação sugerida. Os IDs abaixo compõem as rotas `/topicos/{id}/`.
+
+## 1º período
+
+| Disciplina | Formação | Eixo | Problema | ID |
 |---|---|---|---|---|
-| 1 | Introdução à Filosofia | Definições | Um exemplo define a virtude? | Platão, Mênon, 71e–73c |
-| 1 | Lógica | Inferência dedutiva | Uma conclusão verdadeira garante validade? | Aristóteles, Analíticos anteriores I.1 |
-| 1 | Leitura e escrita filosófica | Reconstrução | Como discordar sem distorcer? | Platão, Críton, 46b–48b |
-| 2 | Filosofia Antiga | Vida boa | A ausência de dor basta para a felicidade? | Epicuro, Carta a Meneceu, §§127–132 |
-| 2 | Pensamento chinês clássico | Práticas rituais | O rito pode educar o desejo? | Confúcio, Analectos, 3.3 e 12.1 |
-| 3 | Filosofia Medieval e da Religião | Fé e razão | Tudo que existe exige uma causa? | Tomás de Aquino, Suma teológica I, q. 2, a. 3 |
-| 3 | Metafísica e filosofias indianas | Dependência | Depender de condições exclui existir? | Nāgārjuna, Versos fundamentais do caminho do meio, XXIV |
-| 4 | Filosofia Moderna | Conhecimento | Como distinguir o sonho da vigília? | Descartes, Meditações, I |
-| 4 | Teoria do Conhecimento | Experiência | O passado justifica previsões? | Hume, Investigação sobre o entendimento humano, IV |
-| 5 | Ética | Autonomia | Posso prometer sem intenção de cumprir? | Kant, Fundamentação da metafísica dos costumes, II |
-| 5 | Filosofia Política e pensamento afro-brasileiro | Liberdade | A liberdade jurídica elimina a dominação? | Luiz Gama, Carta a Lúcio de Mendonça |
-| 6 | Filosofia da Ciência | Explicação | Uma experiência derruba uma teoria? | Pierre Duhem, A teoria física, parte II, cap. VI |
-| 6 | Idealismo e crítica social | Trabalho | O produto pode dominar quem o fez? | Marx, Manuscritos econômico-filosóficos de 1844, Trabalho estranhado |
-| 7 | Filosofia da Linguagem e análise | Significado | Como uma identidade pode informar? | Frege, Sobre o sentido e a referência |
-| 7 | Fenomenologia e existência | Experiência vivida | O que limita uma escolha livre? | Simone de Beauvoir, Por uma moral da ambiguidade |
-| 8 | Estética e pensamento japonês | Forma e percepção | A beleza pertence ao objeto? | Tanizaki Jun’ichirō, Em louvor da sombra |
-| 8 | Seminário de pesquisa | Autoria e testemunho | Quem responde pela interpretação de uma narrativa? | Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico |
+| Introdução à Filosofia | Fundamental | Definições | Um exemplo define a virtude? | `virtude` |
+| Lógica | Fundamental | Inferência dedutiva | Uma conclusão verdadeira garante validade? | `validade` |
+| Leitura e escrita filosófica | Metodológica | Reconstrução | Como discordar sem distorcer? | `caridade` |
+
+## 2º período
+
+| Disciplina | Formação | Eixo | Problema | ID |
+|---|---|---|---|---|
+| Filosofia Antiga | Histórica | Vida boa | A ausência de dor basta para a felicidade? | `prazer` |
+| Filosofia Antiga | Histórica | Mudança e conhecimento | Aprender é recordar? | `formas` |
+| Filosofia Antiga | Histórica | Caráter e ação | É possível tornar-se justo antes de agir com justiça? | `habito` |
+| Pensamento chinês clássico | Histórica | Práticas rituais | O rito pode educar o desejo? | `rito` |
+
+## 3º período
+
+| Disciplina | Formação | Eixo | Problema | ID |
+|---|---|---|---|---|
+| Filosofia Medieval e da Religião | Histórica | Fé e razão | Tudo que existe exige uma causa? | `necessidade` |
+| Filosofia Medieval e da Religião | Histórica | Tempo e criação | Como medir um tempo que já passou? | `tempo` |
+| Metafísica e filosofias indianas | Sistemática | Dependência | Depender de condições exclui existir? | `vazio` |
+
+## 4º período
+
+| Disciplina | Formação | Eixo | Problema | ID |
+|---|---|---|---|---|
+| Filosofia Moderna | Histórica | Conhecimento | Como distinguir o sonho da vigília? | `duvida` |
+| Filosofia Moderna | Histórica | Ideias e experiência | O assentimento universal provaria ideias inatas? | `ideias` |
+| Teoria do Conhecimento | Sistemática | Experiência | O passado justifica previsões? | `inducao` |
+| Filosofia da Mente | Optativa | Experiência subjetiva | Uma descrição física esgota o ponto de vista de um ser vivo? | `perspectiva` |
+
+## 5º período
+
+| Disciplina | Formação | Eixo | Problema | ID |
+|---|---|---|---|---|
+| Ética | Sistemática | Autonomia | Posso prometer sem intenção de cumprir? | `maxima` |
+| Filosofia Política e pensamento afro-brasileiro | Sistemática | Liberdade | A liberdade jurídica elimina a dominação? | `abolicao` |
+| Filosofia do Direito | Optativa | Autoridade e justiça | Uma lei injusta obriga? | `obediencia` |
+
+## 6º período
+
+| Disciplina | Formação | Eixo | Problema | ID |
+|---|---|---|---|---|
+| Filosofia da Ciência | Sistemática | Explicação | Uma experiência derruba uma teoria? | `refutacao` |
+| Idealismo e crítica social | Histórica | Trabalho | O produto pode dominar quem o fez? | `alienacao` |
+| Idealismo e crítica social | Histórica | Idealismo alemão | O reconhecimento pode ser unilateral? | `reconhecimento` |
+| Filosofia da Educação | Optativa | Diálogo e autoridade | Ensinar exige transferir conhecimento? | `dialogo` |
+
+## 7º período
+
+| Disciplina | Formação | Eixo | Problema | ID |
+|---|---|---|---|---|
+| Filosofia da Linguagem e análise | Sistemática | Significado | Como uma identidade pode informar? | `referencia` |
+| Fenomenologia e existência | Histórica | Experiência vivida | O que limita uma escolha livre? | `situacao` |
+| Filosofias africanas e latino-americanas | Aprofundamento | Crítica da etnofilosofia | Quem pode falar por uma tradição? | `autoria` |
+| Filosofias africanas e latino-americanas | Aprofundamento | Colonialidade e periodização | O que muda ao narrar a modernidade a partir de 1492? | `conquista` |
+
+## 8º período
+
+| Disciplina | Formação | Eixo | Problema | ID |
+|---|---|---|---|---|
+| Estética e pensamento japonês | Sistemática | Forma e percepção | A beleza pertence ao objeto? | `sombra` |
+| Seminário de pesquisa | Metodológica | Autoria e testemunho | Quem responde pela interpretação de uma narrativa? | `traducao` |
+| Seminário de pesquisa | Metodológica | Trabalho final | Que evidência faria você revisar a tese? | `ensaio` |
+
+## Trilhas alternativas
+
+- **Causalidade e ciência** — da validade ao argumento da necessidade, depois indução e refutação. Entrega sugerida — desenhar um teste que separe duas hipóteses.
+- **Autoridade e liberdade** — rito, hábito, abolição, obediência e diálogo. Entrega sugerida — distinguir consentimento e participação em duas instituições.
+- **Experiência e linguagem** — dúvida, perspectiva, referência, situação e sombra. Descrever um mesmo objeto de duas perspectivas e discutir o que se preserva.
+- **Autoria e história** — autoria, conquista, tradução e ensaio. Construir um argumento sobre a escolha de um marco histórico a partir de fontes em conflito.
