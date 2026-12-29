@@ -1,3 +1,49 @@
+# Missão 002 · relatório de validação e pendências
+
+**Situação em 29/12/2026 pelo relógio da instância** — implementação e testes concluídos para a proposta provisória. A pesquisa documental permanece incompleta. Nenhum site publicado.
+
+## Alcance acadêmico
+
+As [fichas](CURRICULAR_RESEARCH.md) distinguem o relato do mantenedor sobre USP (grade indicada de 15/07/2026), Unicamp (PPC histórico), UFMG (percursos), UFRJ (bacharelado 2024.2), Harvard, Oxford e Cambridge da verificação direta. Nenhuma versão foi confirmada. Tentou-se ainda localizar documentação de Unifesp, UFPR, UFRGS, UFBA, UFPE, UFSC, UFJF, King's e Toronto. O proxy bloqueou os [46 endereços](research/CONSULTAS.md) antes da obtenção do conteúdo. Isso não determina a disponibilidade pública dos sites.
+
+A [matriz](UNIVERSITY_COMPARISON.md) separa menção, integração e exigência. O encontro entre uma leitura histórica, escolhas por área e pesquisa progressiva orienta uma hipótese, sujeita a revisão após leitura das fontes. Estão pendentes códigos, créditos, requisitos por ingresso, ementas oficiais, bibliografias e regras de avaliação.
+
+## Currículo implementado
+
+A [grade](../CURRICULUM.md) relaciona 21 disciplinas, 28 eixos e 28 tópicos. Os [planos](CURRICULUM_JUSTIFICATION.md) registram competências, ementas próprias e razões das 25 preparações opcionais. As 51 unidades originais foram preservadas. A metodologia vai da reconstrução à autoria de ensaios.
+
+| Período | Ênfase da proposta |
+|---|---|
+| 1 | Introdução, lógica e escrita. |
+| 2 | Filosofia antiga e pensamento chinês. |
+| 3 | Filosofia medieval e religião, metafísica e pensamento indiano. |
+| 4 | Moderna, epistemologia e opção de mente. |
+| 5 | Ética, política afro-brasileira e opção de direito. |
+| 6 | Ciência, idealismo e crítica social, opção de educação. |
+| 7 | Linguagem, fenomenologia e aprofundamento em filosofias africanas e latino-americanas. |
+| 8 | Estética com ensaio japonês e pesquisa sobre tradução e autoria yanomami. |
+
+A [nota sobre tradições](PHILOSOPHICAL_TRADITIONS.md) explica os contrastes e limites. Há 28 indicações relativas a 26 obras na [fila bibliográfica](BIBLIOGRAPHY_RESEARCH.md), sem edição catalogada ou aprovada. A [fila audiovisual](research/VIDEO_CANDIDATES.md) contém cinco URLs de vídeos atribuídos à UFJF. Nenhum item foi assistido, validado ou recomendado. Não foram recuperadas playlists. A indicação de leitura não autoriza sua redistribuição.
+
+## Verificação técnica
+
+- npm ci instalou 197 pacotes. npm run verify concluiu 15 testes sem falha ou omissão, validação de 77 unidades, TypeScript e build estático. O caso de controle simulado testa a rejeição de status HTTP isolado, suspensão, escopo insuficiente, revisão pendente e direitos reprovados.
+- Servidor local da saída dist. Todas as 51 rotas responderam e os 507 links internos de navegação tiveram destino e fragmentos conferidos. A verificação documental cruzou os 28 tópicos com as indicações e os cinco IDs de vídeo com o enunciado.
+- Chromium com Playwright em execução local. Testados salto por Tab e Enter, marcação e recarga, exportação, exclusão, cancelamento e confirmação de importação. Com armazenamento bloqueado houve aviso e marcação temporária. Com JavaScript desligado foi possível passar do seminário ao tópico de tradução e ler a indicação.
+- Início, índice, política, historiografia, validade e ensaio sem rolagem horizontal nas larguras 320, 375, 390, 768, 1024 e 1440 px. Zoom nativo de 200% em janela de 1440 px com largura útil e largura de conteúdo de 720 px nas seis páginas. Amostra de teclado e layout, sem auditoria integral de acessibilidade.
+
+## Histórico verificado na branch main
+
+| Etapa | SHA confirmado no GitHub |
+|---|---|
+| Fichas e comparação | [cb3df47](https://github.com/Nosremekk/Filosofia-Livre/commit/cb3df47401cc6184a172de75abc717bc60972b0f) |
+| Currículo e site | [6934c6e](https://github.com/Nosremekk/Filosofia-Livre/commit/6934c6e51fb691bf6cb773f97c373739276312a3) |
+| Curadoria preliminar | [dee8850](https://github.com/Nosremekk/Filosofia-Livre/commit/dee8850dc5bddb55e51b75f832bd04f964720556) |
+
+O commit deste relatório e dos testes finais consta do histórico do próprio arquivo. A [próxima etapa](ROADMAP.md) é uma missão de conferência das fontes, com piloto de revisão em lógica e pensamento afro-brasileiro.
+
+---
+
 # Missão 001 · relatório parcial
 
 ## Origem e escopo

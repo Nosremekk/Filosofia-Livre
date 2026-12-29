@@ -1,7 +1,9 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { catalog, topics } from "../src/content.ts";
+import { catalog, topics, view } from "../src/content.ts";
 import roteiros from "../data/roteiros.json" with { type: "json" };
+import planos from "../data/planos.json" with { type: "json" };
+import { validateStudy } from "../src/study.ts";
 
 test("oito períodos com roteiro para cada tópico", () => {
   const groups = catalog.paths[0].groups;
@@ -12,10 +14,6 @@ test("oito períodos com roteiro para cada tópico", () => {
     for (const field of [item.contexto, item.atividade, item.leitura]) assert.ok(field.trim());
   }
 });
-
-import planos from "../data/planos.json" with { type: "json" };
-import { validateStudy } from "../src/study.ts";
-import { view } from "../src/content.ts";
 
 test("IDs da primeira versão continuam acessíveis para o progresso salvo", () => {
   const ids = "virtude validade caridade prazer rito necessidade vazio duvida inducao maxima abolicao refutacao alienacao referencia situacao sombra traducao";

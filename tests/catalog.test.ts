@@ -49,3 +49,26 @@ test("bloqueia aprovação sem evidência", () => {
     links:[{unit:topics[0]?.id ?? "ausente", role:"essential", reason:"Teste", review:{decision:"approved"}}]};
   assert.throws(()=>validate({...raw, resources:[r]}));
 });
+
+test("a recomendação exige parecer além do status HTTP e decisão vigente", () => {
+  const review = {
+    identification: "confirmed", catalogued: true, availability: "available",
+    pedagogy: "passed", academic: "passed", accessibility: "passed",
+    rights: "passed", independent: "passed", scope: "full",
+    decision: "approved", publication: "recommended",
+    evidence: ["Parecer simulado exclusivamente para teste"]
+  };
+  function check(changes: Partial<typeof review>) {
+    return validate({...raw, resources: [{
+      id: "obra-teste", author: "Autor de teste", title: "Amostra de teste",
+      url: "https://teste.invalid/obra", type: "Livro", license: null,
+      rights: "Simulação", language: "pt", checked: "2026-01-01", access: "free",
+      links: [{unit: "validade", role: "study", reason: "Caso de teste", review: {...review, ...changes}}]
+    }]});
+  }
+  assert.equal(check({}).resources.length, 1);
+  for (const change of [
+    {evidence: ["200", "HTTP 200"]}, {decision: "pending"}, {decision: "suspended"},
+    {scope: "description"}, {independent: "pending"}, {rights: "failed"}
+  ]) assert.throws(() => check(change), /Recurso sem aprovação pública/);
+});
