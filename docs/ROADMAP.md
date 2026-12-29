@@ -1,6 +1,8 @@
-# Próximas etapas
+# Próxima missão recomendada · conferência documental
 
-1. Aplicar as permissões de rede acadêmica e recuperar os documentos oficiais. Registrar versão, vigência, páginas e lacunas por instituição.
-2. Comparar currículos e revisar a sequência com especialistas. Definir ementas, aprofundamentos e optativas.
-3. Conferir edições, traduções, direitos, acessibilidade e condições reais de acesso. Aprovar associações por tópico e testar o percurso com leitores.
-4. Verificar leitores de tela e navegadores adicionais. Antes de qualquer distribuição, revisar titularidade e licenças e obter autorização específica.
+1. Recuperar os documentos do [registro de consultas](research/CONSULTAS.md), por acesso autorizado ou arquivos oficiais fornecidos. Priorizar JupiterWeb, DAC da Unicamp, PPC e matriz da UFMG e os grupos de escolha da UFRJ. Confrontar as três referências internacionais com regulamentos vigentes.
+2. Atualizar a matriz por edição e turma. Revisar a distribuição dos oito períodos e escrever uma nota sobre cada decisão alterada. Verificar a cobertura de filosofia da religião, medieval não latina e história contemporânea.
+3. Fazer um piloto em validade e abolição. Identificar exemplar gratuito, conferir tradução ou transcrição, localizar comentário divergente e colher parecer independente. Manter bloqueado o ingresso em resources sem evidência suficiente.
+4. Confirmar os cinco vídeos da UFJF na página institucional e nos originais. Fazer revisão amostral para triagem e integral para recomendação. Convidar leitores a testar os roteiros com leitor de tela e navegadores adicionais.
+
+A distribuição pública continua sujeita a revisão jurídica e autorização própria.

@@ -6,11 +6,13 @@ Formação acadêmica aberta em Filosofia. O percurso de referência universitá
 
 Na raiz, com Node 24.14 ou posterior da série 24 e npm 11, execute `npm ci`, depois `npm run verify` e `npm run dev`. Para testar a saída estática, use `python3 -m http.server 8000 --bind 127.0.0.1 --directory dist`. Confira o argumento dos gatos em /topicos/validade/ e navegue até Lógica. Sem variáveis secretas ou API.
 
-## Situação da Missão 001
+## Missão 002 · consolidação parcial
 
 [Relatório](docs/QUALITY_REPORT.md) · [Pesquisa](RESEARCH.md) · [Fontes](SOURCE_POLICY.md) · [Arquitetura](docs/ARCHITECTURE.md) · [Plano](docs/ROADMAP.md)
 
-A pesquisa documental está bloqueada. Os roteiros são propostas de trabalho. Nenhum material externo foi aprovado. Não publicar.
+A proposta inclui 21 disciplinas, 28 eixos e 28 tópicos. Consulte as [ementas e justificativas](docs/CURRICULUM_JUSTIFICATION.md), a [comparação indireta](docs/UNIVERSITY_COMPARISON.md), a [fila de leituras](docs/BIBLIOGRAPHY_RESEARCH.md) e os [vídeos candidatos](docs/research/VIDEO_CANDIDATES.md).
+
+A consulta direta aos documentos oficiais continua bloqueada. Os roteiros são propostas de trabalho. Nenhum material externo foi aprovado. Não publicar.
 
 ## Situação jurídica
 

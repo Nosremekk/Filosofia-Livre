@@ -1,0 +1,40 @@
+# Fila bibliográfica · textos primários
+
+Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes e a mesma indicação de A queda do céu cumpre duas funções. A origem imediata é o [roteiro editorial](../data/roteiros.json), com 17 vínculos herdados da Missão 001 e 11 propostas de leitura desta revisão. A tabela identifica obras para busca. Os dados históricos são orientações preliminares, sem verificação de exemplar. Os títulos traduzidos servem de identificação, sem atribuição a tradução específica.
+
+**Estado comum a todas as linhas — candidato.** Nenhum exemplar consultado. Permanecem pendentes o endereço original de cada edição, data de leitura, instituição responsável, editora, tradutor, idioma da versão efetivamente consultada, licença, integridade e condições de acesso. Não usar o ano da obra como data da edição. Sem bibliografia básica ou complementar aprovada. As tarefas de leitura orientam a seleção futura.
+
+| Tópico | Autor, obra e recorte procurado | Época e língua de partida a conferir | Critério para escolher a edição |
+|---|---|---|---|
+| virtude | Platão, Mênon, 71e–73c | IV a.C., grego | Numeração de Stephanus e identificação das vozes. |
+| validade | Aristóteles, Analíticos anteriores I.1 | IV a.C., grego | Notas que distingam silogismo e inferência em sentido amplo. |
+| caridade | Platão, Críton, 46b–48b | IV a.C., grego | Preservar a analogia entre especialista e maioria. |
+| prazer | Epicuro, Carta a Meneceu, §§127–132 | IV–III a.C., grego | Distinguir espécies de desejo sem reduzir prazer a intensidade. |
+| formas | Platão, Fédon, 74a–76e | IV a.C., grego | Comparar termos para igualdade e reminiscência. |
+| habito | Aristóteles, Ética a Nicômaco, II.1 e II.4 | IV a.C., grego | Distinguir ato e disposição. |
+| rito | Confúcio, Analectos, 3.3 e 12.1 | Compilação antiga, chinês clássico | Identificar tradição textual e opções para lǐ e rén. |
+| tempo | Agostinho, Confissões, XI, 26–28 | Fim do IV d.C., latim | Conferir numeração e exemplo da recitação. |
+| necessidade | Tomás de Aquino, Suma teológica I, q. 2, a. 3 | XIII, latim | Conservar objeções, resposta e réplicas. |
+| vazio | Nāgārjuna, Versos fundamentais do caminho do meio, XXIV | II–III d.C., sânscrito | Registrar se a tradução é indireta e distinguir comentário de verso. |
+| duvida | Descartes, Meditações, I | 1641, latim | Identificar a versão de partida, inclusive se francesa. |
+| ideias | John Locke, Ensaio sobre o entendimento humano, I.ii | Fim do XVII, inglês | Conferir argumento do assentimento e suas respostas. |
+| inducao | Hume, Investigação sobre o entendimento humano, IV | 1748, inglês | Comparar usos de experiência e necessidade. |
+| perspectiva | Thomas Nagel, What Is It Like to Be a Bat? | 1974, inglês | Procurar o artigo integral em The Philosophical Review 83(4), 435–450. |
+| maxima | Kant, Fundamentação da metafísica dos costumes, II | 1785, alemão | Localizar a falsa promessa e a paginação da Academia. |
+| abolicao | Luiz Gama, Carta a Lúcio de Mendonça | 1880, português | Distinguir transcrição, atualização ortográfica e comentário. |
+| obediencia | Platão, Críton, 50a–54d | IV a.C., grego | Marcar a personificação das Leis e a mudança de voz. |
+| refutacao | Pierre Duhem, A teoria física, parte II, cap. VI | 1906, francês | Manter o exemplo físico com suas condições experimentais. |
+| reconhecimento | Hegel, Fenomenologia do espírito, §§178–196 | 1807, alemão | Confrontar termos de reconhecimento, senhorio e servidão. |
+| alienacao | Marx, Manuscritos econômico-filosóficos de 1844, Trabalho estranhado | 1844, alemão | Distinguir organização editorial e manuscrito. |
+| dialogo | Paulo Freire, Pedagogia do oprimido, cap. 2 | Década de 1960, português | Verificar se o capítulo está completo e contextualizado. |
+| referencia | Frege, Sobre o sentido e a referência | 1892, alemão | Justificar tradução de Sinn e Bedeutung. |
+| situacao | Simone de Beauvoir, Por uma moral da ambiguidade | 1947, francês | Localizar passagem sobre opressão e liberdade. |
+| autoria | Paulin Hountondji, Sur la philosophie africaine | Década de 1970, francês | Confrontar prefácios e revisões sobre etnofilosofia. |
+| conquista | Enrique Dussel, 1492: El encubrimiento del Otro, conferência 1 | 1992, espanhol | Distinguir exposição da tese europeia e voz crítica do autor. |
+| sombra | Tanizaki Jun’ichirō, Em louvor da sombra | Década de 1930, japonês | Conferir termos materiais e imagens da arquitetura. |
+| traducao | Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico | Relatos em yanomami, edição francesa de 2010 | Registrar a mediação linguística e distinguir o texto de Albert do testemunho de Kopenawa. |
+| ensaio | Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico | Mesmo volume de traducao | Cotejar o paratexto com uma passagem da narrativa e duas leituras secundárias. |
+
+## Pesquisa complementar
+
+A [lista de consultas](research/CONSULTAS.md) registra os alvos 34–44. Buscar na Brasiliana e nos repositórios a tradição textual da carta de Gama. Confrontar o recorte de lógica com as entradas indicadas de Stanford e da Internet Encyclopedia of Philosophy. Consultar SciELO e PhilPapers para identificar divergências interpretativas e retornar ao periódico ou editora de origem. Conferir edição, acesso e direitos individualmente nos acervos digitais. Os dois alvos de enciclopédia tampouco foram recuperados. Nenhuma das buscas fornece, por si, uma leitura recomendada.

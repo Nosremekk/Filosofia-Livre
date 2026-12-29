@@ -1,20 +1,14 @@
-# Registro de pesquisa
+# Pesquisa · Missão 002
 
-Consulte as [fichas institucionais](docs/CURRICULAR_RESEARCH.md). Os textos relacionados no [currículo](CURRICULUM.md) são pistas bibliográficas para conferência. Não houve acesso a exemplares, traduções ou metadados bibliográficos confirmados. Nenhum audiovisual foi fornecido.
+A pesquisa está em fase de comparação indireta. O enunciado recebido resume documentos de sete instituições. Nenhuma fonte externa foi confirmada nesta instância. Não citar essas sínteses como se fossem transcrições de regulamentos.
 
-## Bibliotecas, índices e enciclopédias
+1. [Consultas e bloqueios](docs/research/CONSULTAS.md) e [fichas por instituição](docs/CURRICULAR_RESEARCH.md).
+2. [Matriz de 21 áreas](docs/UNIVERSITY_COMPARISON.md) e [decisões por disciplina](docs/CURRICULUM_JUSTIFICATION.md).
+3. [Tradições e problemas](docs/PHILOSOPHICAL_TRADITIONS.md) e [fila bibliográfica](docs/BIBLIOGRAPHY_RESEARCH.md).
+4. [Triagem audiovisual](docs/VIDEO_CANDIDATES.md) e [indicações do mantenedor](docs/research/VIDEO_CANDIDATES.md).
 
-Em 28/12/2026 as tentativas abaixo foram recusadas com 403. Verificar primeiro as entradas sobre validade e lógica clássica, depois buscar edições comentadas em português e confrontar as referências com ementas oficiais. Usar índices para localizar artigos, sem inferir acesso gratuito a partir da indexação.
+## Protocolo de retomada
 
-- sep — <https://plato.stanford.edu/entries/logic-classical/>
-- iep — <https://iep.utm.edu/validity-and-soundness/>
-- scielo — <https://www.scielo.br/>
-- capes — <https://www.periodicos.capes.gov.br/>
-- archive — <https://archive.org/>
-- bbm — <https://www.bbm.usp.br/>
-- dp — <http://www.dominiopublico.gov.br/>
-- bdu — <https://repositorio.unicamp.br/>
-- bdusp — <https://repositorio.usp.br/>
-- bdmg — <https://repositorio.ufmg.br/>
-- bdrj — <https://pantheon.ufrj.br/>
-- phil — <https://philpapers.org/>
+Começar pela grade do JupiterWeb e pela matriz da UFRJ. Salvar no registro a data de leitura, versão, página ou seção, URL final, tipo de documento, curso, habilitação e uma síntese própria da regra. Separar formação obrigatória por área e obrigatoriedade de um código específico. Conferir optativas de catálogo contra a oferta do período. Em regulamentos conflitantes, preservar ambas as versões e identificar as turmas afetadas.
+
+Para bibliografia, partir da passagem e da pergunta da aula. Procurar edições em português, consultar o original e verificar em separado as condições de acesso da tradução. Para estudo secundário, escolher duas interpretações que discordem quanto a uma premissa identificável. Registrar o alcance real da leitura e o parecer de um segundo leitor.
