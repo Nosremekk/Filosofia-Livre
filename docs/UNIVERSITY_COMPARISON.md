@@ -2,37 +2,41 @@
 
 ## Resultado documental
 
-Para as 21 áreas abaixo, a classificação **oficial** continua indeterminada em todas as instituições. Nenhum documento chegou ao ambiente. A tabela seguinte registra pistas do mantenedor, separadas dos resultados confirmados. As siglas O (obrigatória), E (optativa), I (integrada) e A (aprofundamento) ficam reservadas para regras verificadas por modalidade e versão. Uma menção (M) orienta a busca. O sinal ? registra classificação indeterminada.
+Para as 21 áreas abaixo, a classificação **oficial** continua indeterminada em todas as instituições. Foi recebido o anexo do mantenedor, sem cópias das fontes primárias. A tabela seguinte registra pistas do mantenedor, separadas dos resultados confirmados. As siglas O (obrigatória), E (optativa), I (integrada) e A (aprofundamento) ficam reservadas para regras verificadas por modalidade e versão. Uma menção (M) orienta a busca. O sinal ? registra classificação indeterminada.
 
 ## Matriz de pistas indiretas
 
-A [descrição recebida](CURRICULAR_RESEARCH.md) fala em requisito fixo para Lógica I na UFRJ, pesquisa articulada à escrita na Unicamp e cursos combinados em Oxford. Esses indícios permanecem menções enquanto não houver leitura direta. Isso evita usar um relatório de segunda mão como prova de obrigatoriedade ou integração.
+A [leitura do anexo documental de 30/12/2026](CURRICULAR_RESEARCH.md) permite distinguir três tipos de informação relatada. `F*` indica disciplina fixa, `G*` indica uma área em que se deve escolher dentro de um grupo e `C*` uma opção complementar. O asterisco identifica exclusivamente o relato do anexo. As marcas representam áreas cobertas por títulos, sem afirmar que cada área corresponde a uma disciplina distinta. As demais colunas preservam as sínteses anteriores.
 
 | Área | USP | Unicamp | UFMG | UFRJ | Harvard | Oxford | Cambridge |
 |---|---|---|---|---|---|---|---|
-| Introdução | M | M | ? | ? | M | ? | ? |
-| Lógica | M | ? | ? | M | M | ? | M |
-| Antiga | M | ? | ? | ? | ? | ? | M |
-| Medieval | M | ? | ? | ? | ? | ? | ? |
-| Moderna | M | ? | ? | ? | ? | ? | M |
-| Contemporânea | M | ? | ? | ? | ? | ? | ? |
-| Metafísica | ? | ? | ? | ? | M | ? | M |
-| Epistemologia | M | M | ? | ? | M | ? | M |
-| Ética | M | M | ? | ? | M | ? | M |
-| Política | M | ? | ? | ? | M | ? | M |
-| Estética | M | ? | ? | ? | M | ? | M |
-| Ciência | M | ? | ? | ? | ? | ? | M |
-| Linguagem | ? | ? | ? | ? | ? | ? | M |
-| Mente | ? | ? | ? | ? | ? | ? | M |
-| Religião | ? | ? | ? | ? | ? | ? | ? |
+| Introdução | F* | M | ? | ? | M | ? | ? |
+| Lógica | F* | ? | ? | F* | M | ? | M |
+| Antiga | F* | ? | ? | G* | ? | ? | M |
+| Medieval | F* | ? | ? | G* | ? | ? | ? |
+| Moderna | F* | ? | ? | G* | ? | ? | M |
+| Contemporânea | F* | ? | ? | G* | ? | ? | ? |
+| Metafísica | ? | ? | ? | G* | M | ? | M |
+| Epistemologia | F* | M | ? | G* | M | ? | M |
+| Ética | F* | M | ? | G* | M | ? | M |
+| Política | F* | ? | ? | G* | M | ? | M |
+| Estética | F* | ? | ? | G* | M | ? | M |
+| Ciência | F* | ? | ? | C* | ? | ? | M |
+| Linguagem | ? | ? | ? | C* | ? | ? | M |
+| Mente | ? | ? | ? | C* | ? | ? | M |
+| Religião | ? | ? | ? | C* | ? | ? | ? |
 | Direito | ? | ? | ? | ? | ? | ? | ? |
 | Educação | ? | ? | ? | ? | ? | ? | ? |
 | Metodologia de pesquisa | ? | M | ? | ? | ? | ? | ? |
-| Escrita | ? | M | ? | M | ? | ? | M |
+| Escrita | M | M | ? | M | ? | ? | M |
 | Línguas clássicas | ? | ? | ? | ? | ? | ? | ? |
 | Interdisciplinaridade | ? | ? | ? | ? | ? | M | ? |
 
-“Significado” foi agrupado em linguagem e “teoria do conhecimento” em epistemologia como aproximações analíticas. Na revisão de 30/12/2026, o §2.2 acrescentou introdução, epistemologia e ética na Unicamp. Monografia na UFRJ (§2.4) e ensaios e possível dissertação em Cambridge (§2.6) contam como escrita. Não permitem deduzir uma disciplina de metodologia. História sem recorte na Unicamp, UFRJ e Harvard não foi desmembrada em períodos. A indicação de matrizes por turno na UFMG não descreve o conteúdo de nenhuma delas. A menção de estudos clássicos em Oxford não estabelece exigência de grego ou latim.
+Na USP, FLF0388 reúne ética e política, e FLF0368 reúne conhecimento e ciência. A escrita em FLF0115 é uma prática relatada. Filosofia Geral e Teoria das Ciências Humanas não foram convertidas em metafísica ou interdisciplinaridade por aproximação. Na UFRJ, A–D pedem duas escolhas por grupo, E–I pedem uma. A presença de seminários de escrita é uma menção. O PDF relatado não permite atribuir exigências à licenciatura.
+
+**Decisão editorial** — conservar a lógica como ponto de entrada disponível a todos. Retomar a escrita em problemas distintos ao longo dos oito períodos, como sugere a leitura transversal de FLF0113 e FLF0115. Manter o eixo histórico e as escolhas temáticas sem importar os mínimos da UFRJ ou as horas da USP. A comparação de FLF0368 com a separação entre o grupo G e a oferta complementar de ciência na UFRJ justifica testar a ligação entre indução e refutação em períodos diferentes.
+
+“Significado” foi agrupado em linguagem e “teoria do conhecimento” em epistemologia como aproximações analíticas. Na revisão de 30/12/2026, o §2.2 acrescentou introdução, epistemologia e ética na Unicamp. Monografia na UFRJ (§2.4) e ensaios e possível dissertação em Cambridge (§2.6) contam como escrita. Não permitem deduzir uma disciplina de metodologia. História sem recorte na Unicamp e em Harvard não foi desmembrada em períodos. A indicação de matrizes por turno na UFMG não descreve o conteúdo de nenhuma delas. A menção de estudos clássicos em Oxford não estabelece exigência de grego ou latim.
 
 ## Dez consequências para o desenho editorial
 

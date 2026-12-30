@@ -2,7 +2,7 @@
 
 Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes e a mesma indicação de A queda do céu cumpre duas funções. A origem imediata é o [roteiro editorial](../data/roteiros.json), com 17 vínculos herdados da Missão 001 e 11 propostas de leitura desta revisão. A tabela identifica obras para busca. Os dados históricos são orientações preliminares, sem verificação de exemplar. Os títulos traduzidos servem de identificação, sem atribuição a tradução específica.
 
-**Estado comum a todas as linhas — candidato.** Nenhum exemplar consultado. Permanecem pendentes o endereço original de cada edição, data de leitura, instituição responsável, editora, tradutor, idioma da versão efetivamente consultada, licença, integridade e condições de acesso. Não usar o ano da obra como data da edição. Sem bibliografia básica ou complementar aprovada. As tarefas de leitura orientam a seleção futura.
+**Estado comum a todas as linhas — candidato.** Nenhum exemplar consultado diretamente. Para 25 obras e para a edição portuguesa de Mênon permanecem pendentes o endereço original de cada edição, data de leitura, instituição responsável, editora, tradutor, idioma da versão efetivamente consultada, licença, integridade e condições de acesso. Não usar o ano da obra como data da edição. Sem bibliografia básica ou complementar aprovada. As tarefas de leitura orientam a seleção futura.
 
 | Tópico | Autor, obra e recorte procurado | Época e língua de partida a conferir | Critério para escolher a edição |
 |---|---|---|---|
@@ -34,6 +34,10 @@ Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes
 | sombra | Tanizaki Jun’ichirō, Em louvor da sombra | Década de 1930, japonês | Conferir termos materiais e imagens da arquitetura. |
 | traducao | Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico | Relatos em yanomami, edição francesa de 2010 | Registrar a mediação linguística e distinguir o texto de Albert do testemunho de Kopenawa. |
 | ensaio | Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico | Mesmo volume de traducao | Cotejar o paratexto com uma passagem da narrativa e duas leituras secundárias. |
+
+## Mênon e o problema da definição
+
+O [anexo documental](research/EVIDENCIAS_003.md), §3, permite identificar uma candidata em inglês para `virtude` — Platão, *Meno*, tradução de Benjamin Jowett, Project Gutenberg 1643. A [ficha de edição](research/EDICOES.md) distingue datas do eBook, produção, consulta gratuita relatada e redistribuição não verificada no Brasil. A edição portuguesa continua em busca. O vínculo existente com a obra foi mantido. A edição identificada não acrescenta um segundo diálogo nem uma recomendação.
 
 ## Pesquisa complementar
 

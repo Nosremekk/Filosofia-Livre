@@ -32,3 +32,15 @@ A [matriz revisada](../UNIVERSITY_COMPARISON.md) retira a codificação de obrig
 Para cada arquivo recebido registrar instituição, URL de origem, título literal, data de publicação, versão, vigência por turma, data da consulta e página. Distinguir citação de síntese e indicar qual decisão muda. Se faltar a regra da turma, não estender a conclusão a todos os ingressantes.
 
 A falta de acesso impede a aprovação das primeiras edições e a validação universitária da sequência. Permanecem viáveis oficinas de autoria própria, revisão da progressão interna e testes técnicos. Não há fundamento para produção em massa ou lançamento.
+
+## Conferência do anexo de 30/12/2026
+
+Arquivo recebido e lido — `Anexo_Pesquisa_Filosofia_Livre_Missao_003.md` (10.491 bytes, SHA-256 `d25362f46c1a007cb225242df428a0aebd8ad568a4b0ba481c58e136adf03b2a`). A identificação serve para distinguir versões do relato. A data de preparação não identifica a data de acesso do pesquisador a cada fonte.
+
+A nova rodada utilizou as 20 URLs únicas do anexo, incluindo os parâmetros de curso e habilitação. O endereço do eBook aparece duas vezes. Em todas as tentativas diretas de 30/12/2026, o proxy recusou o túnel HTTPS com 403, sem entregar bytes dos originais. A recusa não informa o estado público dessas páginas.
+
+- **§1** — [duas visualizações da grade e 14 fichas](../CURRICULAR_RESEARCH.md). Conferimos a correspondência de cada código com o parâmetro sgldis, as somas de créditos e horas e as ressalvas para FLF0114 e FLF0116. Há três extratos temáticos e nenhuma bibliografia integral.
+- **§2** — [página e PDF do bacharelado da UFRJ](../CURRICULAR_RESEARCH.md). O mínimo de escolhas coincide com a soma dos nove grupos. Sem cópia do PDF de oito páginas, faltam localização por página e conferência dos requisitos adicionais.
+- **§3** — [registro e texto UTF-8 de Meno](EDICOES.md). Os dois endereços remetem ao número 1643. Os dados do anexo permitem identificar uma candidata inglesa. Não houve leitura do diálogo, da introdução ou dos termos na origem.
+
+Para encerrar a conferência, obter a impressão da grade com data e origem, as fichas completas e o PDF do IFCS. Para o eBook, conferir registro, cabeçalho, texto e licença da mesma versão. Permanecem pendentes os documentos listados no §4, inclusive uma edição portuguesa com créditos próprios.
