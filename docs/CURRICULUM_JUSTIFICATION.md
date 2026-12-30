@@ -6,6 +6,8 @@ Mantivemos a divisão de períodos por continuidade com a primeira versão. Há 
 
 Na revisão de 30/12/2026, confrontamos o [anexo documental](research/EVIDENCIAS_003.md) e o dossiê com as fichas da USP e o SIGA da UFRJ. Os códigos abaixo indicam uma pista de pesquisa. A numeração de seções com decimais remete ao pacote anterior, *Continuação do Goal*. As escolhas de sequência e os casos fictícios das oficinas são editoriais.
 
+A consulta ao programa 2026–27 de Cambridge mostra que mente pode ser introduzida na metafísica e retomada como opção avançada. Mantivemos o roteiro sobre perspectiva junto da discussão da experiência. Para preparar a leitura de Frege, vale recuperar a distinção entre validade e verdade antes de avaliar o que alguém aprende com uma identidade. Os códigos de Harvard e Oxford ajudam a distinguir uma escolha dentro de uma área da obrigação de cursar uma obra específica.
+
 ## 1º período
 
 Começamos por definições, inferências e paráfrases para que o estudante tenha como mostrar onde discorda de uma leitura. A ênfase em redação e argumentação das fichas HG107 e HG207 da Unicamp, somada aos programas sobre leitura em FLF0113 e fichamento em FLF0115, motiva retomar a escrita a cada período.

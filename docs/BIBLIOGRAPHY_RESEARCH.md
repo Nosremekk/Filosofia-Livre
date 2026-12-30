@@ -49,6 +49,10 @@ As [disciplinas consultadas](CURRICULAR_RESEARCH.md) permitem orientar a busca p
 - FLF0368 cita *A teoria física* de Duhem, tradução de R. S. da Costa (EdUERJ, 2014). Verificar o trecho sobre teste de hipóteses para `refutacao`.
 - A ficha FCF009 da UFRJ cita *A queda do céu* com a grafia “David” para Kopenawa e a indicação Schwarcz, 2016. A [amostra de 2015](research/EDICOES.md#davi-kopenawa-e-bruce-albert--traducao-e-ensaio) identifica Davi Kopenawa, Bruce Albert e a tradutora Beatriz Perrone-Moisés. Falta verificar o exemplar de 2016 e o localizador “Pacto etnográfico” em ambas as versões.
 
+### Obras e programas anuais
+
+A [conferência dos cursos](CURRICULAR_RESEARCH.md) encontrou quatro correspondências no programa 2026–27 de Cambridge. A Part IA inclui *Mênon* e *Meditações*. Duas opções da Part IB mencionam *Fédon* e o artigo de Frege. A descrição de PPE de Oxford de 2024 pede comentário de passagem e ensaio para *Ética a Nicômaco* (116). Isso apoia investigar o uso de passagens na formação inicial e no aprofundamento. Não comprova a edição do projeto, a adoção do recorte proposto ou a autorização de reprodução.
+
 ## Pesquisa complementar
 
 **Piloto de lógica, `validade`.** Em 30/12/2026, foram lidas por amostragem duas fontes secundárias em inglês, com acesso gratuito. Permanecem em triagem, fora da contagem de obras primárias.
