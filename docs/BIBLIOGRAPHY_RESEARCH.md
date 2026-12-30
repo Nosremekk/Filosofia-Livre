@@ -42,3 +42,27 @@ A [lista de consultas](research/CONSULTAS.md) registra os alvos 34–44. Buscar 
 ## Triagem de recortes · Missão 003
 
 A [revisão por obra e registro de direitos](research/EDICOES.md) distingue hipóteses de leitura, passagens que precisam de ampliação e dados de edição ausentes. O parecer é interno. Nenhuma promoção a catalogado ou aprovado.
+
+## Conferência com a lista do mantenedor · 30/12/2026
+
+O §4 de *Continuação do Goal — Filosofia Livre* corresponde às 26 obras acima, sem adição de obra ou de exemplar. Na ordem do pacote, a correspondência segue a numeração abaixo.
+
+1. Platão e Aristóteles (1–5) — `virtude`, `caridade` e `obediencia` para o mesmo diálogo, `formas`, `validade`, `habito`.
+2. De Epicuro a Nāgārjuna (6–10) — `prazer`, `rito`, `tempo`, `necessidade`, `vazio`.
+3. De Descartes a Kant (11–15) — `duvida`, `ideias`, `inducao`, `perspectiva`, `maxima`.
+4. De Gama a Frege (16–20) — `abolicao`, `reconhecimento`, `alienacao`, `dialogo`, `referencia`.
+5. De Beauvoir a Duhem (21–26) — `situacao`, `autoria`, `conquista`, `sombra`, `traducao` e `ensaio` para o mesmo volume, `refutacao`.
+
+O pacote identifica obras, sem reproduzir folhas de rosto. Mesmo títulos de busca na possível língua de publicação, como os de Nagel, Hountondji e Dussel, aguardam cotejo do título original completo. Verificar a data do manuscrito separadamente da data da primeira publicação e da edição lida. Em cada linha, **leitura gratuita integral por confirmar** e **redistribuição sem permissão documentada**. Consultar as [fichas individuais](research/EDICOES.md) para o nível proposto, a razão do recorte e as perguntas específicas.
+
+### Fontes para a próxima busca
+
+Os sete endereços do §3 tiveram o túnel HTTPS recusado pelo proxy em 30/12/2026 (403, relógio da instância). As ações abaixo são propostas editoriais, sem resultados de busca ou atribuição de acervo.
+
+- [Perseus Digital Library](https://www.perseus.tufts.edu/) — começar por Mênon 71e–73c e pelos dois trechos de Críton. Localizar numeração, responsáveis pelo texto grego e créditos de cada tradução em registros separados.
+- [Project Gutenberg](https://www.gutenberg.org/) — investigar versões de Confissões e Meditações. Identificar exemplar digitalizado, tradutor, idioma e jurisdição dos avisos antes de avaliar o uso no Brasil.
+- [Marxists Internet Archive](https://www.marxists.org/) — buscar a seção sobre trabalho estranhado. Distinguir termos da transcrição, organização dos manuscritos e permissão relativa à tradução.
+- [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) — contextualizar o problema da indução e o debate sobre justificação. Preferir versão arquivada datada, com autoria, revisão e referências secundárias. Retornar às seções IV e V de Hume.
+- [Internet Encyclopedia of Philosophy](https://iep.utm.edu/) — contrastar definições de validade após conferir autor e política editorial. Comparar o alcance da definição com o recorte de Aristóteles.
+- [PhilPapers](https://philpapers.org/) — procurar respostas ao artigo de Nagel e estudos sobre tradução em Frege. Confirmar metadados, DOI e acesso no periódico ou editora. A indexação não garante qualidade.
+- [Trans/Form/Ação](https://www.scielo.br/j/trans/) — investigar artigos sobre etnofilosofia, crítica da modernidade e pensamento brasileiro. Examinar argumento, fontes, recorte, licença e pertinência de cada artigo antes de vinculá-lo a uma atividade.
