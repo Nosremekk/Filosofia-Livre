@@ -1,3 +1,34 @@
+# Missão 003 · retomada documental de 30/12/2026
+
+**Situação parcial.** O [anexo do mantenedor](research/EVIDENCIAS_003.md) foi lido. As 20 URLs únicas correspondem aos endereços registrados. O proxy recusou as tentativas diretas antes da entrega dos originais. Na rodada anterior deste mesmo dia, as 27 consultas às fontes do pacote e aos vídeos também foram bloqueadas. Há endereços comuns às duas rodadas. As datas das tentativas seguem o relógio da instância.
+
+## Resultados e limites
+
+- **Universidades.** As [sete fichas](CURRICULAR_RESEARCH.md) são indiretas. Na USP 8010/103, versão indicada de 15/07/2026, conferimos as somas e os 14 pares de código e título contra o anexo. Há 12 aberturas relatadas, dois links derivados e três extratos temáticos. Para a UFRJ, o anexo sobre o bacharelado 2024.2 separa Lógica I das 13 escolhas em nove grupos. A [matriz](UNIVERSITY_COMPARISON.md) diferencia essas informações de regras confirmadas. Licenciatura em aberto. Faltam também os originais da Unicamp, UFMG, Harvard, Cambridge e Oxford.
+- **Leituras.** [26 obras, 28 vínculos](BIBLIOGRAPHY_RESEARCH.md), com 15 usos fundamentais, dois complementares e 11 avançados propostos. O anexo identifica [Meno de Jowett](research/EDICOES.md), eBook 1643 em inglês. Acesso gratuito relatado, sem leitura ou verificação jurídica direta. O aviso de domínio público nos EUA não autoriza por si só a redistribuição no Brasil. Tradução portuguesa e edições das demais 25 obras pendentes. Nenhuma recomendação externa, tradução cotejada ou permissão de reprodução confirmada. Os [cinco vídeos atribuídos à UFJF](research/VIDEO_CANDIDATES.md) continuam candidatos, sem visualização.
+- **Currículo.** A [revisão](../CURRICULUM.md) manteve oito períodos, 21 disciplinas, 28 eixos, 28 tópicos, 16 trilhas e todos os IDs. Foram ajustados 23 objetivos, sete ementas com justificativas e cinco atividades. As [oito oficinas](PILOTO.md) receberam casos fictícios e respostas comentadas em revisão. Permanecem três aulas piloto. A leitura, a argumentação e a reescrita atravessam o percurso. Os extratos da USP e as escolhas da UFRJ orientam hipóteses editoriais, sem equivalência de créditos.
+- **Site.** Índice e disciplinas indicam função e lacunas da bibliografia. O tópico de virtude distingue a edição inglesa candidata da busca em português. A validação local separa consulta gratuita de redistribuição documentada. Nenhuma alteração ao schema compartilhado v3, hospedagem de obra alheia ou publicação do site.
+
+## Verificação técnica
+
+Instalação limpa com npm ci, npm run verify com 28 testes aprovados, validação de catálogo e esquemas, TypeScript e build. npm audit informou zero vulnerabilidades conhecidas. Conferidos 59 HTML, 1.301 links internos, referências locais e indexação desativada. Em uma cópia isolada, uma edição fictícia com três usos preservou consulta gratuita e proibição de redistribuição. O catálogo efetivo permaneceu sem materiais aprovados.
+
+A execução local em Chromium cobriu as 59 páginas em 320, 375, 390, 768, 1024 e 1440 px e zoom nativo de 200%, sem excesso horizontal. Passaram percurso sequencial dos 28 tópicos sem JavaScript, abertura das oito respostas por teclado, salto ao conteúdo, oito estados do laboratório, marcação, recarga, exportação, exclusão, cancelamento e confirmação da importação e modo temporário sem armazenamento. Não houve solicitações externas no carregamento. A solicitação automática do navegador por favicon.ico retornou 404 no servidor local. Não há link de navegação para esse ícone.
+
+O axe-core não sinalizou violações nas regras selecionadas nas 59 rotas, com os painéis abertos. Ainda são necessários testes assistidos, revisão especializada e avaliação em outros navegadores. O resultado não certifica conformidade WCAG.
+
+## Histórico confirmado em main
+
+- [9e3c521](https://github.com/Nosremekk/Filosofia-Livre/commit/9e3c5217da0a71b8de8460588e7e84d099d649c9) · docs: incorpora as sete sínteses curriculares e registra as consultas e lacunas da Missão 003
+- [b6fb636](https://github.com/Nosremekk/Filosofia-Livre/commit/b6fb63631603f40c1bdd5cec098c5ff2ba9961ca) · feat: organiza leituras candidatas por nível e separa consulta de redistribuição
+- [02b2c9c](https://github.com/Nosremekk/Filosofia-Livre/commit/02b2c9c5cd7c8a2361294008f62d125f308d9337) · docs: registra evidências do anexo para USP, bacharelado da UFRJ e Mênon de Jowett
+- [78b9214](https://github.com/Nosremekk/Filosofia-Livre/commit/78b92145422f628659f8c88d5d39b2f301b2aeec) · feat: revisa objetivos e integra casos comentados às oito oficinas de escrita
+
+
+O commit deste relatório consta do histórico do arquivo. A [fila de pesquisa](ROADMAP.md) detalha as próximas fontes necessárias. A Missão 003 continua aberta. Não houve implantação, release ou alteração de DNS.
+
+---
+
 # Avaliação intermediária · Missões 003 a 008
 
 **O projeto não está pronto para lançamento.** A série avançou nas tarefas independentes, em ordem. Os aceites acadêmicos continuam abertos desde a Missão 003. Não houve publicação, release ou alteração de DNS.

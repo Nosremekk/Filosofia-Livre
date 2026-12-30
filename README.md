@@ -8,13 +8,13 @@ Na raiz, com Node 24.14 ou posterior da série 24 e npm 11, execute `npm ci`, de
 
 ## Missões 003 a 008 · avaliação intermediária
 
-[Relatório](docs/QUALITY_REPORT.md) · [Pesquisa](RESEARCH.md) · [Fontes](SOURCE_POLICY.md) · [Arquitetura](docs/ARCHITECTURE.md) · [Plano](docs/ROADMAP.md)
+[Relatório](docs/QUALITY_REPORT.md) · [Pesquisa](RESEARCH.md) · [Fontes](SOURCE_POLICY.md) · [Arquitetura](docs/ARCHITECTURE.md) · [Plano](ROADMAP.md)
 
 A proposta inclui 21 disciplinas, 28 eixos e 28 tópicos. Consulte as [ementas e justificativas](docs/CURRICULUM_JUSTIFICATION.md), a [comparação indireta](docs/UNIVERSITY_COMPARISON.md), a [fila de leituras](docs/BIBLIOGRAPHY_RESEARCH.md) e os [vídeos candidatos](docs/research/VIDEO_CANDIDATES.md).
 
 Estão disponíveis 16 trilhas, oito oficinas, três aulas piloto, um laboratório de contraexemplos, glossário e progresso por disciplina e período. O índice de leituras distingue obras candidatas da seleção aprovada. Veja a [cobertura](docs/COBERTURA.md), a [auditoria](docs/AUDITORIA.md) e a [lista de conferência](docs/LANCAMENTO.md). Após o build, execute `python3 tools/check_static.py` com Python 3.10 ou superior.
 
-A consulta direta aos documentos oficiais continua bloqueada. Os roteiros são propostas de trabalho. Nenhum material externo foi aprovado. Não publicar.
+O [anexo de 30/12/2026](docs/research/EVIDENCIAS_003.md) detalha a grade da USP, o bacharelado da UFRJ e a edição inglesa de Mênon. A consulta direta aos originais continua bloqueada. Os roteiros são propostas de trabalho. Nenhum material externo foi aprovado. Não publicar.
 
 ## Situação jurídica
 
