@@ -59,6 +59,53 @@ test("os códigos do quadro da USP apontam para as fichas da habilitação 8010/
       assert.ok(Object.hasOwn(roteiros, id), "Tópico inexistente no quadro de comparação " + id);
     }
   }
-  assert.ok(codes.size > 0);
+  assert.equal(codes.size, 14);
   assert.deepEqual(mapped, codes);
+});
+
+test("a grade USP de 15/07/2026 fecha os créditos, as horas e as práticas das obrigatórias", () => {
+  const subjects = rows("CURRICULAR_RESEARCH.md", "Código e endereço original");
+  let lecture = 0, work = 0, hours = 0, practice = 0;
+  for (const [, name, , credits, load] of subjects) {
+    assert.match(credits, /^\d+ \+ \d+$/, name);
+    assert.match(load, /^\d+ \/ \d+$/, name);
+    const [a, t] = credits.split(" + ").map(Number);
+    const [h, cp] = load.split(" / ").map(Number);
+    assert.ok(cp <= h, name);
+    lecture += a;
+    work += t;
+    hours += h;
+    practice += cp;
+  }
+  assert.deepEqual([lecture, work, hours, practice], [64, 32, 1920, 440]);
+});
+
+test("a UFRJ separa as 13 escolhas do bacharelado de Lógica I e da licenciatura", () => {
+  const file = "CURRICULAR_RESEARCH.md";
+  const groups = rows(file, "Grupo");
+  assert.deepEqual(groups.map(([letter]) => letter), Array.from("ABCDEFGHI"));
+  const codes = new Set<string>();
+  let choices = 0;
+  for (const [letter, area, minimum, , alternatives] of groups) {
+    assert.equal(Number(minimum), "ABCD".includes(letter) ? 2 : 1, area);
+    choices += Number(minimum);
+    const options = alternatives.split(", ");
+    assert.ok(options.length >= Number(minimum), area);
+    for (const code of options) {
+      assert.match(code, /^\d{3}$/, area);
+      assert.notEqual(code, "361", area);
+      assert.ok(!codes.has(code), "Alternativa repetida FCF" + code);
+      codes.add(code);
+    }
+  }
+  assert.equal(choices, 13);
+  const bachelor = rows(file, "Item");
+  const restricted = bachelor.find(([name]) => name === "Escolha restrita");
+  assert.ok(restricted);
+  assert.deepEqual(restricted.slice(1, 3).map(Number), [choices * 4, choices * 60]);
+  function totals(table: string[][]) {
+    return [1, 2].map(index => table.reduce((sum, row) => sum + Number(row[index].replaceAll(".", "")), 0));
+  }
+  assert.deepEqual(totals(bachelor), [158, 2800]);
+  assert.deepEqual(totals(rows(file, "Componente")), [167, 3190]);
 });
