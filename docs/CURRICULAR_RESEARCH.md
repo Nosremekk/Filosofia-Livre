@@ -2,7 +2,7 @@
 
 ## Consulta direta de 30/12/2026
 
-A reabertura das consultas permitiu confrontar o arquivo `Dossie_Fontes_Filosofia_Livre_Missao_003.md` (§1) com as duas visualizações da grade e cada ficha da USP. As datas de consulta usam o relógio do ambiente. O estado por instituição abaixo prevalece sobre as tentativas anteriores. Os registros separam conteúdo institucional de decisões editoriais.
+A reabertura das consultas permitiu confrontar o arquivo `Dossie_Fontes_Filosofia_Livre_Missao_003.md` (§1) com as duas visualizações da grade e cada ficha da USP. Para a UFRJ (§2), as duas distribuições do SIGA permitiram verificação independente do relato sobre o IFCS. As datas de consulta usam o relógio do ambiente. O estado por instituição abaixo prevalece sobre as tentativas anteriores. Os registros separam conteúdo institucional de decisões editoriais.
 
 ## Histórico das tentativas · anexo anterior de 30/12/2026
 
@@ -16,7 +16,7 @@ Fonte indireta das sete fichas principais — *Continuação do Goal — Filosof
 
 Em 29/12/2026, pelo relógio da instância, o proxy recusou a conexão HTTPS antes de entregar os documentos. A [lista de consultas](research/CONSULTAS.md) distingue endereços do mantenedor e alvos adicionais. Cada número remete a uma linha com instituição, objeto procurado e URL. Essa data registra a tentativa. Nenhum título formal de PDF, vigência ou conteúdo foi autenticado nesta rodada.
 
-As fichas reúnem a nova síntese e os indícios anteriores da Missão 002, partes 2 e 3. Os nomes das áreas não permitem atribuir uma ementa. O que não consta das fontes lidas permanece indeterminado. A [comparação](UNIVERSITY_COMPARISON.md) explicita o uso limitado desses indícios.
+As sete fichas principais registram as fontes diretas que puderam ser consultadas em 30/12/2026. Os números nos títulos remetem às tentativas históricas. Os nomes das áreas não permitem atribuir uma ementa. O que não consta das fontes lidas permanece indeterminado. A [comparação](UNIVERSITY_COMPARISON.md) explicita o uso limitado desses indícios.
 
 ### USP · Universidade de São Paulo, Brasil · 01–03
 
@@ -142,15 +142,21 @@ Os resumos a seguir distinguem “Ementa” e “Objetivos” do “Conteúdo Pr
 
 ### Unicamp · Universidade Estadual de Campinas, Brasil · 04–05, 24
 
-§2.2 · A síntese descreve formação básica nos primeiros anos, com introdução, ética, teoria do conhecimento, redação filosófica e história da filosofia, seguida de aprofundamento por áreas. Não permite separar obrigatórias de optativas. Habilitação, duração e sequência atuais pendentes.
+**Curso 30G, integral, catálogo DAC 2026.** A [apresentação do IFCH](https://www.ifch.unicamp.br/graduacao/filosofia) distingue as modalidades e destaca a leitura crítica. O [PPC apontado pelo IFCH](https://www.ifch.unicamp.br/ifch/pf-ifch/public-files/graduacao/projeto-pedagogico-filosofia.pdf) retornou HTTP 404. A [integralização](https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/30g/index.html), o [currículo pleno](https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/30g/curriculo.html) e a [proposta de sequência](https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/30g/sugestao.html) foram lidos diretamente em 30/12/2026. As duas habilitações preveem oito semestres, máximo de doze. A DAC informa 330 horas de extensão em cada uma. Não somamos essa rubrica às horas de atividades supervisionadas.
 
-A leitura recebida na Missão 002 de um PPC possivelmente histórico destaca análise argumentativa de clássicos, clareza discursiva, confronto de interpretações, redação e autonomia na pesquisa. No projeto, a leitura de uma passagem, a reconstrução do argumento e sua reescrita atravessam os períodos. Conferir o ano da versão institucional e o catálogo da DAC por ingresso antes de classificar redação como requisito formal.
+- **Núcleo comum.** As 13 disciplinas somam 82 créditos. São HG107/207 (redação), HG108/208 (introdução geral), HG211 (extensão), HG301/302/401/402 (Antiga, Medieval, Moderna e Contemporânea), HG303 (ética), HG304 (conhecimento), HG403 (estética) e HG404 (lógica). Há ainda opção entre quatro níveis de latim (HL143–443) ou de grego clássico (HL144–444), 16 créditos na sequência escolhida.
+- **AA, bacharelado.** São 216 créditos e 3.240 h. Além dos 98 créditos acima, HG770 Monografia I exige oito. Os blocos eletivos pedem 62 em HG, 24 de escolha universitária, oito em CE, HH ou HZ e 16 nas opções de extensão. HG531, HG520, HG515 e HG521 exemplificam, respectivamente, metafísica, política, ciência e linguagem no elenco HG.
+- **AB, licenciatura.** São 220 créditos e 3.300 h. Entre as obrigatórias específicas estão Libras (EL213), metodologia e prática do ensino (HG408), estágios EL774, EL874, HG861 e HG862. No [catálogo de 2027](https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/30g/curriculo.html), o bloco do bacharelado permanece igual, mas na licenciatura aparecem EL771, EL772 e HG863 e HG408 passa de seis para oito créditos. Não misturar versões.
+
+**Escrita e progressão.** Nas [fichas HG](https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/hg.html), HG107 e HG207 trabalham leitura conceitual, reconstrução argumentativa e exposição escrita e oral. A primeira não exige pré-requisitos. HG207 admite AA200 ou HG107. HG404 reúne quantificação, modelos e limites da formalização da linguagem natural, com AA200 ou HG207 ou HG208. HG770 prevê pesquisa individual orientada e julgamento por banca, com requisito AA460+HG207. A DAC sugere as redações no 1º e 2º semestres, lógica no 4º e monografia no 7º. Para o projeto, retomar o texto inicial após estudar lógica permite verificar se a revisão melhorou o argumento.
 
 ### UFMG · Universidade Federal de Minas Gerais, Brasil · 06, 45–46
 
-§2.3 · O mantenedor indica um projeto pedagógico e matrizes diurna e noturna. Registrar em separado o núcleo obrigatório e a oferta optativa de cada turno por ano de ingresso. Não se conhece a distribuição de créditos ou a disponibilidade de componentes entre turnos.
+**Belo Horizonte, oito semestres.** A página do [bacharelado](https://www.ufmg.br/curso/graduacao-filosofia-bacharelado/) indica diurno e noturno. A da [licenciatura](https://www.ufmg.br/curso/graduacao-filosofia-licenciatura/) indica diurno. Ambas descrevem dois eixos obrigatórios, histórico e temático, optativas desde o início e formação complementar em outras áreas. A apresentação do bacharelado distingue mais de dez percursos, incluindo aprofundamento em filosofia e opções em letras (grego ou latim entre outras), artes, ciências e pensamento brasileiro. São informações de curso, sem grade por ingresso nas páginas consultadas em 30/12/2026.
 
-Bacharelado em Filosofia como alvo. A indicação de percursos complementares motiva trilhas com escolhas. Distinguir formação livre de formação complementar aberta, verificando se ambas estão na matriz da mesma versão e quais créditos podem ser aproveitados. Solicitar as normas de Formação Livre e de Formação Complementar Aberta para comparar escolha de disciplinas, necessidade de plano e critérios de reconhecimento. Esses requisitos estão em investigação.
+**Formação complementar.** Nas [normas reunidas pela Prograd](https://www.ufmg.br/prograd/normas-gerais-de-graduacao-e-resolucoes/), a [Resolução Complementar CEPE 01/2018 de 20/02/2018](https://www.ufmg.br/prograd/wp-content/uploads/2024/07/ResCepeComp0118.pdf) distingue o núcleo complementar do geral (arts. 44–46, p. 13). No primeiro, pode-se escolher uma estrutura ofertada ou propor ao colegiado um elenco ordenado de atividades para aprovação na modalidade aberta. A [explicação da Prograd](https://www.ufmg.br/prograd/estrutura-curricular-da-graduacao/) exige em cada percurso o núcleo específico e ao menos um segundo núcleo. O núcleo geral admite atividades elencadas ou com vagas para todos os cursos. Não foi estabelecida equivalência entre esse núcleo, Formação Livre e Formação Complementar Aberta.
+
+**Lacuna.** O [departamento](https://filosofia.fafich.ufmg.br/institucional/) e a [graduação na FAFICH](https://filosofia.fafich.ufmg.br/graduacao/) responderam HTTP 503. Faltam PPC, matrizes por turno, aproveitamento e créditos por versão. A tabela comparativa preserva as interrogações para áreas específicas. As trilhas do projeto permitem que o estudante justifique a relação entre leituras de diferentes campos sem simular aprovação por colegiado.
 
 ### UFRJ · Universidade Federal do Rio de Janeiro, Brasil · 07–08
 
@@ -206,17 +212,31 @@ No 6º período sugerido, [EDDU13](https://siga.ufrj.br/sira/repositorio-curricu
 
 ### Harvard University, Estados Unidos · 09–10
 
-§2.5 · A síntese da concentração em Filosofia agrupa quatro áreas — (1) lógica, (2) metafísica e epistemologia, (3) moral, política e estética e (4) história da filosofia. A distribuição por áreas permite pensar em um núcleo comum sem sequência única. Não há base para equivalência com um bacharelado brasileiro de oito semestres. Introdução, tutoriais e aprofundamentos sugerem retornar a um mesmo problema com críticas sucessivas. Faltam regras por área, formato das devolutivas e requisitos do grau. A ordem dos blocos não indica ordem temporal.
+**Concentração em Filosofia.** [The Concentration](https://philosophy.fas.harvard.edu/concentration), Department of Philosophy, consulta de 30/12/2026, sem ano de ingresso explícito. A seção *Philosophy Basic Requirements* pede **11 cursos, 44 créditos**. Quatro cursos cobrem uma área cada até o fim do primeiro semestre do último ano, com nota mínima C−. Os grupos são lógica, metafísica e epistemologia contemporâneas (inclui linguagem, mente e ciência), moral e política contemporâneas e estética, e história da filosofia. A obrigação incide sobre cada grupo. Por exemplo, cursar filosofia da mente pode preencher o segundo grupo sem cursar linguagem.
+
+Somam-se dois tutoriais coletivos obrigatórios (PHIL 97 introdutório e PHIL 98 avançado) e cinco cursos adicionais. A concentração básica dispensa tese e exame geral. Não há sequência única nem curso introdutório obrigatório. Os cursos 1–90 ensinam leitura e escrita, com no máximo quatro abaixo do número 91 computáveis. O tutorial PHIL 97 é requisito próprio.
+
+**Limite.** Na opção *Honors Eligibility (Thesis)*, são dois cursos de história e quatro tutoriais, incluindo orientação individual PHIL 99. Não transportar as exigências dessa opção ou das concentrações conjuntas para a básica. Para o estudo autônomo, usar uma objeção escrita como ponto de partida para a segunda versão de um argumento. Isso não equivale a uma tutoria com devolutiva.
 
 ### University of Oxford, Reino Unido · 11–12
 
-§2.7 · Formações combinadas com política, economia, história, clássicos e literatura segundo o levantamento. Grau, duração, disciplinas e critérios variam por combinação e precisam de confirmação por regulamento. Solicitar grade e regras de escolha de uma combinação identificada, com ano de ingresso. O dado orienta a análise de um argumento com fontes de outro campo. Não sustenta uma sequência isolada de oito semestres.
+**BA em Philosophy, Politics and Economics (PPE), três anos.** A [Faculdade de Filosofia](https://www.philosophy.ox.ac.uk/undergraduate-admissions) informa que a graduação em filosofia é sempre combinada. A página de [PPE](https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/philosophy-politics-and-economics), consultada em 30/12/2026, apresenta informações para a admissão de 2027 e uma estrutura indicativa em *Content and assessment*. A comparação se restringe a essa combinação.
+
+- No primeiro ano estudam-se as três áreas. Filosofia inclui filosofia geral, filosofia moral e lógica elementar. Política abrange teoria política, política comparada e análise empírica. Economia inclui microeconomia, macroeconomia e técnicas quantitativas. A primeira avaliação universitária reúne três provas escritas.
+- Nos dois anos seguintes pode-se manter três áreas ou escolher duas. **Se Filosofia continuar**, exige-se Ética e uma alternativa entre filosofia moderna inicial, conhecimento e realidade, *República* de Platão ou *Ética a Nicômaco* de Aristóteles. É possível seguir apenas Política e Economia.
+- Entre as opções ilustrativas estão filosofia medieval, ciência, religião, mente, linguagem, estética, direito e filosofia indiana. O rol pode variar. As avaliações finais cobrem oito componentes, um deles substituível por tese ou dissertação orientada. A descrição semanal inclui ensaios ou problemas para tutoriais, tipicamente com dois a quatro estudantes.
+
+Conferir o regulamento aplicável ao ingresso antes de tratar as opções ilustrativas como oferta efetiva. No projeto, ao comparar desobediência e acesso à defesa, distinguir premissa normativa, hipótese histórica e evidência do caso.
 
 ### University of Cambridge, Reino Unido · 13
 
-§2.6 · Para Philosophy BA (Hons), o relato reúne fundamentos no primeiro ano, eletivas nos seguintes, ensaios e possibilidade de dissertação. A dissertação não pode ser tratada como universalmente obrigatória. Faltam regulamento e opções por ano.
+**Philosophy BA (Hons), três anos.** [Prospecto para ingresso em 2027](https://www.undergraduate.study.cam.ac.uk/courses/philosophy-ba-hons), seções de conteúdo e avaliação, consultado em 30/12/2026. A [Faculdade](https://www.phil.cam.ac.uk/prosp-students/prosp-ugrad) mantém orientação própria a candidatos. Os exemplos recentes de opções não asseguram disponibilidade futura.
 
-O resumo anterior da Missão 002 associa fundamentos de metafísica, ética e política, significado, métodos formais e textos centrais à ampliação progressiva de escolhas. Indica também antiga, moderna, epistemologia, estética, ciência, lógica e mente. Não informa o estatuto individual das opções. Verificar por etapa a distribuição entre ensaios, exames e trabalho de pesquisa. A hipótese usada aqui é a progressão de autonomia.
+1. **Part IA.** Cinco componentes obrigatórios, com metafísica, ética e filosofia política, significado, métodos formais (meio componente) e textos selecionados. Entre os exemplos de textos estão *Mênon*, *Meditações* e obras de Mill. A página menciona aulas de lógica no primeiro ano. A presença do diálogo não determina tradutor ou trecho.
+2. **Part IB.** Exigem-se *Knowledge, Language and the World* e uma prova geral. Escolhem-se mais três componentes. As opções recentes incluem filosofia grega e romana, moderna inicial, história da filosofia analítica, ética, política, ciência, psicologia experimental, estética e jurisprudência.
+3. **Part II.** Quatro escolhas, sem componente fixo. Entre as opções figuram mente, Kant, ciência, lógica filosófica, política e filosofia na longa Idade Média. Admite-se componente de outro curso, como estudos clássicos.
+
+A supervisão em pequenos grupos envolve leitura, redação e discussão de ensaio. Predominam exames escritos. No segundo e no terceiro anos, uma prova pode ser substituída por dois ensaios de 3.000 a 4.000 palavras. No terceiro há também a opção de trocar uma prova por dissertação de 6.000 a 8.000 palavras. Verificar as condições de combinação e as listas anuais. A progressão inspira a passagem de pergunta guiada a escolha justificada de fontes no ensaio final.
 
 ## Triagem adicional
 
@@ -234,6 +254,6 @@ O resumo anterior da Missão 002 associa fundamentos de metafísica, ética e po
 
 São pontos de partida, alguns apenas portais gerais. Sem documento recuperado, nenhuma das 21 áreas ou características curriculares dessas nove instituições pode ser classificada. Sorbonne, Humboldt e Edinburgh ficaram fora do recorte seletivo desta rodada.
 
-## Nova verificação · Missão 003
+## Histórico da consulta de 29/12/2026
 
 Na rodada de 29/12/2026, 50 tentativas de consulta foram interrompidas pelo proxy antes da entrega de conteúdo. A [trilha de evidências](research/EVIDENCIAS_003.md) registra o alcance e as novas instituições. Para USP, Unicamp, UFMG, UFRJ, Harvard, Oxford e Cambridge não houve suporte para converter as hipóteses em regras confirmadas. Os títulos descritivos na lista de consultas são rótulos de pesquisa. Permanecem desconhecidos os títulos formais, datas de publicação, páginas, versões e vigência dos documentos não recuperados.

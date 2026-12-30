@@ -8,7 +8,7 @@ Na revisão de 30/12/2026, confrontamos o [anexo documental](research/EVIDENCIAS
 
 ## 1º período
 
-Começamos por definições, inferências e paráfrases para que o estudante tenha como mostrar onde discorda de uma leitura. A ênfase em redação e argumentação da síntese da Unicamp (§2.2), somada aos programas sobre leitura em FLF0113 e fichamento em FLF0115, motiva retomar a escrita a cada período.
+Começamos por definições, inferências e paráfrases para que o estudante tenha como mostrar onde discorda de uma leitura. A ênfase em redação e argumentação das fichas HG107 e HG207 da Unicamp, somada aos programas sobre leitura em FLF0113 e fichamento em FLF0115, motiva retomar a escrita a cada período.
 
 ### Introdução à Filosofia (`introducao`)
 
@@ -194,7 +194,7 @@ Autoria e dissenso na crítica de Hountondji à etnofilosofia. Conquista e narra
 
 ## 8º período
 
-O julgamento sobre um objeto sob duas luzes treina a passagem de descrição a avaliação. O seminário exige aplicar essa cautela a vozes e fontes. A monografia orientada da UFRJ (FCFK04) e a escrita em Cambridge inspiram a revisão de um ensaio autônomo, sem exigência de titulação.
+O julgamento sobre um objeto sob duas luzes treina a passagem de descrição a avaliação. O seminário exige aplicar essa cautela a vozes e fontes. As monografias orientadas da UFRJ (FCFK04) e da Unicamp (HG770) e a escrita em Cambridge inspiram a revisão de um ensaio autônomo, sem exigência de titulação.
 
 ### Estética e pensamento japonês (`estetica`)
 
