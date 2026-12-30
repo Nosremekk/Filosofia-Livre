@@ -2,7 +2,7 @@
 
 Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes e a mesma indicação de A queda do céu cumpre duas funções. A origem imediata é o [roteiro editorial](../data/roteiros.json), com 17 vínculos herdados da Missão 001 e 11 propostas de leitura desta revisão. A tabela identifica obras para busca. Os dados históricos são orientações preliminares, sem verificação de exemplar. Os títulos traduzidos servem de identificação, sem atribuição a tradução específica.
 
-**Estado comum a todas as linhas — candidato.** As [fichas de versões e direitos](research/EDICOES.md) distinguem originais, traduções, amostras e registros comerciais. Foram localizados textos para as nove primeiras obras do levantamento do mantenedor, com graus distintos de conferência, e uma ficha editorial para a décima. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
+**Estado comum a todas as linhas — candidato.** As [fichas de versões e direitos](research/EDICOES.md) distinguem originais, traduções, amostras e registros comerciais. Entre as 16 primeiras obras, a consulta alcançou passagens de 14, o catálogo de Nāgārjuna e os metadados de Nagel. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
 
 | Tópico | Autor, obra e recorte procurado | Época e língua de partida a conferir | Critério para escolher a edição |
 |---|---|---|---|
@@ -56,7 +56,9 @@ As [disciplinas consultadas](CURRICULAR_RESEARCH.md) permitem orientar a busca p
 - [*Classical Logic*, §4, Semantics](https://plato.stanford.edu/entries/logic-classical/#Sem), Stewart Shapiro e Teresa Kouri Kissel, *Stanford Encyclopedia of Philosophy*. Primeira publicação em 16/09/2000, revisão substancial em 17/06/2026. O trecho sobre consequência semântica exige que toda interpretação que satisfaça as premissas também satisfaça a conclusão. No laboratório, uma interpretação com premissas verdadeiras e conclusão falsa basta para refutar a validade. Um caso favorável isolado não basta para estabelecê-la.
 - [*Validity and Soundness*](https://iep.utm.edu/val-snd/), *Internet Encyclopedia of Philosophy*, abertura e “Author Information”. O endereço 39 da [lista original](research/CONSULTAS.md) retornou HTTP 404. A página recuperada declara autoria anônima e procura substituição. Não foi localizada data de revisão. A definição inicial distingue validade de solidez, que exige ainda a verdade efetiva das premissas. Usar essa distinção para perguntar se é preciso acreditar nas premissas para testar a inferência.
 
-Os trechos se complementam. Ainda falta um comentário histórico para distinguir semântica moderna e silogística aristotélica, além de leitura em português e parecer independente. As páginas apresentam avisos de direitos autorais. Não presumir autorização de redistribuição. Para `abolicao`, localizar a cadeia de transmissão da carta de Gama na Brasiliana e nos repositórios. Buscar interpretações divergentes em periódicos e conferir os originais.
+Os trechos se complementam. Ainda falta um comentário histórico para distinguir semântica moderna e silogística aristotélica, além de leitura em português e parecer independente. As páginas apresentam avisos de direitos autorais. Não presumir autorização de redistribuição.
+
+**Carta de Luiz Gama, `abolicao`.** A [ficha de transmissão](research/EDICOES.md#luiz-gama--abolicao) distingue carta, perfil biográfico e leitura de Lígia Fonseca Ferreira. Verificar o exemplar de 1931 e o manuscrito antes de comparar variantes. A relação com `obediencia` é uma proposta de leitura do projeto.
 
 ## Triagem de recortes · Missão 003
 

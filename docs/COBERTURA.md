@@ -17,7 +17,7 @@ A coluna central funciona também como amostra da revisão acadêmica interna da
 | Conhecimento · `inducao` | Distinguir justificação de previsão e prudência prática no problema do alarme. | Verificar as seções IV e V e consultar defesa probabilística alternativa. Estatística. |
 | Mente · `perspectiva` | Evitar inferir impossibilidade física de uma dificuldade da imaginação. | Artigo completo e réplica fisicalista, com pesquisa contemporânea sobre percepção. Neurociência. |
 | Ética · `maxima` | Explicitar se a exceção altera a descrição da máxima. | Edição com paginação de referência e comentário crítico sobre deveres conflitantes. Direito. |
-| Política · `abolicao` | Distinguir evidência autobiográfica de tese normativa sobre defesa. | Conferir carta e transcrição, buscar historiografia afro-brasileira de autoria feminina. História social. |
+| Política · `abolicao` | Distinguir evidência autobiográfica de tese normativa sobre defesa. | Confrontar a transcrição do Literafro com o manuscrito e a hipótese de circulação de Lígia Fonseca Ferreira com a imprensa de 1931. História social. |
 | Direito · `obediencia` | Perguntar se a possibilidade de saída basta para consentimento. | Separar a voz das Leis das interpretações da obrigação. Teoria jurídica. |
 | Ciência · `refutacao` | Explicar qual premissa o controle experimental distingue. | Texto com exemplo original e artigo sobre instrumento e teste conjunto. Física. |
 | Crítica social · `reconhecimento`, `alienacao` | A dependência do produto não resolve por si a questão do reconhecimento. | Cotejar traduções e debates sobre trabalho não remunerado. Economia e sociologia. |

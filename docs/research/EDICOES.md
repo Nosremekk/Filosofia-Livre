@@ -136,3 +136,45 @@ No art. 3, ler as objeções sobre o mal e a suficiência de menos princípios [
 **Catálogo consultado.** [Nāgārjuna’s Middle Way](https://wisdomexperience.org/product/nagarjunas-middle-way/), *Mūlamadhyamakakārikā*, Mark Siderits e Shōryū Katsura, Wisdom Publications, inglês, 368 páginas. ISBN 9781614290506 (brochura) e 9781614290612 (eBook). A [bibliografia de Stanford](https://plato.stanford.edu/entries/nagarjuna/) registra Boston, 2013. O catálogo descreve a consulta a quatro comentários indianos e apresenta explicações junto aos versos. Não atribuir essas explicações a Nāgārjuna.
 
 **Limite.** A página comercial permitiu identificar a edição. Não houve leitura do capítulo XXIV nessa versão. Verificar língua de partida, edição de base, eventuais mediações e acesso gratuito legítimo. Manter como hipótese de trabalho a leitura conjunta da objeção sobre as quatro verdades e da resposta acerca da vacuidade. Sem autorização documentada de redistribuição ou exigência de compra.
+
+## De Descartes a Luiz Gama · itens 11–16
+
+**Condições comuns aos três eBooks do Project Gutenberg abaixo.** Os registros de Locke, Hume e Kant indicam domínio público nos Estados Unidos e permitem consulta gratuita. Verificar a jurisdição do leitor (§1.D dos termos de cada arquivo), os créditos da versão e as condições de uso da marca antes de qualquer redistribuição no Brasil. As datas de atualização pertencem aos arquivos.
+
+### Descartes · `duvida`
+
+A [bibliografia de Stanford](https://plato.stanford.edu/entries/descartes/) distingue *Meditationes de prima philosophia* em latim, Paris, Michel Soly, 1641, da segunda edição de Amsterdã, Elzevir, 1642. A menção à imortalidade da alma no subtítulo dá lugar à distinção entre mente e corpo.
+
+**Amostra em inglês.** [Meditations on First Philosophy](https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf), Jonathan Bennett, Early Modern Texts, julho de 2004, revisão de abril de 2007, © 2017, direitos reservados. PDF gratuito com intervenções, explicações e cortes sinalizados pelo adaptador. Falta determinar o texto de partida. Na primeira meditação, pp. 1–2, comparar a cena junto ao fogo com a possibilidade de sonhá-la. Perguntar por que duvidar da cena deixa em aberto a origem de seus componentes simples. A hipótese sobre continuidade da memória é uma extensão do exercício.
+
+### John Locke · `ideias`
+
+[An Essay Concerning Humane Understanding, vol. 1](https://www.gutenberg.org/cache/epub/10615/pg10615-images.html), inglês, sem tradução. A folha de rosto transcrita indica Londres, Elizabeth Holt para Thomas Basset, 1690. O [registro 10615](https://www.gutenberg.org/ebooks/10615) informa base na segunda edição e cobertura dos livros I e II. Preservar a diferença até identificar o exemplar usado. Arquivo de 01/01/2004, atualizado em 20/02/2026.
+
+Em I.ii, §§2–3, distinguir a existência de um acordo universal de sua suficiência para provar a origem inata. No §5, perguntar se poder conhecer uma verdade equivale a tê-la inscrita na mente. Ler §§6–8 para reconstruir a defesa pelo uso da razão antes de formular uma objeção.
+
+### David Hume · `inducao`
+
+[An Enquiry Concerning Human Understanding](https://www.gutenberg.org/cache/epub/9662/pg9662-images.html), inglês, sem tradução. O arquivo identifica como fonte a coletânea de L. A. Selby-Bigge, segunda edição, 1902, que remete à edição póstuma de 1777. [Registro 9662](https://www.gutenberg.org/ebooks/9662) de 01/01/2006, atualizado em 30/01/2021. Não retroagir o título dessa versão à primeira publicação.
+
+Em IV, parte I, §§20–27, reconstruir o vínculo entre questões de fato e inferência causal. Na parte II, §§28–33, testar se apelar ao sucesso passado da experiência pressupõe a semelhança que se procura justificar. Em V, parte I, §36, perguntar o que o hábito explica e qual premissa dedutiva continuaria faltando.
+
+### Thomas Nagel · `perspectiva`
+
+**Somente metadados e bibliografias.** *What Is It Like to Be a Bat?*, inglês, *The Philosophical Review* 83(4), outubro de 1974, DOI [10.2307/2183914](https://doi.org/10.2307/2183914). O [depósito no Crossref](https://api.crossref.org/works/10.2307/2183914) registra a página inicial 435. A bibliografia de [Qualia: The Knowledge Argument](https://plato.stanford.edu/entries/qualia-knowledge/) indica 435–450. As de [Qualia](https://plato.stanford.edu/entries/qualia/) e [Consciousness](https://plato.stanford.edu/entries/consciousness/) indicam 435–456. O [artigo seguinte](https://api.crossref.org/works/10.2307/2183915) no mesmo fascículo começa na p. 451, o que favorece 435–450. Confirmar o fim no exemplar.
+
+[OpenAlex](https://api.openalex.org/works/https://doi.org/10.2307/2183914) indica acesso fechado. O [registro JSTOR](https://www.jstor.org/stable/2183914) exigiu verificação no navegador. Nenhum texto integral ou licença aberta conferidos. Buscar uma cópia autorizada para separar a dificuldade de imaginar a experiência de outro animal de uma conclusão acerca dos limites de uma teoria física.
+
+### Immanuel Kant · `maxima`
+
+*Grundlegung zur Metaphysik der Sitten* (alemão, 1785). [Fundamental Principles of the Metaphysic of Morals](https://www.gutenberg.org/cache/epub/5682/pg5682-images.html), tradução inglesa de Thomas Kingsmill Abbott, [registro 5682](https://www.gutenberg.org/ebooks/5682) de 01/05/2004, atualizado em 21/03/2026. A [adaptação de Bennett](https://www.earlymoderntexts.com/assets/pdfs/kant1785.pdf) contém intervenções editoriais próprias, com aviso de direitos reservados. Não transferir sua formulação à tradução de Abbott.
+
+Na primeira seção, identificar a diferença entre prudência e dever. Na segunda, exemplo 2, testar a máxima de tomar dinheiro prometendo uma devolução sabidamente impossível. Retomar a promessa na discussão da humanidade como fim. Distinguir a possibilidade da prática de prometer do tratamento dado ao credor. A numeração da edição da Academia segue por conferir.
+
+### Luiz Gama · `abolicao`
+
+**Fonte em português.** [Carta a Lúcio de Mendonça](https://literafro.letras.ufmg.br/autores/11-textos-dos-autores/651-luiz-gama-sao-paulo-25-de-julho-de-1880), São Paulo, 25/07/1880, transcrição no Literafro/UFMG, atualização de 26/08/2021. O portal remete a Lígia Fonseca Ferreira (org.), *Com a palavra, Luiz Gama*, São Paulo, Imprensa Oficial do Estado de São Paulo, 2011, pp. 199–203. A nota indica guarda do original na Biblioteca Nacional. Faltam cota, fac-símile e cotejo das intervenções ortográficas.
+
+**História da transmissão.** [Estudo de Lígia Fonseca Ferreira](https://literafro.letras.ufmg.br/autores/28-critica-de-autores-masculinos/653-luiz-gama-por-luiz-gama-carta-a-lucio-de-mendonca-ligia-fonseca-ferreira), atualizado em 24/09/2021. A carta privada atende a um pedido de informações para uma biografia. Distinguir a primeira pessoa da carta e a terceira pessoa do perfil de Mendonça. Ferreira aponta *O Estado de S. Paulo*, 13/05/1931, como possível primeira publicação da carta. A prioridade permanece em aberto. Leitura gratuita no portal, sem licença confirmada para redistribuir transcrição, notas ou estudo.
+
+**Recorte.** Nos parágrafos iniciados por “Em 1847” e “Em 1848”, separar a aprendizagem com Antônio Rodrigues do Prado Junior, a obtenção de provas da liberdade e a fuga. Após a demissão de 1868, ler “A turbulência consistia” para distinguir a defesa de pessoas livres escravizadas e o auxílio a alforrias. Que premissa adicional ligaria essas ações à obrigação de contestar uma ordem injusta? Confrontar com a voz das Leis do *Críton* sem equiparar os contextos jurídicos.
