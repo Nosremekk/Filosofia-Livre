@@ -2,7 +2,7 @@
 
 Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes e a mesma indicação de A queda do céu cumpre duas funções. A origem imediata é o [roteiro editorial](../data/roteiros.json), com 17 vínculos herdados da Missão 001 e 11 propostas de leitura desta revisão. A tabela identifica obras para busca. Os dados históricos são orientações preliminares, sem verificação de exemplar. Os títulos traduzidos servem de identificação, sem atribuição a tradução específica.
 
-**Estado comum a todas as linhas — candidato.** Nenhum exemplar consultado diretamente. Para 25 obras e para a edição portuguesa de Mênon permanecem pendentes o endereço original de cada edição, data de leitura, instituição responsável, editora, tradutor, idioma da versão efetivamente consultada, licença, integridade e condições de acesso. Não usar o ano da obra como data da edição. Sem bibliografia básica ou complementar aprovada. As tarefas de leitura orientam a seleção futura.
+**Estado comum a todas as linhas — candidato.** As traduções inglesas de Jowett e Lamb foram consultadas por amostragem. Para a tradução portuguesa conferimos o catálogo editorial. Para as demais 25 obras faltam exemplares que permitam confirmar edição, trecho, acesso e direitos. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
 
 | Tópico | Autor, obra e recorte procurado | Época e língua de partida a conferir | Critério para escolher a edição |
 |---|---|---|---|
@@ -37,7 +37,17 @@ Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes
 
 ## Mênon e o problema da definição
 
-O [anexo documental](research/EVIDENCIAS_003.md), §3, permite identificar uma candidata em inglês para `virtude` — Platão, *Meno*, tradução de Benjamin Jowett, Project Gutenberg 1643. A [ficha de edição](research/EDICOES.md) distingue datas do eBook, produção, consulta gratuita relatada e redistribuição não verificada no Brasil. A edição portuguesa continua em busca. O vínculo existente com a obra foi mantido. A edição identificada não acrescenta um segundo diálogo nem uma recomendação.
+Em 30/12/2026, o cotejo com o [eBook 1643](https://www.gutenberg.org/ebooks/1643) confirmou *Meno* de Benjamin Jowett como candidata inglesa. O controle de numeração em [Lamb, 72c](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+72c) situa a pergunta sobre o caráter comum das virtudes. A analogia das abelhas ajuda a investigar o salto da enumeração para um critério comum. O [catálogo da PUC-Rio](https://www.editora.puc-rio.br/cgi/cgilua.exe/sys/start.htm?from%5Finfo%5Findex=201&infoid=164&sid=2) identifica a tradução de Maura Iglésias (2001). As [fichas de edição](research/EDICOES.md) registram evidências de acesso diferentes, datas por formato e pendências jurídicas independentes. Permanece um único vínculo com `virtude`.
+
+## Pistas bibliográficas nas fichas universitárias
+
+As [disciplinas consultadas](CURRICULAR_RESEARCH.md) permitem orientar a busca por exemplares. Os dados abaixo são os das respectivas bibliografias. O projeto ainda precisa conferir cada volume.
+
+- FLF0228 indica *Fédon* (Universidade Federal do Pará, 2011) e *Ética a Nicômaco* (Atlas, 2009). Conferir se trazem os localizadores necessários para `formas` e `habito`.
+- FLF0268 distingue *Confissões* (M. L. J. Amarante, Paulus, 1997) e o livro XI na *Antologia de Textos Filosóficos* (Ayoub e Novaes, SEED/PR, 2009, pp. 18–56). A extensão da antologia deve ser conferida para `tempo`.
+- FLF0238 aponta *Meditações metafísicas* (Martins Fontes, 2005) e *Ensaio sobre o entendimento humano* (Fundação Calouste Gulbenkian, 1999). Verificar a divisão interna dos recortes de `duvida` e `ideias`.
+- FLF0368 cita *A teoria física* de Duhem, tradução de R. S. da Costa (EdUERJ, 2014). Verificar o trecho sobre teste de hipóteses para `refutacao`.
+- A ficha FCF009 da UFRJ cita *A queda do céu* com a grafia “David” para Kopenawa e a indicação Schwarcz, 2016. Conferir autoria, edição, tradução e paratextos no exemplar antes de usar essa referência para `traducao` ou `ensaio`.
 
 ## Pesquisa complementar
 
@@ -63,7 +73,7 @@ O pacote identifica obras, sem reproduzir folhas de rosto. Mesmo títulos de bus
 
 Os sete endereços do §3 tiveram o túnel HTTPS recusado pelo proxy em 30/12/2026 (403, relógio da instância). As ações abaixo são propostas editoriais, sem resultados de busca ou atribuição de acervo.
 
-- [Perseus Digital Library](https://www.perseus.tufts.edu/) — começar por Mênon 71e–73c e pelos dois trechos de Críton. Localizar numeração, responsáveis pelo texto grego e créditos de cada tradução em registros separados.
+- [Perseus Digital Library](https://www.perseus.tufts.edu/) — completar a colação de Mênon 71e–73c após a amostra de Lamb e verificar os dois trechos de Críton. Localizar numeração, responsáveis pelo texto grego e créditos de cada tradução em registros separados.
 - [Project Gutenberg](https://www.gutenberg.org/) — investigar versões de Confissões e Meditações. Identificar exemplar digitalizado, tradutor, idioma e jurisdição dos avisos antes de avaliar o uso no Brasil.
 - [Marxists Internet Archive](https://www.marxists.org/) — buscar a seção sobre trabalho estranhado. Distinguir termos da transcrição, organização dos manuscritos e permissão relativa à tradução.
 - [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) — contextualizar o problema da indução e o debate sobre justificação. Preferir versão arquivada datada, com autoria, revisão e referências secundárias. Retornar às seções IV e V de Hume.

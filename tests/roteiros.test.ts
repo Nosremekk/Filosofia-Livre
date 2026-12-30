@@ -52,6 +52,8 @@ test("a nota sobre a tradução inglesa mantém a lacuna em português", () => {
   const nota = notas.virtude.notaEditorial ?? "";
   assert.match(nota, /inglesa de Benjamin Jowett/);
   assert.match(nota, /1643/);
-  assert.match(nota, /buscamos uma edição em português/);
+  assert.match(nota, /buscamos uma edição em português com acesso gratuito confirmado/);
+  assert.match(nota, /Maura Iglésias/);
+  assert.match(nota, /não estabelece permissão de redistribuição no Brasil/);
   assert.throws(() => validateStudy(planos, {...roteiros, virtude: {...roteiros.virtude, notaEditorial: " "}}));
 });

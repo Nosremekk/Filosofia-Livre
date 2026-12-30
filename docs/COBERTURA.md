@@ -1,12 +1,12 @@
 # Missão 006 · cobertura e fila de revisão
 
-O [inventário de obras](BIBLIOGRAPHY_RESEARCH.md) e a [triagem por edição](research/EDICOES.md) associam uma pista primária a cada um dos 28 tópicos. Nenhum deles tem ainda uma leitura fundamental ou um comentário acadêmico aprovado. O anexo indica acesso gratuito ao Meno de Jowett. As condições de consulta ainda não foram verificadas diretamente em nenhum exemplar. Não há excesso de material complementar publicado. A prioridade de cada linha é qualitativa.
+O [inventário de obras](BIBLIOGRAPHY_RESEARCH.md) e a [triagem por edição](research/EDICOES.md) associam uma pista primária a cada um dos 28 tópicos. Nenhum deles tem ainda uma leitura fundamental ou um comentário acadêmico aprovado. A consulta ao Meno de Jowett foi gratuita. A tradução portuguesa de Iglésias foi localizada em catálogo, com acesso ao texto pendente. Não há excesso de material complementar publicado. A prioridade de cada linha é qualitativa.
 
 A coluna central funciona também como amostra da revisão acadêmica interna da Missão 007. O parecer compara objetivo, atividade e risco interpretativo. Não avalia a fidelidade a uma edição ainda não examinada.
 
 | Disciplina e IDs dos tópicos | O que testar na atividade | Curadoria necessária e diálogo interdisciplinar |
 |---|---|---|
-| Introdução · `virtude` | Pedir um critério e um caso que o contrarie. Evitar concluir que toda classificação exige uma essência. | Conferir Jowett, buscar tradução portuguesa do Mênon e comentário sobre o estatuto da definição. Filosofia e linguística. |
+| Introdução · `virtude` | Pedir um critério e um caso que o contrarie. Evitar concluir que toda classificação exige uma essência. | Cotejar Jowett com o impresso de Iglésias, verificar acesso em português e buscar comentário sobre o estatuto da definição. Filosofia e linguística. |
 | Lógica · `validade` | No piloto, a testemunha da segunda premissa pode ser um cão. Separar demonstração de exemplo favorável. | Uma introdução aberta a modelos que distinga vocabulário moderno e silogística. Matemática. |
 | Escrita · `caridade` | Separar as premissas da analogia médica de uma interpretação sobre a justiça. | Buscar traduções anotadas e uma defesa rival da analogia. Retórica e escrita. |
 | Antiga · `prazer`, `formas`, `habito` | Não igualar prazer, reminiscência e hábito. Pedir comparação apenas do papel da aprendizagem. | Carta, diálogo e tratado com numeração consistente. Pesquisar controvérsias de tradução e gênero literário. |

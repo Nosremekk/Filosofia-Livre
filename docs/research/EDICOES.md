@@ -2,7 +2,7 @@
 
 ## Como ler as fichas
 
-Cada linha representa uma obra. A chave em código aponta para a linha da [bibliografia](../BIBLIOGRAPHY_RESEARCH.md) com autoria, título de busca, localizador, língua de partida e período estimado. O parecer é uma revisão da relação entre a tarefa e o recorte informado. A fonte primária ainda não foi consultada. A edição inglesa de Mênon está identificada pelo anexo, com verificação direta pendente.
+Cada linha representa uma obra. A chave em código aponta para a linha da [bibliografia](../BIBLIOGRAPHY_RESEARCH.md) com autoria, título de busca, localizador, língua de partida e período estimado. O parecer é uma revisão da relação entre a tarefa e o recorte informado. Em Mênon houve consulta direta a textos em inglês e ao catálogo de uma tradução portuguesa. As demais linhas distinguem o recorte proposto da edição ainda por conferir.
 
 **Campos ainda sem evidência de exemplar para as outras 25 obras** — edição, editora, ano da edição, tradutor, língua da versão lida, ISBN ou DOI aplicável, URL do exemplar, licença, acesso integral e direitos de tradução. Não há autorização documentada de reprodução. O registro não determina se um texto está em domínio público. A data de criação de uma obra é insuficiente para decidir sobre a tradução. Nenhum custo de compra deve condicionar o percurso.
 
@@ -10,7 +10,7 @@ Os níveis F (fundamental), C (complementar) e P (pesquisa avançada) indicam a 
 
 | Obra e vínculos | Nível | Parecer interno e ação sobre o recorte | Conferência editorial específica |
 |---|---|---|---|
-| Mênon · `virtude` | F | Separar o pedido de definição da enumeração. Conferir se o fim em 73c basta para a resposta. | Conferir as vozes e a numeração na candidata de Jowett. Buscar em separado uma edição portuguesa. |
+| Mênon · `virtude` | F | Separar o pedido de definição da enumeração. Conferir se o fim em 73c basta para a resposta. | Cotejar a passagem de Jowett com edição numerada. Examinar o impresso de Iglésias e verificar acesso. |
 | Analíticos anteriores · `validade` | C | I.1 é pista para a noção de dedução. O contramodelo com conjuntos é uma atividade moderna do projeto. | Distinguir exemplo editorial do texto traduzido. |
 | Críton · `caridade`, `obediencia` | F | Conferir separadamente o exemplo do especialista e a voz das Leis. Atribuir o segundo argumento a Sócrates exige discussão. | Procurar ambos na mesma tradução e indicar cada recorte. |
 | Fédon · `formas` | F | Verificar onde começa o exemplo dos iguais. Não confundir padrão de comparação com prova de uma vida anterior. | Cotejar o vocabulário de semelhança. |
@@ -41,16 +41,31 @@ Os níveis F (fundamental), C (complementar) e P (pesquisa avançada) indicam a 
 
 As 28 relações ficam candidatas. Após a localização, abrir uma ficha por edição, não por título abstrato. Registrar o trecho efetivamente lido, risco de corte, adequação, alternativa acessível, evidência dos direitos e decisão por tópico. Um mesmo exemplar pode ter dois pareceres de uso distintos.
 
-## Mênon · primeira edição candidata identificada para `virtude`
+## Mênon · traduções candidatas para `virtude`
 
-**Procedência** — §3 do [anexo de 30/12/2026](EVIDENCIAS_003.md). [Registro do Project Gutenberg](https://www.gutenberg.org/ebooks/1643) e [texto UTF-8](https://www.gutenberg.org/cache/epub/1643/pg1643.txt). As duas consultas foram bloqueadas pelo proxy. A ficha transcreve dados informados pelo mantenedor, sem atestar a versão atualmente disponível.
+Consulta de 30/12/2026 pelo relógio da instância. Confrontamos o §3 dos [dois pacotes documentais](EVIDENCIAS_003.md) com as fontes abaixo. O vínculo continua no nível F proposto. A atividade pode ser feita sem compra e sem leitura em inglês.
 
-- **Obra** — Platão (Plato), diálogo procurado como Mênon. O título *Meno* identifica a versão inglesa. Permanecem por conferir o título grego em edição crítica, a base textual e a data de composição.
-- **Tradução e produção** — Benjamin Jowett (1817–1893), tradução inglesa. Sue Asscher e David Widger, produção do eBook. Project Gutenberg, eBook 1643. O anexo indica lançamento em 01/02/1999 e atualização do texto em 21/09/2008. Nenhuma dessas datas identifica a primeira publicação da tradução. Editora e ano do exemplar impresso de partida, ISBN e DOI se aplicáveis não foram informados.
-- **Consulta** — gratuidade informada no anexo, sujeita à licença do Project Gutenberg. Falta testar a integridade e a acessibilidade do arquivo. O inglês pode servir para cotejo terminológico. O exercício continua acessível sem leitura nessa língua.
-- **Redistribuição** — o registro é descrito como “Public domain in the USA”. A advertência para quem está fora dos EUA exige avaliar a legislação local. Permanecem sem autorização documentada para este projeto a reprodução no Brasil do arquivo e o reaproveitamento de sua introdução, notas e demais intervenções editoriais. Conferir a licença da versão efetivamente obtida e o uso pretendido. Nenhuma cópia hospedada.
-- **Parecer pedagógico provisório** — localizar a passagem correspondente a 71e–73c sem presumir que o eBook imprima a numeração de Stephanus. Separar introdução editorial e falas do diálogo. Verificar se a enumeração e a exigência de um critério comum ficam inteligíveis no recorte. Distinguir palavras de Sócrates, resposta de Mênon e interpretação do tradutor. Registrar alternativas de tradução para o termo vertido por “virtude” somente após cotejo das versões. A função fundamental proposta diz respeito ao problema da definição, sem recomendação da versão inglesa.
+### Meno · tradução inglesa identificada, candidata a cotejo
 
-### Edição portuguesa pendente
+- **Identificação.** [Project Gutenberg, eBook 1643](https://www.gutenberg.org/ebooks/1643), *Meno*, Plato (Platão). Tradução de Benjamin Jowett (1817–1893), produção digital de Sue Asscher e David Widger. Idioma inglês. Lançamento do eBook em 01/02/1999. A base impressa da tradução e o ano de sua primeira publicação permanecem por conferir.
+- **Versões.** O [HTML](https://www.gutenberg.org/cache/epub/1643/pg1643-images.html) indica atualização em 16/01/2013, como no dossiê. O cabeçalho do [texto simples](https://www.gutenberg.org/cache/epub/1643/pg1643.txt) informa 21/09/2008, como no anexo. A data acompanha cada arquivo. Não houve colação integral das duas versões.
+- **Amostra lida.** No HTML, após *Introduction*, procurar no diálogo *Meno* a primeira ocorrência de “swarm” na fala de Sócrates. Mênon distingue virtudes segundo idade e posição social. Sócrates usa as abelhas para perguntar o que os diferentes casos têm em comum. Para o exercício, pedir que o leitor distinga variedade de exemplos e critério de classificação, sem atribuir ao interlocutor o comentário da introdução. A amostra não exibe a numeração de Stephanus. O cotejo abaixo localiza os marcos da passagem, sem atribuir uma quebra exata de linha a Jowett.
+- **Acesso e direitos.** A consulta aos dois formatos foi gratuita. O catálogo declara domínio público nos Estados Unidos. A licença incorporada ao HTML (§§1.C–1.E) distingue a compilação, o uso da marca e as condições de circulação com identificação do Project Gutenberg, inclusive o aviso e o acesso à licença completa. O §1.D manda considerar a legislação local e não atesta o estatuto da obra fora dos EUA. Faltam análise do uso pretendido no Brasil, verificação da tradução, introdução e notas, teste de acessibilidade e revisão independente. Nenhuma autorização brasileira de redistribuição foi presumida e nenhum arquivo foi incorporado ao site.
 
-Nenhuma edição em português identificada no anexo. Obter folha de rosto, ficha catalográfica e créditos, nome do tradutor, editora, número e ano da edição, ISBN se houver, língua de partida, URL de origem e termos de acesso. Localizar o mesmo trecho, comparar escolhas terminológicas e registrar em separado direitos da tradução, das notas e da versão digital. Avaliar uma opção de consulta gratuita e solicitar revisão independente. Os dados jurídicos e editoriais de Jowett não preenchem esta ficha.
+### Meno · W. R. M. Lamb como controle da numeração
+
+Consulta por amostragem na Perseus Digital Library, Tufts University, em 30/12/2026. A página identifica *Plato in Twelve Volumes*, vol. 3, tradução inglesa de W. R. M. Lamb, Harvard University Press e William Heinemann, 1967. Apoio à entrada do texto pelo Annenberg CPB/Project. Candidata a cotejo do mesmo vínculo, sem inclusão no catálogo de recomendações.
+
+- [71d](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+71d) dá o contexto do pedido de Sócrates. [71e](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+71e) já começa com a resposta de Mênon. Para uma leitura autônoma, explicitar a pergunta antes de pedir ao estudante que avalie a lista.
+- Em [72a](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+72a) termina a enumeração. Em [72b](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+72b) aparecem as diferenças entre abelhas. Em [72c](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+72c), comparar “common character” em Lamb e “common nature” em Jowett. Qual das expressões sugere mais fortemente que uma propriedade compartilhada explica por que algo é virtude? A tradução sozinha não resolve essa questão.
+- Em [73a](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73a), Mênon hesita em estender a analogia à virtude. [73c](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73c) já inicia outra definição, pelo poder de governar. Jowett intercala um pedido de confirmação sobre a busca de uma única definição. O recorte basta para discutir o problema da enumeração. Deixar a avaliação da nova resposta para leitura ampliada. Após nova consulta, foi possível ler também [73b](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73b), sobre justiça e temperança, e [73d](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73d), onde a fala iniciada em 73c se completa e vem a objeção. Evitar encerrar a leitura no meio da frase. Falta cotejo com o grego e revisão independente.
+- Leitura gratuita no navegador. O rodapé indica [CC BY-SA 3.0 US](https://creativecommons.org/licenses/by-sa/3.0/us/) e pede que modificações no XML sejam oferecidas ao Perseus. Conferir escopo, atribuição e condições antes de qualquer reutilização. Não estender essa licença às demais versões.
+
+### Mênon · tradução portuguesa identificada em catálogo, exemplar pendente
+
+A bibliografia de [FLF0228](https://uspdigital.usp.br/jupiterweb/jupDisciplina?codcur=8010&codhab=103&sgldis=FLF0228) aponta a coedição de 2001. O [catálogo da Editora PUC-Rio](https://www.editora.puc-rio.br/cgi/cgilua.exe/sys/start.htm?from%5Finfo%5Findex=201&infoid=164&sid=2) registra *Mênon*, Platão, tradução de **Maura Iglésias**, texto grego estabelecido por John Burnet. Impresso bilíngue, Editora PUC-Rio e Edições Loyola, coleção Bibliotheca Antiqua, 2001, 120 páginas, 14 × 21 cm.
+
+1. **Exemplar.** Conferir folha de rosto, ficha catalográfica, número de edição ou reimpressão, ISBN e créditos das notas. A página consultada não exibiu ISBN.
+2. **Leitura.** Localizar 71e–73c e as páginas correspondentes. Cotejar a enumeração, a analogia e o vocabulário do critério comum com o grego e Jowett. Avaliar se é preciso ampliar o trecho e obter parecer independente.
+3. **Acesso.** Verificar uma via legítima de leitura gratuita e acessível em português. A consulta ao catálogo só comprovou os dados editoriais do impresso.
+4. **Direitos.** Examinar separadamente tradução, estabelecimento do grego, notas, reprodução e eventual arquivo digital. Não aplicar os termos de Jowett a esta edição.
