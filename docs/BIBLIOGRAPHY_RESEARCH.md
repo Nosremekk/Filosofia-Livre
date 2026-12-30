@@ -2,7 +2,7 @@
 
 Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes e a mesma indicação de A queda do céu cumpre duas funções. A origem imediata é o [roteiro editorial](../data/roteiros.json), com 17 vínculos herdados da Missão 001 e 11 propostas de leitura desta revisão. A tabela identifica obras para busca. Os dados históricos são orientações preliminares, sem verificação de exemplar. Os títulos traduzidos servem de identificação, sem atribuição a tradução específica.
 
-**Estado comum a todas as linhas — candidato.** As [fichas de versões e direitos](research/EDICOES.md) distinguem originais, traduções, amostras e registros comerciais. Entre as 16 primeiras obras, a consulta alcançou passagens de 14, o catálogo de Nāgārjuna e os metadados de Nagel. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
+**Estado comum a todas as linhas — candidato.** As [fichas de versões e direitos](research/EDICOES.md) distinguem originais, traduções, amostras e registros comerciais. Entre as 20 primeiras obras, a consulta alcançou passagens de 17. Para Nāgārjuna, Nagel e Frege há apenas evidências bibliográficas ou secundárias. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
 
 | Tópico | Autor, obra e recorte procurado | Época e língua de partida a conferir | Critério para escolher a edição |
 |---|---|---|---|
@@ -82,7 +82,7 @@ Os sete endereços do §3 foram bloqueados na primeira tentativa em 30/12/2026. 
 
 - [Perseus Digital Library](https://www.perseus.tufts.edu/) — completar a colação de Mênon 71e–73c após a amostra de Lamb e verificar os dois trechos de Críton. Localizar numeração, responsáveis pelo texto grego e créditos de cada tradução em registros separados.
 - [Project Gutenberg](https://www.gutenberg.org/) — investigar versões de Confissões e Meditações. Identificar exemplar digitalizado, tradutor, idioma e jurisdição dos avisos antes de avaliar o uso no Brasil.
-- [Marxists Internet Archive](https://www.marxists.org/) — buscar a seção sobre trabalho estranhado. Distinguir termos da transcrição, organização dos manuscritos e permissão relativa à tradução.
+- [Marxists Internet Archive](https://www.marxists.org/) — cotejar as duas traduções inglesas da seção sobre trabalho estranhado. Distinguir termos da transcrição, organização dos manuscritos e permissão relativa à tradução.
 - [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) — contextualizar o problema da indução e o debate sobre justificação. Preferir versão arquivada datada, com autoria, revisão e referências secundárias. Retornar às seções IV e V de Hume.
 - [Internet Encyclopedia of Philosophy](https://iep.utm.edu/) — contrastar definições de validade após conferir autor e política editorial. Comparar o alcance da definição com o recorte de Aristóteles.
 - [PhilPapers](https://philpapers.org/) — procurar respostas ao artigo de Nagel e estudos sobre tradução em Frege. Confirmar metadados, DOI e acesso no periódico ou editora. A indexação não garante qualidade.

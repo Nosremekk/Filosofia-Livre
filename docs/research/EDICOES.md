@@ -178,3 +178,33 @@ Na primeira seção, identificar a diferença entre prudência e dever. Na segun
 **História da transmissão.** [Estudo de Lígia Fonseca Ferreira](https://literafro.letras.ufmg.br/autores/28-critica-de-autores-masculinos/653-luiz-gama-por-luiz-gama-carta-a-lucio-de-mendonca-ligia-fonseca-ferreira), atualizado em 24/09/2021. A carta privada atende a um pedido de informações para uma biografia. Distinguir a primeira pessoa da carta e a terceira pessoa do perfil de Mendonça. Ferreira aponta *O Estado de S. Paulo*, 13/05/1931, como possível primeira publicação da carta. A prioridade permanece em aberto. Leitura gratuita no portal, sem licença confirmada para redistribuir transcrição, notas ou estudo.
 
 **Recorte.** Nos parágrafos iniciados por “Em 1847” e “Em 1848”, separar a aprendizagem com Antônio Rodrigues do Prado Junior, a obtenção de provas da liberdade e a fuga. Após a demissão de 1868, ler “A turbulência consistia” para distinguir a defesa de pessoas livres escravizadas e o auxílio a alforrias. Que premissa adicional ligaria essas ações à obrigação de contestar uma ordem injusta? Confrontar com a voz das Leis do *Críton* sem equiparar os contextos jurídicos.
+
+## De Hegel a Frege · itens 17–20
+
+**Condições do Marxists Internet Archive (MIA).** As páginas de Hegel, Marx e Beauvoir abaixo permitiram leitura gratuita. Os [termos do arquivo](https://www.marxists.org/admin/legal/terms-of-use.htm) distinguem materiais de terceiros protegidos e contribuições sob [CC BY-SA 2.0](https://www.marxists.org/admin/legal/cc/by-sa.htm). Não estender a licença da contribuição digital a um tradutor ou editor sem verificar a cadeia de direitos de cada versão.
+
+### G. W. F. Hegel · `reconhecimento`
+
+*Phänomenologie des Geistes*, Bamberg e Würzburg, 1807. A [nota da versão alemã](https://www.marxists.org/deutsch/philosophie/hegel/phaenom/index.htm) identifica o Projekt Gutenberg alemão como fonte. Comparar o [capítulo IV](https://www.marxists.org/deutsch/philosophie/hegel/phaenom/kap4.htm), *Herrschaft und Knechtschaft*, com [Lordship and Bondage](https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm) em *The Phenomenology of Mind*. A página inglesa não basta para atribuir tradução ou edição de base.
+
+Usar a numeração Φ da versão inglesa. Em 178, observar as alternativas *acknowledged* e *recognized*. Em 184, formular a condição de reciprocidade. Testar em 190–193 o que falha se apenas um lado é reconhecido como independente. Em 195–196, explicar o papel do medo, do serviço e da transformação do objeto antes de concluir se o trabalho basta para a liberdade. Localizar o trecho alemão pelo argumento, sem importar a numeração inglesa.
+
+### Karl Marx · `alienacao`
+
+[Ökonomisch-philosophische Manuskripte aus dem Jahre 1844](https://www.marxists.org/deutsch/archiv/marx-engels/1844/oek-phil/index.htm), alemão, *Werke*, Ergänzungsband, primeira parte, pp. 465–588, transcrição de Einde O’Callaghan. Primeiro manuscrito, [[Die entfremdete Arbeit]](https://www.marxists.org/deutsch/archiv/marx-engels/1844/oek-phil/1-4_frem.htm), p. 510, marcador XXII. Os colchetes da rubrica editorial importam para a atribuição do título.
+
+O [expediente da versão inglesa](https://www.marxists.org/archive/marx/works/1844/manuscripts/preface.htm) indica redação de abril a agosto de 1844, primeira publicação em 1932, tradução de Martin Milligan, Progress Publishers, Moscou, 1959, transcrição de 2000 corrigida em 2009. Ler [Estranged Labour](https://www.marxists.org/archive/marx/works/1844/manuscripts/labour.htm) separadamente da [versão de Gregor Benton](https://www.marxists.org/archive/marx/works/1844/manuscripts/index.htm). Antes de escolher entre “alienação” e “estranhamento”, acompanhar como o produto se contrapõe ao trabalhador e como a própria atividade pode lhe ser estranha. No caso fictício da cooperativa, mudar a propriedade do produto resolve também o controle do processo?
+
+### Paulo Freire · `dialogo`
+
+**Documento em português.** [Manuscritos da pedagogia do oprimido](https://acervo.paulofreire.org/handle/7891/3629), Instituto Paulo Freire, 1968. A ficha do item declara acesso público e [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br). Atribuir autoria e fonte, indicar mudanças e compartilhar adaptações sob a mesma licença ou compatível. A declaração do acervo vale para este item. Nenhuma edição comercial ou tradução foi abrangida pela conferência.
+
+**Localização por imagem.** O [arquivo FPF_OPF_09_084.pdf](https://acervo.paulofreire.org/bitstreams/90eb8506-8744-4c7f-aceb-eba60e70d509/download) tem 220 páginas. Contando desde a primeira imagem, a p. 52 apresenta o plano do capítulo II. As pp. 53–74 vão das folhas numeradas 1 a 22. Na p. 55 (folha 3), ler a enumeração de papéis do educador e dos educandos, sobretudo a escolha do conteúdo. A p. 75 abre o capítulo III. Na p. 76, examinar a relação entre ação, reflexão e palavra. Conferência por amostragem das imagens, sem transcrição integral ou colação com a edição impressa.
+
+**Uso didático.** Uma aula em que os estudantes falam muito pode manter a escolha do problema inteiramente com o professor. Usar o capítulo II para diagnosticar essa divisão de papéis e a abertura do III para discutir quais decisões e ações poderiam mudar. O [catálogo da Bloomsbury Academic](https://www.bloomsbury.com/us/pedagogy-of-the-oppressed-9781501314131/) confirma os temas dos capítulos na edição inglesa de cinquenta anos, *Pedagogy of the Oppressed*, 22/03/2018, ISBN 9781501314131. Tradução por conferir. O [registro de Sérgio Haddad](https://acervo.paulofreire.org/handle/7891/1217) no acervo é um artigo de 1997 com título semelhante.
+
+### Gottlob Frege · `referencia`
+
+**Fonte secundária.** O [verbete de Stanford sobre Frege](https://plato.stanford.edu/entries/frege/) registra *Über Sinn und Bedeutung*, alemão, *Zeitschrift für Philosophie und philosophische Kritik* 100 (1892), pp. 25–50. A bibliografia identifica *On Sense and Reference*, tradução inglesa de M. Black, em Geach e Black (orgs.), 1980, pp. 56–78. Acesso gratuito ao verbete. Texto original, tradução e direitos de reprodução ainda por conferir.
+
+O verbete contrasta a identidade trivial da estrela da manhã consigo mesma com a identificação das estrelas da manhã e da tarde. Reconstruir por que a segunda pode informar algo mesmo quando os termos designam Vênus. Conferir no artigo a função do exemplo antes de atribuir ao autor a formulação do verbete. Registrar a escolha de *reference* para *Bedeutung* ao comparar traduções portuguesas.
