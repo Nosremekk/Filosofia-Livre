@@ -1,10 +1,66 @@
 [
-  {"titulo":"Da opinião à inferência","topico":"validade","proposta":"Escreva uma conclusão e duas razões. Invente uma situação em que as razões se sustentam e a conclusão falha.","criterio":"O caso conserva as premissas com o mesmo sentido?"},
-  {"titulo":"Fichamento em duas vozes","topico":"rito","proposta":"Separe em duas colunas o que o roteiro afirma sobre o rito e o que você conclui. Marque uma palavra que exigiria cotejo de traduções.","criterio":"Outra pessoa distinguiria o texto de sua inferência?"},
-  {"titulo":"Reconstrução e alcance","topico":"necessidade","proposta":"Numere cada passo do argumento. Circule as expressões que passam de cada indivíduo ao conjunto e tente construir uma exceção.","criterio":"Você mostrou o passo contestado sem negar as premissas por antecipação?"},
-  {"titulo":"Comparar sem assimilar","topico":"inducao","proposta":"Escreva duas frases sobre o sonho e duas sobre uma previsão. Compare o tipo de evidência que resolveria cada dúvida.","criterio":"A comparação distingue percepção presente e expectativa futura?"},
-  {"titulo":"Parecer sobre uma regra","topico":"obediencia","proposta":"Defenda a obrigação de cumprir uma decisão. Depois escreva a melhor objeção de quem não teve acesso à defesa e delimite a regra.","criterio":"A revisão indica em que condições sua posição mudaria?"},
-  {"titulo":"Projeto de comparação","topico":"refutacao","proposta":"Descreva um experimento decisivo e uma explicação rival. Liste o que precisaria ler para avaliar o instrumento de medida.","criterio":"Seu plano distingue o fenômeno, o instrumento e a hipótese?"},
-  {"titulo":"Quem escolhe o começo?","topico":"conquista","proposta":"Esboce duas periodizações para a mesma história. Identifique um agente que desaparece em cada versão e formule uma pergunta de arquivo.","criterio":"Cada escolha de data tem um critério que pode ser discutido?"},
-  {"titulo":"Ensaio com memória de revisão","topico":"ensaio","proposta":"Organize pergunta, hipótese, fontes, objeção e réplica. Compare duas versões do parágrafo central e explique a revisão.","criterio":"A contribuição própria e as evidências ainda ausentes estão identificadas?"}
+  {
+    "titulo": "Da opinião à inferência",
+    "topico": "validade",
+    "proposta": "Numere as duas premissas e a conclusão. Descreva um arquivo em que apenas a conclusão seja falsa.",
+    "criterio": "O caso conserva as premissas com o mesmo sentido?",
+    "caso": "Todo parecer da comissão tem assinatura. Há textos assinados no arquivo. Logo, o arquivo contém um parecer da comissão.",
+    "resposta": "O arquivo contém somente cartas assinadas. Todos os pareceres têm assinatura, mas estão em outra sala. A assinatura é uma condição necessária para ser parecer da comissão neste exemplo. Falta mostrar que algum texto do arquivo é um desses pareceres."
+  },
+  {
+    "titulo": "Fichamento em duas vozes",
+    "topico": "rito",
+    "proposta": "Faça duas colunas, uma para o comportamento e outra para a interpretação. Escreva uma explicação rival e indique o que observaria para distingui-las.",
+    "criterio": "Outra pessoa distinguiria a observação da inferência?",
+    "caso": "Durante um mês, Rui cede a palavra a quem chegou por último. Uma observadora conclui que o gesto o tornou mais atento aos demais.",
+    "resposta": "Rui pode apenas seguir uma regra para evitar críticas. Uma conversa sem a presença de quem o avalia ajudaria a testar a hipótese. Mesmo a repetição espontânea admite outras explicações. O exemplo não traduz o conceito de rito dos Analectos."
+  },
+  {
+    "titulo": "Reconstrução e alcance",
+    "topico": "necessidade",
+    "proposta": "Considere uma reserva com dois livros. Descreva dois empréstimos possíveis e examine se podem ocorrer juntos.",
+    "criterio": "Qual passagem do argumento exige uma nova premissa?",
+    "caso": "Cada livro da reserva pode ser emprestado por um dia. A biblioteca exige que pelo menos um permaneça na sala. Uma leitora quer levar todos hoje.",
+    "resposta": "Em um dia sai o primeiro livro e fica o segundo. Em outro ocorre o inverso. Há uma ocasião para cada empréstimo, mas a regra exclui uma ocasião comum. Seria preciso justificar que as permissões podem ser combinadas."
+  },
+  {
+    "titulo": "Comparar sem assimilar",
+    "topico": "inducao",
+    "proposta": "Formule uma dúvida sobre a lembrança e outra sobre a previsão. Indique qual delas uma gravação de hoje ajudaria a resolver.",
+    "criterio": "A comparação distingue percepção presente e expectativa futura?",
+    "caso": "Uma viajante se lembra de ter ouvido o sino, mas pode ter sonhado. Ela também espera que ele toque amanhã porque tocou toda manhã nesta semana.",
+    "resposta": "Uma gravação confiável sustentaria que o sino tocou hoje. Sozinha, ela não mostra se a viajante o ouviu acordada. Tampouco exclui uma mudança de horário amanhã. A evidência de ocorrência e a regra usada para projetá-la respondem a perguntas diferentes."
+  },
+  {
+    "titulo": "Parecer sobre uma regra",
+    "topico": "obediencia",
+    "proposta": "Defenda a multa, formule uma objeção de quem não recebeu aviso e proponha uma regra revisada.",
+    "criterio": "A revisão indica em que condições sua posição mudaria?",
+    "caso": "Uma associação multa uma pessoa que faltou à assembleia. O regulamento foi aprovado por votação, mas a convocação nunca chegou à pessoa multada.",
+    "resposta": "Uma regra coletiva perde eficácia se qualquer ausência basta para afastá-la. Ainda assim, faltar sem saber da reunião difere de recusar o convite. Exigiria aviso acessível e oportunidade de recurso. Resta decidir a quem cabe demonstrar a entrega."
+  },
+  {
+    "titulo": "Projeto de comparação",
+    "topico": "refutacao",
+    "proposta": "Proponha uma comparação que separe as duas hipóteses. Escreva o resultado esperado em cada caso e uma limitação do teste.",
+    "criterio": "Seu plano distingue o fenômeno, o instrumento e a hipótese?",
+    "caso": "Um sensor registra queda de temperatura sempre que se liga um ventilador. A hipótese é que o ar esfria. Outra possibilidade é que o próprio sensor seja afetado.",
+    "resposta": "Colocaria ao lado um segundo sensor calibrado, de tecnologia diferente. Se apenas o primeiro cair, cresce a suspeita de interferência. Se ambos caírem, o resfriamento ganha apoio. Os dois ainda podem compartilhar uma fonte de erro."
+  },
+  {
+    "titulo": "Quem escolhe o começo?",
+    "topico": "conquista",
+    "proposta": "Escreva duas frases iniciais para essa história. Explique que atividade e que agente cada data torna menos visíveis. Indique uma fonte para testar a sua escolha.",
+    "criterio": "Cada data tem um critério histórico que pode ser discutido?",
+    "caso": "Uma biblioteca escolhe como marco inicial a inauguração de sua sede. Um grupo de bairro escolhe o primeiro empréstimo de livros feito em casa, dez anos antes.",
+    "resposta": "A inauguração distingue a instituição formal e pode ocultar os voluntários. Começar pelos empréstimos domésticos pode apagar o trabalho de quem garantiu acesso público. Um caderno de circulação ajudaria a investigar a continuidade entre os dois projetos."
+  },
+  {
+    "titulo": "Ensaio com memória de revisão",
+    "topico": "ensaio",
+    "proposta": "Escreva um parágrafo sobre a autoria do título. Formule uma objeção com base na carta e redija uma segunda versão, marcando o que mudou.",
+    "criterio": "A contribuição própria e as evidências ainda ausentes estão identificadas?",
+    "caso": "Uma entrevista foi publicada com um título escolhido pelo editor. Surge uma carta na qual a entrevistada aprova a publicação sem mencionar o título.",
+    "resposta": "Primeiro atribuí ao editor tanto a escolha quanto a interpretação. A carta permite objetar que a entrevistada aceitou a apresentação da entrevista. Agora atribuo ao editor a escolha documentada e deixo em aberto a concordância com o título. Procuraria uma prova que ela tivesse recebido e comentado."
+  }
 ]

@@ -4,7 +4,11 @@ Os oito períodos vêm da missão e encontram paralelo na duração indicada par
 
 Mantivemos a divisão de períodos por continuidade com a primeira versão. Há uma diferença entre o recorte da hipótese e a sequência efetiva. Linguagem permanece no sétimo período para associar a análise de Frege ao debate sobre a experiência. O estudo sistemático da mente entra antes, junto à dúvida e ao empirismo. A crítica da historiografia antecede o ensaio. A filosofia contemporânea atravessa os últimos três períodos. Cada preparação indicada a seguir é opcional. Onde não há indicação, a entrada é direta.
 
+Na revisão de 30/12/2026, o [anexo documental](research/EVIDENCIAS_003.md) acrescentou três extratos temáticos da USP e regras relatadas do bacharelado da UFRJ. Os códigos abaixo indicam uma pista de pesquisa. A numeração de seções com decimais remete ao pacote anterior, *Continuação do Goal*. As escolhas de sequência e os casos fictícios das oficinas são editoriais.
+
 ## 1º período
+
+Começamos por definições, inferências e paráfrases para que o estudante tenha como mostrar onde discorda de uma leitura. A ênfase em redação e argumentação da síntese da Unicamp (§2.2), somada aos extratos sobre leitura em FLF0113 e fichamento em FLF0115, motiva retomar a escrita a cada período.
 
 ### Introdução à Filosofia (`introducao`)
 
@@ -24,13 +28,15 @@ Premissa, conclusão e validade dedutiva. Diagramas de classes e construção de
 
 ### Leitura e escrita filosófica (`escrita`)
 
-A filologia e a redação exigem separar a voz de uma fonte da interpretação proposta. Referencial preliminar — Unicamp.
+Ao indicar o que acrescentou ao raciocínio, o leitor permite que outra pessoa conteste a interpretação sem confundi-la com o texto de partida. Referencial preliminar — Unicamp.
 
-Citação, paráfrase, premissas implícitas e argumento por analogia. Revisão da leitura após uma objeção.
+Citação, paráfrase e premissas implícitas. Reconstrução de uma analogia entre medicina e justiça. Objeção e segunda versão do argumento.
 
-- **caridade** — Separar citação, paráfrase e inferência. Preparação sugerida em `validade`. Reconhecer a forma da inferência ajuda a tornar explícita uma premissa omitida.
+- **caridade** — Explicitar a premissa que liga medicina e justiça e formular uma objeção à analogia. Preparação sugerida em `validade`. Reconhecer a forma da inferência ajuda a tornar explícita uma premissa omitida.
 
 ## 2º período
+
+O extrato de FLF0228 reúne Platão e Aristóteles, sem identificar os textos. Nossa comparação entre gêneros gregos antecede um confronto com os Analectos. Há uma pergunta comum sobre formação, mas o vocabulário do rito exige uma ficha própria. A proximidade na grade não supõe influência histórica.
 
 ### Filosofia Antiga (`antiga`)
 
@@ -38,7 +44,7 @@ A variação de gênero literário permite confrontar explicações antigas da a
 
 Formas, aprendizagem, formação do caráter e prazer. Comparação entre diálogo, tratado e carta.
 
-- **prazer** — Contrastar atividade e satisfação de desejos. Preparação sugerida em `caridade`. Distinguir afirmação de interpretação evita confundir prazer e excesso.
+- **prazer** — Ponderar uma dor presente e um benefício futuro em uma decisão que envolva amizade. Preparação sugerida em `caridade`. Distinguir afirmação de interpretação evita confundir prazer e excesso.
 - **formas** — Testar a passagem da comparação sensível à ideia de igualdade. Preparação sugerida em `virtude`. A distinção entre exemplo e definição ajuda a separar um padrão de suas instâncias.
 - **habito** — Resolver uma aparente circularidade distinguindo ato e disposição. Preparação sugerida em `rito`. Compare duas explicações do exercício sem traduzir lǐ automaticamente por hábito.
 
@@ -48,17 +54,19 @@ Ler práticas rituais junto à história da educação questiona a redução da 
 
 Rito, humanidade e educação pelo exemplo nos Analectos. Comparação de traduções de conceitos relacionais.
 
-- **rito** — Investigar a relação entre prática ritual e humanidade.
+- **rito** — Testar se o gesto ritual basta para formar uma disposição usando o caso de uma cerimônia insincera.
 
 ## 3º período
 
+A recitação de um canto introduz a passagem da Antiguidade tardia ao estudo medieval. O exercício de possibilidade prepara a leitura de uma objeção metafísica. A controvérsia indiana sobre vacuidade tem contexto próprio e não é uma etapa da escolástica.
+
 ### Filosofia Medieval e da Religião (`medieval`)
 
-O encontro entre teologia e lógica exige distinguir convicção religiosa e validade de uma inferência. Referencial preliminar — USP, Missão 002 §5.2.
+O contraste entre uma recitação e uma prova de existência ensina a distinguir descrição da experiência e inferência modal. Referencial preliminar — USP, Missão 002 §5.2.
 
-Tempo e memória na passagem da Antiguidade ao medievo. Causalidade, contingência e demonstração na escolástica.
+Tempo, criação e memória na Antiguidade tardia. Contingência e necessidade na escolástica latina. Alcance de uma demonstração em filosofia da religião.
 
-- **necessidade** — Distinguir contingência e necessidade. Preparação sugerida em `validade`. O teste de validade permite examinar trocas de quantificadores.
+- **necessidade** — Construir um caso em que cada indivíduo possa faltar, mas o conjunto não possa ficar vazio. Preparação sugerida em `validade`. O teste de validade permite examinar trocas de quantificadores.
 - **tempo** — Reconstruir o papel da memória na duração. Preparação sugerida em `caridade`. Separar a voz da pergunta da resposta evita tomar uma dificuldade como conclusão.
 
 ### Metafísica e filosofias indianas (`metafisica`)
@@ -71,6 +79,8 @@ Dependência, essência e vacuidade na tradição Madhyamaka. Reconstrução de 
 
 ## 4º período
 
+Após testar inferências necessárias, examinamos o que a experiência autoriza a esperar. Mente oferece um desvio opcional pela primeira pessoa. Quem seguir diretamente para a ciência pode retomar a indução na sexta oficina.
+
 ### Filosofia Moderna (`moderna`)
 
 Distinguir gênese psicológica e justificação prepara a análise do conhecimento. Referencial preliminar — USP, Cambridge.
@@ -82,11 +92,11 @@ Dúvida, inatismo e experiência. Comparação entre o projeto de fundamentaçã
 
 ### Teoria do Conhecimento (`epistemologia`)
 
-Explicar previsões aproxima a análise da crença do método das ciências naturais. Referencial preliminar — Harvard, USP.
+Explicar previsões aproxima a análise da crença do método das ciências naturais. Referencial preliminar — Harvard, USP, Unicamp.
 
 Experiência, expectativa e circularidade na inferência indutiva. Reconstrução da defesa da uniformidade.
 
-- **inducao** — Reconhecer circularidade na defesa da indução. Preparação sugerida em `duvida`. O exame da certeza permite avaliar uma inferência apenas provável.
+- **inducao** — Localizar a suposição de uniformidade em uma previsão e distinguir justificação de hábito. Preparação sugerida em `duvida`. O exame da certeza permite avaliar uma inferência apenas provável.
 
 ### Filosofia da Mente (`mente`)
 
@@ -98,9 +108,11 @@ Consciência, primeira pessoa e explicação objetiva. Experimento mental sobre 
 
 ## 5º período
 
+Uma regra universal pode ignorar as condições de quem a recebe. O confronto entre promessa, defesa e consentimento exige escrever uma objeção situada. O parecer pode ser elaborado mesmo por quem não escolher Direito.
+
 ### Ética (`etica`)
 
-Comparar consistência e consequência fundamenta a avaliação de deveres profissionais e jurídicos. Referencial preliminar — Harvard, USP.
+Comparar consistência e consequência fundamenta a avaliação de deveres profissionais e jurídicos. Referencial preliminar — Harvard, USP, Unicamp.
 
 Dever, intenção e universalização de máximas. Análise de uma promessa enganosa em circunstâncias variáveis.
 
@@ -108,11 +120,11 @@ Dever, intenção e universalização de máximas. Análise de uma promessa enga
 
 ### Filosofia Política e pensamento afro-brasileiro (`politica`)
 
-A história social oferece um teste para a suficiência da liberdade formal. Referencial preliminar — USP, Missão 002 §5.3.
+A distância entre o que o narrador relata e o que o leitor infere permite avaliar uma tese política sem falar em nome do autor. Referencial preliminar — USP, Missão 002 §5.3.
 
-Liberdade, escravidão e acesso à defesa no Brasil. Leitura argumentativa de uma fonte autobiográfica.
+Escravização, letramento e acesso à defesa no Brasil imperial. Testemunho de Luiz Gama e reconstrução de um argumento sobre liberdade.
 
-- **abolicao** — Examinar a relação entre direito e condições materiais. Preparação sugerida em `caridade`. Separar relato e inferência evita atribuir ao autor uma tese do leitor.
+- **abolicao** — Separar o relato autobiográfico de uma hipótese sobre letramento e acesso à defesa. Preparação sugerida em `caridade`. Separar relato e inferência evita atribuir ao autor uma tese do leitor.
 
 ### Filosofia do Direito (`direito`)
 
@@ -124,13 +136,15 @@ Obrigação política, consentimento e injustiça. Análise das razões atribuí
 
 ## 6º período
 
+FLF0368 aproxima teoria do conhecimento e ciência pelo título. A UFRJ distingue o grupo G das ofertas em ciência. Optamos por retomar a indução do quarto período em um plano para investigar uma previsão frustrada. Em paralelo, o contraste entre reconhecimento e trabalho testa os limites de uma explicação de dependência. Educação permite perguntar quem formula o problema em cada caso.
+
 ### Filosofia da Ciência (`ciencia`)
 
-O diálogo com a física mostra por que um resultado negativo admite interpretações concorrentes. Referencial preliminar — USP, Cambridge.
+Comparar instrumentos ajuda a decidir que componente de uma explicação merece revisão após uma previsão frustrada. Referencial preliminar — USP, Cambridge.
 
-Teste de previsões, instrumentos e hipóteses auxiliares. Desenho de controles para isolar uma explicação.
+Previsão, falha experimental e hipóteses auxiliares. Calibração, teste de controle e mediação técnica da observação.
 
-- **refutacao** — Identificar hipóteses auxiliares. Preparação sugerida em `inducao`. O problema da previsão prepara o exame de hipóteses auxiliares.
+- **refutacao** — Explicitar uma hipótese auxiliar e prever o resultado de um teste independente. Preparação sugerida em `inducao`. O problema da previsão prepara o exame de hipóteses auxiliares.
 
 ### Idealismo e crítica social (`social`)
 
@@ -151,6 +165,8 @@ Autoridade, diálogo e formulação de problemas. Reconstrução da crítica à 
 
 ## 7º período
 
+Antes de selecionar fontes para o ensaio, distinguimos o que uma expressão identifica, quem sustenta uma tese e quais opções o contexto permite. Autoria e periodização exigem justificativas diferentes na leitura de Hountondji e de Dussel.
+
 ### Filosofia da Linguagem e análise (`linguagem`)
 
 Uma questão da semântica mostra como nomes da astronomia podem informar de modos diferentes. Referencial preliminar — Cambridge.
@@ -165,32 +181,34 @@ A descrição da experiência complementa a análise sociológica de restriçõe
 
 Escolha, opressão e situação no existencialismo francês. Descrição comparada de possibilidades de ação.
 
-- **situacao** — Interpretar a noção de situação. Preparação sugerida em `alienacao`. A análise das condições do trabalho prepara a discussão da liberdade situada.
+- **situacao** — Descrever como uma restrição social muda as alternativas de ação e defender um juízo de responsabilidade. Preparação sugerida em `alienacao`. A análise das condições do trabalho prepara a discussão da liberdade situada.
 
 ### Filosofias africanas e latino-americanas (`historiografia`)
 
-A leitura conjunta de história e antropologia permite revisar os critérios de inclusão no cânone. Referencial preliminar — Missão 002 §5.3.
+A comparação começa com duas perguntas distintas. Quem enuncia uma tese? Que acontecimento organiza uma narrativa? Cada escolha pode ocultar vozes e conflitos. Referencial preliminar — Missão 002 §5.3.
 
-Etnofilosofia, autoria e crítica da narrativa da modernidade. Comparação das unidades de análise e dos arquivos mobilizados.
+Autoria e dissenso na crítica de Hountondji à etnofilosofia. Conquista e narrativa da modernidade em Dussel. Critérios de periodização na filosofia da história.
 
 - **autoria** — Distinguir atribuição coletiva de autoria argumentativa. Preparação sugerida em `caridade`. Distinguir a posição descrita da posição do intérprete permite localizar o desacordo.
 - **conquista** — Comparar duas periodizações e explicitar os critérios de cada uma. Preparação sugerida em `autoria`. A crítica à voz coletiva ajuda a perguntar quais agentes desaparecem de cada narrativa.
 
 ## 8º período
 
+O julgamento sobre um objeto sob duas luzes treina a passagem de descrição a avaliação. O seminário exige aplicar essa cautela a vozes e fontes. Os relatos de monografia na UFRJ (§2.4) e escrita em Cambridge (§2.6) inspiram a revisão de um ensaio autônomo, sem exigência de titulação.
+
 ### Estética e pensamento japonês (`estetica`)
 
-O exame da arquitetura e dos objetos cotidianos amplia o estudo da experiência para além da arte de museu. Referencial preliminar — Harvard, Cambridge, Missão 002 §5.3.
+Descrever uma mudança de aparência e justificar uma preferência são tarefas diferentes. A comparação permite discutir o que a tecnologia altera na experiência. Referencial preliminar — Harvard, Cambridge, Missão 002 §5.3.
 
-Percepção, iluminação e juízo estético no ensaio japonês moderno. Variação experimental do contexto visual.
+Percepção e juízo estético no ensaio japonês moderno. Iluminação artificial, materiais e transformação técnica do espaço.
 
-- **sombra** — Analisar a relação entre iluminação e juízo estético.
+- **sombra** — Descrever duas aparências de um objeto e justificar se a mudança altera seu valor estético.
 
 ### Seminário de pesquisa (`pesquisa`)
 
-O diálogo com a antropologia exige documentar autoria e limites de uma hipótese independente. Referencial preliminar — Unicamp, Oxford.
+Ao distinguir quem narra, registra e interpreta, o estudante aprende a delimitar o que suas fontes podem sustentar e a explicar por que mudou de posição. Referencial preliminar — Unicamp, UFRJ, Cambridge, Oxford.
 
-Oralidade, tradução e responsabilidade de interpretação. Delimitação de um problema, bibliografia anotada, ensaio e réplica.
+Testemunho yanomami, colaboração com o antropólogo e mediação da tradução. Problema de autoria, bibliografia anotada, objeção, réplica e revisão do ensaio.
 
-- **traducao** — Elaborar um ensaio com objeção e réplica. Preparação sugerida em `caridade`. Separar citação e reconstrução ajuda a distinguir as vozes na narrativa.
+- **traducao** — Distinguir narrador e mediador editorial e indicar que evidência mudaria a atribuição de uma afirmação. Preparação sugerida em `caridade`. Separar citação e reconstrução ajuda a distinguir as vozes na narrativa.
 - **ensaio** — Defender um argumento próprio com fontes e limites explícitos. Preparação sugerida em `traducao`. A distinção entre narrador e mediador oferece um problema delimitado para o ensaio.

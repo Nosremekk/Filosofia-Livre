@@ -65,7 +65,7 @@
       "title": "Leitura e escrita filosófica",
       "kind": "discipline",
       "objectives": [
-        "Separar citação, paráfrase e inferência."
+        "Reconstruir uma analogia, marcar a premissa acrescentada e revisar a paráfrase após uma objeção."
       ]
     },
     {
@@ -84,7 +84,7 @@
         "eixo-escrita"
       ],
       "objectives": [
-        "Separar citação, paráfrase e inferência."
+        "Explicitar a premissa que liga medicina e justiça e formular uma objeção à analogia."
       ],
       "prerequisites": [
         "validade"
@@ -95,7 +95,7 @@
       "title": "Filosofia Antiga",
       "kind": "discipline",
       "objectives": [
-        "Contrastar atividade e satisfação de desejos."
+        "Comparar como um diálogo, um tratado e uma carta justificam respostas sobre aprender e agir."
       ]
     },
     {
@@ -114,7 +114,7 @@
         "eixo-antiga"
       ],
       "objectives": [
-        "Contrastar atividade e satisfação de desejos."
+        "Ponderar uma dor presente e um benefício futuro em uma decisão que envolva amizade."
       ],
       "prerequisites": [
         "caridade"
@@ -125,7 +125,7 @@
       "title": "Pensamento chinês clássico",
       "kind": "discipline",
       "objectives": [
-        "Investigar a relação entre prática ritual e humanidade."
+        "Distinguir a execução do rito da disposição que se pretende cultivar."
       ]
     },
     {
@@ -144,7 +144,7 @@
         "eixo-china"
       ],
       "objectives": [
-        "Investigar a relação entre prática ritual e humanidade."
+        "Testar se o gesto ritual basta para formar uma disposição usando o caso de uma cerimônia insincera."
       ],
       "prerequisites": []
     },
@@ -153,7 +153,7 @@
       "title": "Filosofia Medieval e da Religião",
       "kind": "discipline",
       "objectives": [
-        "Distinguir contingência e necessidade."
+        "Reconstruir dois argumentos, um sobre a memória e outro sobre a possibilidade de ausência."
       ]
     },
     {
@@ -172,7 +172,7 @@
         "eixo-medieval"
       ],
       "objectives": [
-        "Distinguir contingência e necessidade."
+        "Construir um caso em que cada indivíduo possa faltar, mas o conjunto não possa ficar vazio."
       ],
       "prerequisites": [
         "validade"
@@ -213,7 +213,7 @@
       "title": "Filosofia Moderna",
       "kind": "discipline",
       "objectives": [
-        "Delimitar o alcance da dúvida metódica."
+        "Comparar o que se pode concluir de um sonho e da ausência de assentimento a uma ideia."
       ]
     },
     {
@@ -243,7 +243,7 @@
       "title": "Teoria do Conhecimento",
       "kind": "discipline",
       "objectives": [
-        "Reconhecer circularidade na defesa da indução."
+        "Reconstruir uma defesa da previsão e localizar a premissa em disputa."
       ]
     },
     {
@@ -262,7 +262,7 @@
         "eixo-epistemologia"
       ],
       "objectives": [
-        "Reconhecer circularidade na defesa da indução."
+        "Localizar a suposição de uniformidade em uma previsão e distinguir justificação de hábito."
       ],
       "prerequisites": [
         "duvida"
@@ -303,7 +303,7 @@
       "title": "Filosofia Política e pensamento afro-brasileiro",
       "kind": "discipline",
       "objectives": [
-        "Examinar a relação entre direito e condições materiais."
+        "Distinguir a liberdade reconhecida em lei das condições efetivas para exercê-la no Brasil escravista."
       ]
     },
     {
@@ -322,7 +322,7 @@
         "eixo-politica"
       ],
       "objectives": [
-        "Examinar a relação entre direito e condições materiais."
+        "Separar o relato autobiográfico de uma hipótese sobre letramento e acesso à defesa."
       ],
       "prerequisites": [
         "caridade"
@@ -333,7 +333,7 @@
       "title": "Filosofia da Ciência",
       "kind": "discipline",
       "objectives": [
-        "Identificar hipóteses auxiliares."
+        "Propor um controle para distinguir falha da hipótese e falha do instrumento."
       ]
     },
     {
@@ -352,7 +352,7 @@
         "eixo-ciencia"
       ],
       "objectives": [
-        "Identificar hipóteses auxiliares."
+        "Explicitar uma hipótese auxiliar e prever o resultado de um teste independente."
       ],
       "prerequisites": [
         "inducao"
@@ -363,7 +363,7 @@
       "title": "Idealismo e crítica social",
       "kind": "discipline",
       "objectives": [
-        "Comparar objetivação e alienação."
+        "Contrastar dependência no reconhecimento e perda de controle do produto do trabalho."
       ]
     },
     {
@@ -423,7 +423,7 @@
       "title": "Fenomenologia e existência",
       "kind": "discipline",
       "objectives": [
-        "Interpretar a noção de situação."
+        "Comparar a responsabilidade de dois agentes diante de possibilidades desiguais de ação."
       ]
     },
     {
@@ -442,7 +442,7 @@
         "eixo-fenomenologia"
       ],
       "objectives": [
-        "Interpretar a noção de situação."
+        "Descrever como uma restrição social muda as alternativas de ação e defender um juízo de responsabilidade."
       ],
       "prerequisites": [
         "alienacao"
@@ -453,7 +453,7 @@
       "title": "Estética e pensamento japonês",
       "kind": "discipline",
       "objectives": [
-        "Analisar a relação entre iluminação e juízo estético."
+        "Defender um juízo estético após variar a iluminação e delimitar o alcance da avaliação."
       ]
     },
     {
@@ -472,7 +472,7 @@
         "eixo-estetica"
       ],
       "objectives": [
-        "Analisar a relação entre iluminação e juízo estético."
+        "Descrever duas aparências de um objeto e justificar se a mudança altera seu valor estético."
       ],
       "prerequisites": []
     },
@@ -481,7 +481,7 @@
       "title": "Seminário de pesquisa",
       "kind": "discipline",
       "objectives": [
-        "Elaborar um ensaio com objeção e réplica."
+        "Defender uma tese, responder a uma objeção e justificar por escrito uma mudança entre versões."
       ]
     },
     {
@@ -500,7 +500,7 @@
         "eixo-pesquisa"
       ],
       "objectives": [
-        "Elaborar um ensaio com objeção e réplica."
+        "Distinguir narrador e mediador editorial e indicar que evidência mudaria a atribuição de uma afirmação."
       ],
       "prerequisites": [
         "caridade"
@@ -535,7 +535,7 @@
       "title": "Filosofias africanas e latino-americanas",
       "kind": "discipline",
       "objectives": [
-        "Investigar quem define a autoria e o ponto de partida de uma história da filosofia."
+        "Comparar critérios de atribuição de autoria e de escolha de marcos históricos."
       ]
     },
     {

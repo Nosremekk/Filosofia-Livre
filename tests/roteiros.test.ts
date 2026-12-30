@@ -46,3 +46,12 @@ test("a função proposta da leitura não pode substituir a decisão de curadori
   assert.equal(revisados.validade.nivelProposto, "Leitura complementar");
   assert.equal(revisados.ensaio.nivelProposto, "Pesquisa avançada");
 });
+
+test("a nota sobre a tradução inglesa mantém a lacuna em português", () => {
+  const { roteiros: notas } = validateStudy(planos, roteiros);
+  const nota = notas.virtude.notaEditorial ?? "";
+  assert.match(nota, /inglesa de Benjamin Jowett/);
+  assert.match(nota, /1643/);
+  assert.match(nota, /buscamos uma edição em português/);
+  assert.throws(() => validateStudy(planos, {...roteiros, virtude: {...roteiros.virtude, notaEditorial: " "}}));
+});

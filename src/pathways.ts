@@ -14,7 +14,7 @@ export const trilhas = z.array(z.strictObject({
 })).refine(rows => unique(rows.map(r => r.id)), "Trilha repetida").parse(paths);
 
 export const oficinas = z.array(z.strictObject({
-  titulo: text, topico: topic, proposta: text, criterio: text
+  titulo: text, topico: topic, caso: text, proposta: text, criterio: text, resposta: text
 })).length(view("").groups.length).parse(workshops);
 
 export function topicIds(id: string) {

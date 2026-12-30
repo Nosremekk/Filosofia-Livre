@@ -1,8 +1,16 @@
-# Oito períodos · proposta editorial da Missão 002
+# Oito períodos · revisão editorial da Missão 003
 
 Uma sequência para organizar estudos independentes, sem matrícula, créditos, diploma ou equivalência formal. A conferência das matrizes oficiais continua pendente. Consulte as [razões por disciplina](docs/CURRICULUM_JUSTIFICATION.md) e a [comparação](docs/UNIVERSITY_COMPARISON.md).
 
 O percurso de referência combina núcleo fundamental, oficinas metodológicas, história e problemas sistemáticos. Aprofundamentos investigam debates com maior autonomia. Optativas são caminhos de escolha. Nenhuma classe restringe o acesso. Cada tópico tem contexto, atividade, obra candidata e, quando útil, preparação sugerida. Os IDs abaixo compõem as rotas `/topicos/{id}/`.
+
+## Como a sequência foi revista
+
+O [anexo documental](docs/research/EVIDENCIAS_003.md) oferece indícios para conservar dois percursos que se cruzam. Em história da filosofia, a sequência da Antiguidade à discussão contemporânea passa pela Antiguidade tardia e pela formação medieval. Os [oito recortes de tradições](docs/PHILOSOPHICAL_TRADITIONS.md) têm problemas e interlocutores próprios. Em áreas sistemáticas, uma mesma prática volta em contextos diferentes. A análise de uma inferência no primeiro período, por exemplo, reaparece no estudo da necessidade, na crítica da indução e no desenho de um teste científico. Filosofia da história e da tecnologia continuam integradas a problemas de periodização, medição e iluminação. A cobertura dessas áreas ainda é inicial.
+
+Na USP, o relato sobre FLF0113 e FLF0115 sugere integrar análise textual e escrita desde o início. O bacharelado da UFRJ distingue lógica fixa de escolhas em grupos. Aqui, a lógica abre uma via de estudo, sem bloquear as demais. Mantivemos a ordem, as 21 disciplinas, os 28 eixos e os 28 tópicos. Os 25 vínculos de preparação permanecem opcionais. Nenhuma equivalência de horas, créditos ou habilitação é pressuposta.
+
+Cada [oficina](data/oficinas.json) começa com um caso fictício, propõe uma tarefa de escrita e oferece uma resposta comentada em revisão. É possível praticar sem exemplar externo. As leituras indicadas têm função proposta e aguardam parecer. O índice de bibliografia explicita os níveis ainda sem indicação. Para `virtude`, a [edição inglesa de Jowett](docs/research/EDICOES.md) é uma pista para cotejo. A edição em português continua pendente.
 
 ## 1º período
 

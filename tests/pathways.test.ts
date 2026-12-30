@@ -37,3 +37,11 @@ test("a navegação linear visita cada tópico uma vez e atravessa os períodos"
   assert.equal(view("topicos/caridade").next?.id, "prazer");
   assert.equal(view("topicos/ensaio").next, undefined);
 });
+
+test("as oficinas oferecem um caso próprio, escrita e revisão orientada", () => {
+  assert.equal(new Set(oficinas.map(o => o.caso)).size, oficinas.length);
+  for (const o of oficinas) {
+    assert.ok(o.caso && o.proposta && o.criterio && o.resposta);
+    assert.notEqual(o.resposta, o.proposta);
+  }
+});

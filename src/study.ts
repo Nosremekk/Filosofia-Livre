@@ -15,6 +15,7 @@ const note = z.strictObject({
   atividade: text,
   leitura: text,
   nivelProposto: z.enum(readingLevels),
+  notaEditorial: text.optional(),
   preparacao: z.record(text, text)
 });
 

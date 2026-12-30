@@ -13,8 +13,8 @@
   },
   "escrita": {
     "formacao": "Metodológica",
-    "ementa": "Citação, paráfrase, premissas implícitas e argumento por analogia. Revisão da leitura após uma objeção.",
-    "justificativa": "A filologia e a redação exigem separar a voz de uma fonte da interpretação proposta.",
+    "ementa": "Citação, paráfrase e premissas implícitas. Reconstrução de uma analogia entre medicina e justiça. Objeção e segunda versão do argumento.",
+    "justificativa": "Ao indicar o que acrescentou ao raciocínio, o leitor permite que outra pessoa conteste a interpretação sem confundi-la com o texto de partida.",
     "referencial": "Unicamp"
   },
   "antiga": {
@@ -31,8 +31,8 @@
   },
   "medieval": {
     "formacao": "Histórica",
-    "ementa": "Tempo e memória na passagem da Antiguidade ao medievo. Causalidade, contingência e demonstração na escolástica.",
-    "justificativa": "O encontro entre teologia e lógica exige distinguir convicção religiosa e validade de uma inferência.",
+    "ementa": "Tempo, criação e memória na Antiguidade tardia. Contingência e necessidade na escolástica latina. Alcance de uma demonstração em filosofia da religião.",
+    "justificativa": "O contraste entre uma recitação e uma prova de existência ensina a distinguir descrição da experiência e inferência modal.",
     "referencial": "USP, Missão 002 §5.2"
   },
   "metafisica": {
@@ -51,7 +51,7 @@
     "formacao": "Sistemática",
     "ementa": "Experiência, expectativa e circularidade na inferência indutiva. Reconstrução da defesa da uniformidade.",
     "justificativa": "Explicar previsões aproxima a análise da crença do método das ciências naturais.",
-    "referencial": "Harvard, USP"
+    "referencial": "Harvard, USP, Unicamp"
   },
   "mente": {
     "formacao": "Optativa",
@@ -63,12 +63,12 @@
     "formacao": "Sistemática",
     "ementa": "Dever, intenção e universalização de máximas. Análise de uma promessa enganosa em circunstâncias variáveis.",
     "justificativa": "Comparar consistência e consequência fundamenta a avaliação de deveres profissionais e jurídicos.",
-    "referencial": "Harvard, USP"
+    "referencial": "Harvard, USP, Unicamp"
   },
   "politica": {
     "formacao": "Sistemática",
-    "ementa": "Liberdade, escravidão e acesso à defesa no Brasil. Leitura argumentativa de uma fonte autobiográfica.",
-    "justificativa": "A história social oferece um teste para a suficiência da liberdade formal.",
+    "ementa": "Escravização, letramento e acesso à defesa no Brasil imperial. Testemunho de Luiz Gama e reconstrução de um argumento sobre liberdade.",
+    "justificativa": "A distância entre o que o narrador relata e o que o leitor infere permite avaliar uma tese política sem falar em nome do autor.",
     "referencial": "USP, Missão 002 §5.3"
   },
   "direito": {
@@ -79,8 +79,8 @@
   },
   "ciencia": {
     "formacao": "Sistemática",
-    "ementa": "Teste de previsões, instrumentos e hipóteses auxiliares. Desenho de controles para isolar uma explicação.",
-    "justificativa": "O diálogo com a física mostra por que um resultado negativo admite interpretações concorrentes.",
+    "ementa": "Previsão, falha experimental e hipóteses auxiliares. Calibração, teste de controle e mediação técnica da observação.",
+    "justificativa": "Comparar instrumentos ajuda a decidir que componente de uma explicação merece revisão após uma previsão frustrada.",
     "referencial": "USP, Cambridge"
   },
   "social": {
@@ -109,20 +109,20 @@
   },
   "historiografia": {
     "formacao": "Aprofundamento",
-    "ementa": "Etnofilosofia, autoria e crítica da narrativa da modernidade. Comparação das unidades de análise e dos arquivos mobilizados.",
-    "justificativa": "A leitura conjunta de história e antropologia permite revisar os critérios de inclusão no cânone.",
+    "ementa": "Autoria e dissenso na crítica de Hountondji à etnofilosofia. Conquista e narrativa da modernidade em Dussel. Critérios de periodização na filosofia da história.",
+    "justificativa": "A comparação começa com duas perguntas distintas. Quem enuncia uma tese? Que acontecimento organiza uma narrativa? Cada escolha pode ocultar vozes e conflitos.",
     "referencial": "Missão 002 §5.3"
   },
   "estetica": {
     "formacao": "Sistemática",
-    "ementa": "Percepção, iluminação e juízo estético no ensaio japonês moderno. Variação experimental do contexto visual.",
-    "justificativa": "O exame da arquitetura e dos objetos cotidianos amplia o estudo da experiência para além da arte de museu.",
+    "ementa": "Percepção e juízo estético no ensaio japonês moderno. Iluminação artificial, materiais e transformação técnica do espaço.",
+    "justificativa": "Descrever uma mudança de aparência e justificar uma preferência são tarefas diferentes. A comparação permite discutir o que a tecnologia altera na experiência.",
     "referencial": "Harvard, Cambridge, Missão 002 §5.3"
   },
   "pesquisa": {
     "formacao": "Metodológica",
-    "ementa": "Oralidade, tradução e responsabilidade de interpretação. Delimitação de um problema, bibliografia anotada, ensaio e réplica.",
-    "justificativa": "O diálogo com a antropologia exige documentar autoria e limites de uma hipótese independente.",
-    "referencial": "Unicamp, Oxford"
+    "ementa": "Testemunho yanomami, colaboração com o antropólogo e mediação da tradução. Problema de autoria, bibliografia anotada, objeção, réplica e revisão do ensaio.",
+    "justificativa": "Ao distinguir quem narra, registra e interpreta, o estudante aprende a delimitar o que suas fontes podem sustentar e a explicar por que mudou de posição.",
+    "referencial": "Unicamp, UFRJ, Cambridge, Oxford"
   }
 }

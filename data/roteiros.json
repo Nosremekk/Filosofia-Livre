@@ -1,10 +1,11 @@
 {
   "virtude": {
     "contexto": "No diálogo grego, a diversidade dos papéis sociais desafia a procura de uma só definição.",
-    "atividade": "Se todos os casos são virtudes, precisam compartilhar uma propriedade? Proponha um contraexemplo por semelhança parcial.",
+    "atividade": "Um colega diz que coragem é enfrentar o perigo. Outro lembra que alguém pode enfrentar o perigo por imprudência. Escreva uma condição que distinga os dois casos. Ela vale também para quem se recusa a correr um risco injustificado? Explique por que definir uma virtude ainda deixa em aberto o que há de comum a todas.",
     "leitura": "Platão, Mênon, 71e–73c",
     "preparacao": {},
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "O levantamento do mantenedor identifica Meno, tradução inglesa de Benjamin Jowett, Project Gutenberg, eBook 1643. O acesso gratuito foi relatado. Falta conferir o texto, separar a introdução das falas e localizar o recorte. A indicação de domínio público nos Estados Unidos não estabelece permissão de redistribuição no Brasil. Ainda buscamos uma edição em português."
   },
   "validade": {
     "contexto": "A investigação antiga do silogismo distingue o que se admite do que se segue necessariamente.",
@@ -17,7 +18,7 @@
   },
   "caridade": {
     "contexto": "Na prisão, Sócrates examina o peso da opinião da maioria.",
-    "atividade": "Se só o especialista julga bem, a maioria pode errar. Reconstrua o passo da medicina à justiça e conteste a analogia.",
+    "atividade": "Considere esta reconstrução didática. Na medicina, vale mais o juízo de quem sabe tratar do que o número de opiniões. Logo, na justiça também deveríamos ouvir quem sabe julgar. Explicite a premissa que liga os dois casos. Reescreva a conclusão após a objeção de que os critérios de competência podem diferir.",
     "leitura": "Platão, Críton, 46b–48b",
     "preparacao": {
       "validade": "Reconhecer a forma da inferência ajuda a tornar explícita uma premissa omitida."
@@ -87,7 +88,7 @@
   },
   "abolicao": {
     "contexto": "No Brasil escravista, a narrativa de Gama permite investigar o papel da alfabetização e da ação judicial.",
-    "atividade": "Se a defesa de um direito depende do acesso à escrita, a igualdade formal basta? Confronte essa hipótese com a atuação coletiva.",
+    "atividade": "Uma pessoa tem o direito de recorrer, mas não consegue redigir a petição. Uma associação passa a oferecer apoio. A igualdade formal bastava? Teste sua resposta quando o apoio depende de favores. Ao ler a carta, separe o que Gama relata da sua hipótese sobre acesso à defesa. O caso da associação é fictício.",
     "leitura": "Luiz Gama, Carta a Lúcio de Mendonça",
     "preparacao": {
       "caridade": "Separar relato e inferência evita atribuir ao autor uma tese do leitor."
@@ -139,7 +140,7 @@
   },
   "traducao": {
     "contexto": "A colaboração entre um pensador yanomami e um antropólogo envolve oralidade, escrita e tradução.",
-    "atividade": "A mediação editorial reduz necessariamente a autoridade do narrador? Distinga as vozes, procure evidência contrária e revise a tese.",
+    "atividade": "Imagine que uma narradora relata uma viagem. Ao organizar o livro, o editor acrescenta um título que atribui uma intenção à viajante. Quem sustenta essa interpretação? Indique o que mudaria se a narradora tivesse aprovado o título. Ao estudar a obra candidata, procure indícios próprios de como cada voz participa da escrita. O exemplo é fictício.",
     "leitura": "Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico",
     "preparacao": {
       "caridade": "Separar citação e reconstrução ajuda a distinguir as vozes na narrativa."
@@ -238,7 +239,7 @@
   },
   "ensaio": {
     "contexto": "Retome o debate sobre tradução e autoridade na colaboração yanomami e antropológica.",
-    "atividade": "Escolha uma passagem e duas interpretações rivais. Redija uma tese, indique a evidência que a enfraqueceria e responda à melhor objeção. Anexe uma nota explicando uma mudança entre versões.",
+    "atividade": "Escolha uma passagem e duas interpretações rivais. Se ainda não tiver uma edição, retome o caso fictício do título no roteiro de tradução. Redija uma tese, indique a evidência que a enfraqueceria e responda à melhor objeção. Anexe uma nota explicando uma mudança entre versões. Separe o exercício hipotético das conclusões que exigem pesquisa em fontes.",
     "leitura": "Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico",
     "preparacao": {
       "traducao": "A distinção entre narrador e mediador oferece um problema delimitado para o ensaio."
