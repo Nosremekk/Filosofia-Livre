@@ -4,7 +4,7 @@ import Laboratorio from "../components/Laboratorio.astro";
 import { aulas, termos } from "../lessons.ts";
 import Layout from "../components/Layout.astro";
 import { oficinas, trilhas } from "../pathways.ts";
-import { routes, view, site } from "../content.ts";
+import { routes, view, site, readingLevel } from "../content.ts";
 export function getStaticPaths() {
   return ["", ...routes].map(slug=>({params:{slug:slug || undefined}}));
 }
@@ -101,10 +101,14 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
             </div>)}
           </section>)}
         {plano && <section>
-          <h2>Bibliografia em pesquisa</h2>
-          <p>Textos primários candidatos. A seleção básica e complementar aguarda revisão.</p>
+          <h2>Bibliografia por tópico</h2>
+          <p>As pistas de leitura aguardam conferência. As recomendações identificam a edição avaliada.</p>
           <ul>{v.axes.flatMap(a => a.entries).map(t =>
-            <li><a href={"/topicos/"+t.id+"/"}>{roteiros[t.id].leitura}</a></li>)}</ul>
+            <li>
+              <a href={"/topicos/"+t.id+"/"}>{roteiros[t.id].leitura}</a> · Candidata
+              {!site.demo && view("topicos/"+t.id).materials.map(({r,l}) =>
+                <p><a href={"/topicos/"+t.id+"/#fonte-"+r.id}>{readingLevel(l)} · {r.title}</a></p>)}
+            </li>)}</ul>
         </section>}
         {v.topic && <section>
           <h2>Preparação recomendada</h2>
@@ -115,13 +119,27 @@ const periodo = v.groups.findIndex(g => g.some(d => d.id === v.item?.id));
         {v.topic && <section>
           <h2>Fontes e materiais</h2>
           {!v.materials.length && <p>Ainda não há material selecionado para este tópico.</p>}
-          {v.materials.map(({r,l}) => <article>
-            <h3>{r.title}</h3>
-            <small>{r.author} · {r.type} · {r.language ?? "Idioma não informado"}</small>
-            <p>{l.reason}</p>
-            {site.demo ? <p>Obra fictícia para demonstração. Sem indicação de estudo real.</p> :
-              <a href={r.url} rel="noreferrer">Consultar original gratuito ↗</a>}
-          </article>)}
+          {v.materials.map(({r,l}) => {
+            const ed = r.specific?.edition;
+            return <article id={"fonte-"+r.id}>
+              <h3>{r.title}</h3>
+              <p>{r.author} · {r.type}</p>
+              {site.demo ? <p>Obra fictícia para demonstração. Sem indicação de estudo real.</p> : ed && <>
+                <div class="kicker">{readingLevel(l)}</div>
+                <p>{l.reason}</p>
+                {l.locator && <p><strong>Recorte</strong> · {l.locator}</p>}
+                <p>{ed.version} · {ed.publisher} · {ed.year ?? "Sem data indicada"}</p>
+                <p>Idioma de origem · {ed.originalLanguage} · Idioma da edição · {r.language}</p>
+                {ed.translation && <p>Tradução de {ed.translation.translator} · {ed.translation.rights}</p>}
+                {ed.isbn && <p>ISBN {ed.isbn}</p>}
+                {ed.doi && <p>DOI {ed.doi}</p>}
+                {r.license && <p>Licença · {r.license}</p>}
+                {r.rights && <p>Direitos · {r.rights}</p>}
+                <p>Consulta em <time datetime={r.checked}>{r.checked?.split("-").reverse().join("/")}</time></p>
+                <a href={r.url} rel="noreferrer">Consultar edição gratuita ↗</a>
+              </>}
+            </article>
+          })}
         </section>}
         {v.topic && <nav class="steps" aria-label="Sequência sugerida dos oito períodos">
           {[v.prev, v.next].map((step, index) => {

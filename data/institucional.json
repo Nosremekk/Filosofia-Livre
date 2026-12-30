@@ -23,10 +23,10 @@
     "titulo": "Fontes e curadoria",
     "resumo": "Veja como distinguimos uma pista de leitura de um material recomendado.",
     "secoes": [
-      ["Leitura candidata", "Os títulos nos roteiros indicam obras a localizar. Um título em português não identifica uma tradução específica. A lista atual não exige a compra de nenhum livro."],
+      ["Leitura candidata", "As pistas candidatas nos roteiros indicam obras a localizar. Um título em português não identifica uma tradução específica. A lista atual não exige a compra de nenhum livro."],
       ["O que conta como revisão?", "Verificamos primeiro autoria, edição, origem, tradutor e recorte. A avaliação deve registrar o que foi lido ou assistido, a relação com o exercício, a integridade, a acessibilidade, os direitos e o parecer independente. Uma página disponível não assegura a qualidade do material."],
       ["Como se decide?", "A equipe distingue identificação, revisão, aprovação e publicação. Uma indicação pode ser suspensa ou rejeitada. Um texto primário, um comentário e uma obra de aprofundamento cumprem funções diferentes. A licença de uma obra antiga não determina os direitos de uma edição recente."],
-      ["O que está disponível?", "Os exercícios do projeto estão abertos. Até esta revisão, nenhuma edição ou videoaula externa recebeu aprovação. Confira as candidatas na bibliografia por disciplina."]
+      ["O que está disponível?", "Os exercícios do projeto estão abertos. Consulte a bibliografia por disciplina para distinguir pistas candidatas e recomendações com edição identificada."]
     ]
   },
   "privacidade": {
@@ -46,7 +46,7 @@
     "secoes": [
       ["Fontes universitárias", "A comparação inicial utiliza informações fornecidas ao projeto. A leitura direta dos documentos oficiais ainda está pendente. As ementas são propostas editoriais sem chancela das universidades mencionadas na pesquisa."],
       ["Profundidade das aulas", "Validade, necessidade e indução têm aulas piloto com exemplos, guias e resoluções em revisão. Os demais tópicos oferecem roteiros de trabalho. Uma pergunta isolada não esgota uma disciplina ou uma tradição."],
-      ["Edições, vídeos e comentários", "Os títulos servem para orientar a pesquisa. Faltam edições verificadas, contrapontos críticos e avaliação independente. Nenhuma obra externa está hospedada aqui."],
+      ["Edições, vídeos e comentários", "As indicações marcadas como candidatas aguardam conferência de edição, contrapontos críticos e avaliação independente. Nenhuma obra externa está hospedada aqui."],
       ["Testes e acessibilidade", "Os testes técnicos cobrem amostras de navegação e uso local. A experiência ainda precisa ser avaliada por estudantes e por pessoas que usam tecnologias assistivas. Não há declaração de conformidade integral."]
     ]
   }

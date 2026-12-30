@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { validate, routes, view, topics, disciplines, catalog } from "../src/content.ts";
+import { readingLevel, validate, routes, view, topics, disciplines, catalog } from "../src/content.ts";
 import raw from "../data/catalog.json" with { type:"json" };
 
 test("todas as rotas abrem diretamente, sem exigir conclusão", () => {
@@ -50,7 +50,7 @@ test("bloqueia aprovação sem evidência", () => {
   assert.throws(()=>validate({...raw, resources:[r]}));
 });
 
-test("a recomendação exige parecer além do status HTTP e decisão vigente", () => {
+function sampleResource() {
   const review = {
     identification: "confirmed", catalogued: true, availability: "available",
     pedagogy: "passed", academic: "passed", accessibility: "passed",
@@ -58,17 +58,66 @@ test("a recomendação exige parecer além do status HTTP e decisão vigente", (
     decision: "approved", publication: "recommended",
     evidence: ["Parecer simulado exclusivamente para teste"]
   };
-  function check(changes: Partial<typeof review>) {
-    return validate({...raw, resources: [{
-      id: "obra-teste", author: "Autor de teste", title: "Amostra de teste",
-      url: "https://teste.invalid/obra", type: "Livro", license: null,
-      rights: "Simulação", language: "pt", checked: "2026-01-01", access: "free",
-      links: [{unit: "validade", role: "study", reason: "Caso de teste", review: {...review, ...changes}}]
-    }]});
+  return {
+    id: "obra-teste", author: "Autor de teste", title: "Amostra de teste",
+    url: "https://teste.invalid/obra", type: "Livro", license: null,
+    rights: "Simulação", language: "pt-BR", checked: "2026-01-01", access: "free",
+    specific: {edition: {
+      version: "Exemplar de teste", publisher: "Editora de teste", year: 2025,
+      originalLanguage: "pt", translation: null
+    }},
+    links: [{unit: "validade", role: "study", reason: "Caso de teste", locator: "§ 2", review}]
+  };
+}
+
+test("a recomendação exige parecer além do status HTTP e decisão vigente", () => {
+  const sample = sampleResource();
+  function check(changes: Partial<(typeof sample.links)[number]["review"]>) {
+    const r = structuredClone(sample);
+    Object.assign(r.links[0].review, changes);
+    return validate({...raw, resources: [r]});
   }
   assert.equal(check({}).resources.length, 1);
   for (const change of [
-    {evidence: ["200", "HTTP 200"]}, {decision: "pending"}, {decision: "suspended"},
+    {evidence: ["200", "HTTP 200", "HTTP/1.1 200 OK"]}, {decision: "pending"}, {decision: "suspended"},
     {scope: "description"}, {independent: "pending"}, {rights: "failed"}
   ]) assert.throws(() => check(change), /Recurso sem aprovação pública/);
+});
+
+test("exige edição, idioma e condições de uso antes de recomendar", () => {
+  const r = sampleResource();
+  for (const changes of [{specific: undefined}, {language: null}, {rights: null}]) {
+    assert.throws(() => validate({...raw, resources: [{...r, ...changes}]}), /Edição/);
+  }
+});
+
+test("distingue idioma da edição, autoria e direitos da tradução", () => {
+  const r = sampleResource();
+  const ed = {...r.specific.edition, originalLanguage: "el"};
+  const check = (translation: unknown) => validate({...raw, resources: [
+    {...r, specific: {edition: {...ed, translation}}}
+  ]});
+  assert.throws(() => check(null), /Tradução/);
+  assert.throws(() => check({translator: "Teste", rights: " "}));
+  assert.throws(() => check({translator: " ", rights: "Teste"}));
+  const translation = {translator: "Teste", rights: "Somente consulta"};
+  const [book] = check(translation).resources;
+  assert.deepEqual(book.specific?.edition.translation, translation);
+  assert.equal(book.links[0].locator, "§ 2");
+  assert.equal(book.rights, r.rights);
+});
+
+test("a mesma edição admite níveis distintos conforme o tópico", () => {
+  const r = sampleResource();
+  const link = r.links[0];
+  const links = [
+    {...link, role: "essential"}, {...link, unit: "virtude"},
+    {...link, unit: "caridade", specific: {advanced: true}}
+  ];
+  const book = validate({...raw, resources: [{...r, links}]}).resources[0];
+  assert.deepEqual(book.links.map(readingLevel),
+    ["Leitura fundamental", "Leitura complementar", "Pesquisa avançada"]);
+  assert.throws(() => validate({...raw, resources: [
+    {...r, links: [{...links[2], role:"essential"}]}
+  ]}), /conflitante/);
 });

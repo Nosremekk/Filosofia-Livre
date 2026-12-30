@@ -37,3 +37,7 @@ Continuam pendentes o teste assistido com leitor de tela, a avaliação integral
 O carregamento das 59 rotas no teste não gerou solicitações externas ou exceções de página. Não há fluxo de conta, autenticação, telemetria de estudante ou envio de marcações. O script de progresso guarda IDs no navegador e oferece transferência manual. Os textos de resposta não são coletados. A busca por padrões comuns de credenciais e arquivos ignorados versionados não encontrou ocorrências. Essa verificação não exclui todo segredo possível.
 
 Antes de escolher hospedagem, revisar logs, retenção, HTTPS, tipos MIME e política de cabeçalhos. Não confundir instruções para buscadores com controle de acesso. Confirmar direitos do template, marcas, conteúdo autoral e materiais externos. A recomendação é manter avaliação local.
+
+## Verificação adicional da bibliografia · 30/12/2026
+
+A suíte ampliada passou em 24 testes. O build sem recomendações preservou as 59 páginas e os 1.301 links internos. Em uma cópia isolada, uma edição fictícia de teste foi associada a três tópicos com níveis diferentes. Conferimos na saída gerada os links da bibliografia e da disciplina para a ficha de cada tópico, a preservação do tradutor, dos direitos, do recorte e da data, e a ausência da ficha em um quarto tópico. O catálogo versionado continua sem recursos aprovados. A conferência de uma edição real permanece pendente.

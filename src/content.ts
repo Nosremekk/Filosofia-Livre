@@ -34,10 +34,23 @@ const review = z.object({
   independent:z.string().optional(), scope:z.string().optional(),
   accessibility:z.string().optional(), evidence:z.array(text).optional()
 });
+// Perfil bibliográfico local no ponto de extensão do contrato v3.
+const edition = z.strictObject({
+  version: text,
+  publisher: text,
+  year: z.number().int().positive().nullable(),
+  originalLanguage: z.string().regex(/^[a-z]{2,3}(-[A-Za-z0-9]+)*$/),
+  translation: z.strictObject({translator: text, rights: text}).nullable(),
+  isbn: text.optional(),
+  doi: text.optional()
+});
 const resource = z.object({
   id:text, title:text, author:text.nullable(), url, access:text, language:text.nullable(),
-  type:text, checked:text.nullable(), links:z.array(z.object({
-    unit:text, role:text, reason:text, review
+  type:text, checked:text.nullable(), license:text.nullable(), rights:text.nullable(),
+  specific: z.object({edition}).optional(),
+  links:z.array(z.object({
+    unit:text, role:text, reason:text, review, locator:text.optional(),
+    specific:z.object({advanced: z.boolean().optional()}).optional()
   }))
 });
 
@@ -91,10 +104,17 @@ export function validate(input: unknown) {
       const demo = site.demo && v.publication === "listed" && v.decision === "pending"
         && new URL(r.url).hostname === "example.org" && link.role === "study";
       if (demo) continue;
+      const ed = r.specific?.edition;
+      if (!ed || !r.language || !(r.rights || r.license))
+        throw Error("Edição, idioma ou direitos não identificados: " + r.id);
+      if (ed.originalLanguage.split("-")[0] !== r.language.split("-")[0] && !ed.translation)
+        throw Error("Tradução sem identificação: " + r.id);
+      if (link.role === "essential" && link.specific?.advanced)
+        throw Error("Nível bibliográfico conflitante: " + r.id);
       if (v.decision !== "approved" || v.publication !== "recommended" || !v.catalogued ||
           v.identification !== "confirmed" || v.scope !== "full" || v.availability !== "available" ||
           ![v.rights, v.academic, v.pedagogy, v.independent, v.accessibility].every(x=>x==="passed") ||
-          !v.evidence?.some(e => !/^(http\s*)?\d{3}$/i.test(e)) || !r.author || !r.checked ||
+          !v.evidence?.some(e => !/^(?:http(?:\/[\d.]+)?\s*)?\d{3}(?:\s+ok)?$/i.test(e)) || !r.author || !r.checked ||
           r.access !== "free" || link.role === "curriculum")
         throw Error("Recurso sem aprovação pública: " + r.id);
     }
@@ -102,6 +122,11 @@ export function validate(input: unknown) {
   if (!site.demo && site.links.some(l => new URL(l.url).hostname === "example.org"))
     throw Error("Substitua os links de demonstração");
   return data;
+}
+
+export function readingLevel(link: z.infer<typeof resource>["links"][number]) {
+  if (link.role === "essential") return "Leitura fundamental";
+  return link.specific?.advanced ? "Pesquisa avançada" : "Leitura complementar";
 }
 
 export const catalog = validate(source);
