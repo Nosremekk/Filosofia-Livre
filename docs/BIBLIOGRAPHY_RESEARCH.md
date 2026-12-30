@@ -18,7 +18,7 @@ Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes
 | vazio | Nāgārjuna, Versos fundamentais do caminho do meio, XXIV | II–III d.C., sânscrito | Registrar se a tradução é indireta e distinguir comentário de verso. |
 | duvida | Descartes, Meditações, I | 1641, latim | Identificar a versão de partida, inclusive se francesa. |
 | ideias | John Locke, Ensaio sobre o entendimento humano, I.ii | Fim do XVII, inglês | Conferir argumento do assentimento e suas respostas. |
-| inducao | Hume, Investigação sobre o entendimento humano, IV | 1748, inglês | Comparar usos de experiência e necessidade. |
+| inducao | Hume, Investigação sobre o entendimento humano, seção IV e seção V (parte I, §36) | 1748, inglês | Comparar usos de experiência e necessidade. |
 | perspectiva | Thomas Nagel, What Is It Like to Be a Bat? | 1974, inglês | Procurar o artigo integral em The Philosophical Review 83(4), 435–450. |
 | maxima | Kant, Fundamentação da metafísica dos costumes, II | 1785, alemão | Localizar a falsa promessa e a paginação da Academia. |
 | abolicao | Luiz Gama, Carta a Lúcio de Mendonça | 1880, português | Distinguir transcrição, atualização ortográfica e comentário. |
@@ -26,14 +26,14 @@ Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes
 | refutacao | Pierre Duhem, A teoria física, parte II, cap. VI | 1906, francês | Manter o exemplo físico com suas condições experimentais. |
 | reconhecimento | Hegel, Fenomenologia do espírito, §§178–196 | 1807, alemão | Confrontar termos de reconhecimento, senhorio e servidão. |
 | alienacao | Marx, Manuscritos econômico-filosóficos de 1844, Trabalho estranhado | 1844, alemão | Distinguir organização editorial e manuscrito. |
-| dialogo | Paulo Freire, Pedagogia do oprimido, cap. 2 | Década de 1960, português | Verificar se o capítulo está completo e contextualizado. |
+| dialogo | Paulo Freire, Pedagogia do oprimido, cap. 2 e início do cap. 3 | Década de 1960, português | Verificar se o capítulo está completo e contextualizado. |
 | referencia | Frege, Sobre o sentido e a referência | 1892, alemão | Justificar tradução de Sinn e Bedeutung. |
-| situacao | Simone de Beauvoir, Por uma moral da ambiguidade | 1947, francês | Localizar passagem sobre opressão e liberdade. |
+| situacao | Simone de Beauvoir, Por uma moral da ambiguidade, III.2 | 1947, francês | Localizar passagem sobre opressão e liberdade. |
 | autoria | Paulin Hountondji, Sur la philosophie africaine | Década de 1970, francês | Confrontar prefácios e revisões sobre etnofilosofia. |
-| conquista | Enrique Dussel, 1492: El encubrimiento del Otro, conferência 1 | 1992, espanhol | Distinguir exposição da tese europeia e voz crítica do autor. |
+| conquista | Enrique Dussel, 1492: El encubrimiento del Otro, preliminares e conferência 1 | 1992, espanhol | Distinguir exposição da tese europeia e voz crítica do autor. |
 | sombra | Tanizaki Jun’ichirō, Em louvor da sombra | Década de 1930, japonês | Conferir termos materiais e imagens da arquitetura. |
-| traducao | Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico | Relatos em yanomami, edição francesa de 2010 | Registrar a mediação linguística e distinguir o texto de Albert do testemunho de Kopenawa. |
-| ensaio | Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico | Mesmo volume de traducao | Cotejar o paratexto com uma passagem da narrativa e duas leituras secundárias. |
+| traducao | Davi Kopenawa e Bruce Albert, A queda do céu, cap. 1 e postscriptum | Relatos em yanomami, edição francesa de 2010 | Registrar a mediação linguística e distinguir o texto de Albert do testemunho de Kopenawa. |
+| ensaio | Davi Kopenawa e Bruce Albert, A queda do céu, cap. 1 e postscriptum | Mesmo volume de traducao | Cotejar o paratexto com uma passagem da narrativa e duas leituras secundárias. |
 
 ## Mênon e o problema da definição
 

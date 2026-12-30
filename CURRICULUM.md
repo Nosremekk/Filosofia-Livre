@@ -8,9 +8,13 @@ O percurso de referência combina núcleo fundamental, oficinas metodológicas, 
 
 O [anexo documental](docs/research/EVIDENCIAS_003.md) oferece indícios para conservar dois percursos que se cruzam. Em história da filosofia, a sequência da Antiguidade à discussão contemporânea passa pela Antiguidade tardia e pela formação medieval. Os [oito recortes de tradições](docs/PHILOSOPHICAL_TRADITIONS.md) têm problemas e interlocutores próprios. Em áreas sistemáticas, uma mesma prática volta em contextos diferentes. A análise de uma inferência no primeiro período, por exemplo, reaparece no estudo da necessidade, na crítica da indução e no desenho de um teste científico. Filosofia da história e da tecnologia continuam integradas a problemas de periodização, medição e iluminação. A cobertura dessas áreas ainda é inicial.
 
-Na USP, o relato sobre FLF0113 e FLF0115 sugere integrar análise textual e escrita desde o início. O bacharelado da UFRJ distingue lógica fixa de escolhas em grupos. Aqui, a lógica abre uma via de estudo, sem bloquear as demais. Mantivemos a ordem, as 21 disciplinas, os 28 eixos e os 28 tópicos. Os 25 vínculos de preparação permanecem opcionais. Nenhuma equivalência de horas, créditos ou habilitação é pressuposta.
+Na USP, a leitura das fichas FLF0113 e FLF0115 sugere integrar análise textual e escrita desde o início. O bacharelado da UFRJ distingue lógica fixa de escolhas em grupos. Aqui, a lógica abre uma via de estudo, sem bloquear as demais. Mantivemos a ordem, as 21 disciplinas, os 28 eixos e os 28 tópicos. Os 25 vínculos de preparação permanecem opcionais. Nenhuma equivalência de horas, créditos ou habilitação é pressuposta.
 
 Cada [oficina](data/oficinas.json) começa com um caso fictício, propõe uma tarefa de escrita e oferece uma resposta comentada em revisão. É possível praticar sem exemplar externo. As leituras indicadas têm função proposta e aguardam parecer. O índice de bibliografia explicita os níveis ainda sem indicação. Para `virtude`, a [edição inglesa de Jowett](docs/research/EDICOES.md) é uma pista para cotejo. A tradução de Maura Iglésias foi identificada no catálogo editorial. Faltam exemplar, análise da passagem e confirmação de acesso.
+
+## Como usar as notas de leitura
+
+Os 28 roteiros distinguem a atividade autoral da obra que está em pesquisa. A [triagem de edições](docs/research/EDICOES.md) motivou seis mudanças de recorte. Em `inducao` e `dialogo`, a passagem seguinte ajuda a examinar a resposta ao problema. Em `situacao` e `conquista`, o contexto permite distinguir as vozes em debate. Em `traducao` e `ensaio`, o capítulo 1 e o postscriptum do mesmo volume têm funções diferentes. A amostra permite trabalhar a narrativa inicial. A elaboração do ensaio com fontes ainda depende do acesso ao postscriptum e da leitura de duas interpretações.
 
 ## 1º período
 

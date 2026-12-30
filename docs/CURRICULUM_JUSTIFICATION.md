@@ -98,6 +98,8 @@ Experiência, expectativa e circularidade na inferência indutiva. Reconstruçã
 
 - **inducao** — Localizar a suposição de uniformidade em uma previsão e distinguir justificação de hábito. Preparação sugerida em `duvida`. O exame da certeza permite avaliar uma inferência apenas provável.
 
+O roteiro acrescenta o §36 da seção V à seção IV. O estudante deve explicar por que uma previsão parece natural e dizer separadamente se a experiência passada a justifica. A distinção prepara a discussão de hipóteses auxiliares em Duhem.
+
 ### Filosofia da Mente (`mente`)
 
 O intervalo entre explicar um mecanismo e descrever a experiência interessa à neurociência e à metafísica. Referencial preliminar — Cambridge.
@@ -125,6 +127,8 @@ A distância entre o que o narrador relata e o que o leitor infere permite avali
 Escravização, letramento e acesso à defesa no Brasil imperial. Testemunho de Luiz Gama e reconstrução de um argumento sobre liberdade.
 
 - **abolicao** — Separar o relato autobiográfico de uma hipótese sobre letramento e acesso à defesa. Preparação sugerida em `caridade`. Separar relato e inferência evita atribuir ao autor uma tese do leitor.
+
+A transcrição do Literafro permite separar o relato sobre provas de liberdade da atuação em favor de terceiros. No caso fictício da petição, pedir que se identifique a premissa normativa necessária para exigir apoio. Evitar atribuir a Gama a solução proposta pelo estudante.
 
 ### Filosofia do Direito (`direito`)
 
@@ -162,6 +166,8 @@ A pedagogia testa os limites da exposição como método da própria formação 
 Autoridade, diálogo e formulação de problemas. Reconstrução da crítica à educação bancária.
 
 - **dialogo** — Avaliar o que muda quando o estudante formula o problema. Preparação sugerida em `caridade`. Reconstruir uma tese antes de criticá-la evita identificar exposição com imposição.
+
+A página 55 do manuscrito de Freire ajuda a identificar quem escolhe o conteúdo. A p. 76 permite perguntar como a reflexão se liga à ação. Por isso o roteiro inclui a abertura do capítulo III. Como teste, mudar quem fala e manter fixa a escolha do problema.
 
 ## 7º período
 
@@ -212,6 +218,8 @@ Testemunho yanomami, colaboração com o antropólogo e mediação da tradução
 
 - **traducao** — Distinguir narrador e mediador editorial e indicar que evidência mudaria a atribuição de uma afirmação. Preparação sugerida em `caridade`. Separar citação e reconstrução ajuda a distinguir as vozes na narrativa.
 - **ensaio** — Defender um argumento próprio com fontes e limites explícitos. Preparação sugerida em `traducao`. A distinção entre narrador e mediador oferece um problema delimitado para o ensaio.
+
+Os dois roteiros usam o sumário da edição brasileira de 2015. A cena dos nomes permite distinguir voz e atribuição. Para avaliar como o livro foi composto, falta consultar a p. 512 e as seguintes. O [registro de edições](research/EDICOES.md) distingue a passagem lida da evidência ainda necessária.
 
 ## Da comparação institucional às escolhas de leitura
 

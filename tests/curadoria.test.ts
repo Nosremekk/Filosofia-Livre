@@ -109,3 +109,21 @@ test("a UFRJ separa as 13 escolhas do bacharelado de Lógica I e da licenciatura
   assert.deepEqual(totals(bachelor), [158, 2800]);
   assert.deepEqual(totals(rows(file, "Componente")), [167, 3190]);
 });
+
+test("os dois usos de cada obra compartilhada têm orientações próprias", () => {
+  const topics = rows("research/EDICOES.md", "Obra e vínculos");
+  for (const [work] of topics) {
+    const ids = Array.from(work.matchAll(/`([^`]+)`/g), match => match[1]);
+    const notes = ids.map(id => roteiros[id].notaEditorial);
+    assert.ok(notes.every(note => note?.trim()), work);
+    assert.equal(new Set(notes).size, ids.length, work);
+  }
+});
+
+test("a leitura de A queda do céu usa os localizadores do sumário da edição de 2015", () => {
+  const { traducao, ensaio } = roteiros;
+  assert.equal(traducao.leitura, ensaio.leitura);
+  assert.match(traducao.leitura, /cap\. 1 e postscriptum/);
+  assert.doesNotMatch(traducao.leitura, /Pacto etnográfico/);
+  assert.match(ensaio.notaEditorial ?? "", /Falta consultar o postscriptum/);
+});

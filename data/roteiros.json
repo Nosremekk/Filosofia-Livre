@@ -5,7 +5,7 @@
     "leitura": "Platão, Mênon, 71e–73c",
     "preparacao": {},
     "nivelProposto": "Leitura fundamental",
-    "notaEditorial": "O texto gratuito de Meno, tradução inglesa de Benjamin Jowett (Project Gutenberg, eBook 1643), traz o exemplo das abelhas no diálogo. A declaração de domínio público nos Estados Unidos não estabelece permissão de redistribuição no Brasil. O catálogo da Editora PUC-Rio identifica a tradução de Maura Iglésias. Ainda buscamos uma edição em português com acesso gratuito confirmado. Falta conferir os limites do trecho em ambas as versões."
+    "notaEditorial": "O texto gratuito de Meno, tradução inglesa de Benjamin Jowett (Project Gutenberg, eBook 1643), traz o exemplo das abelhas no diálogo. A declaração de domínio público nos Estados Unidos não estabelece permissão de redistribuição no Brasil. O catálogo da Editora PUC-Rio identifica a tradução de Maura Iglésias. Ainda buscamos uma edição em português com acesso gratuito confirmado. Na tradução de Lamb, a pergunta começa em 71d. Se quiser avaliar a resposta sobre governar, complete a fala em 73d."
   },
   "validade": {
     "contexto": "A investigação antiga do silogismo distingue o que se admite do que se segue necessariamente.",
@@ -14,7 +14,8 @@
     "preparacao": {
       "virtude": "Separar um caso de uma regra prepara o teste por contraexemplo."
     },
-    "nivelProposto": "Leitura complementar"
+    "nivelProposto": "Leitura complementar",
+    "notaEditorial": "Na tradução inglesa de Jenkinson, procure o que deve decorrer necessariamente das premissas. O teste com modelos no laboratório é uma ferramenta moderna para explorar essa exigência."
   },
   "caridade": {
     "contexto": "Na prisão, Sócrates examina o peso da opinião da maioria.",
@@ -23,7 +24,8 @@
     "preparacao": {
       "validade": "Reconhecer a forma da inferência ajuda a tornar explícita uma premissa omitida."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "Em 47b, na tradução inglesa de Fowler, o atleta consulta um treinador ou médico. Em 47d, o que precisaríamos saber para aplicar essa analogia a uma decisão sobre justiça?"
   },
   "prazer": {
     "contexto": "Na ética helenística, escolher prazeres exige avaliar suas consequências.",
@@ -32,14 +34,16 @@
     "preparacao": {
       "caridade": "Distinguir afirmação de interpretação evita confundir prazer e excesso."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "Na tradução inglesa de Hicks disponível no Internet Classics Archive, localize a classificação dos desejos. A página contém falhas de transcrição e não traz a numeração dos parágrafos. Os limites do trecho ainda precisam de conferência."
   },
   "rito": {
     "contexto": "Na tradição confuciana, lǐ e rén articulam formação pessoal e convivência. As traduções exigem comparação.",
     "atividade": "O gesto repetido pode formar uma disposição. Uma cerimônia insincera seria um contraexemplo? Delimite o alcance da tese.",
     "leitura": "Confúcio, Analectos, 3.3 e 12.1",
     "preparacao": {},
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "James Legge emprega expressões inglesas diferentes para rén nos dois ditos. Compare o que torna um rito significativo em 3.3 com a prática proposta em 12.1. Uma mudança de tradução pode mudar a relação que você percebe entre os dois."
   },
   "necessidade": {
     "contexto": "A escolástica latina discute diferentes vias para demonstrar a existência de Deus.",
@@ -48,7 +52,8 @@
     "preparacao": {
       "validade": "O teste de validade permite examinar trocas de quantificadores."
     },
-    "nivelProposto": "Pesquisa avançada"
+    "nivelProposto": "Pesquisa avançada",
+    "notaEditorial": "Na terceira via, compare a possibilidade de cada coisa deixar de existir com a de todas faltarem no mesmo instante. O texto latino do Corpus Thomisticum traz a passagem na resposta do artigo 3, registro 28318."
   },
   "vazio": {
     "contexto": "No debate budista indiano sobre as quatro verdades, discute-se a possibilidade de mudança.",
@@ -57,7 +62,8 @@
     "preparacao": {
       "validade": "Reconstruir a hipótese do oponente ajuda a acompanhar uma redução ao absurdo."
     },
-    "nivelProposto": "Pesquisa avançada"
+    "nivelProposto": "Pesquisa avançada",
+    "notaEditorial": "O catálogo da edição inglesa de Siderits e Katsura descreve explicações e comentários junto aos versos. Ainda falta examinar o capítulo XXIV para separar as objeções, a resposta e as interpretações dos comentadores."
   },
   "duvida": {
     "contexto": "Na busca seiscentista de fundamentos, a dúvida põe à prova a confiança nos sentidos.",
@@ -66,16 +72,18 @@
     "preparacao": {
       "caridade": "A paráfrase distingue uma hipótese provisória de uma crença do autor."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "A adaptação inglesa de Jonathan Bennett contém explicações e cortes. Nas páginas 1 e 2, pergunte o que permanece em dúvida quando alguém admite que pode estar sonhando diante do fogo."
   },
   "inducao": {
     "contexto": "O empirismo britânico investiga o fundamento das expectativas causais.",
     "atividade": "Usar sucessos passados para provar a uniformidade futura já presume essa uniformidade? Distinga hábito de justificação.",
-    "leitura": "Hume, Investigação sobre o entendimento humano, IV",
+    "leitura": "Hume, Investigação sobre o entendimento humano, seção IV e seção V (parte I, §36)",
     "preparacao": {
       "duvida": "O exame da certeza permite avaliar uma inferência apenas provável."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "Na edição inglesa do Project Gutenberg, eBook 9662, procure na seção IV a dificuldade de justificar uma previsão. Na seção V, parte I, §36, pergunte se explicar a expectativa pelo hábito resolve a dificuldade anterior."
   },
   "maxima": {
     "contexto": "A filosofia moral iluminista pergunta pela força obrigatória do dever.",
@@ -84,7 +92,8 @@
     "preparacao": {
       "validade": "Distinguir contradição e resultado indesejável evita confundir dois testes da máxima."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "Na tradução inglesa de Abbott, o segundo exemplo da seção II envolve uma promessa de devolver dinheiro. Ao variar as circunstâncias, explicite se a pessoa ainda sabe que não poderá cumprir a promessa."
   },
   "abolicao": {
     "contexto": "No Brasil escravista, a narrativa de Gama permite investigar o papel da alfabetização e da ação judicial.",
@@ -93,7 +102,8 @@
     "preparacao": {
       "caridade": "Separar relato e inferência evita atribuir ao autor uma tese do leitor."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "A transcrição do Literafro da UFMG remete à edição organizada por Lígia Fonseca Ferreira em 2011. Compare os relatos de 1847 e 1848 com a defesa de pessoas livres escravizadas descrita após a menção à demissão de 1868. O manuscrito ainda precisa de cotejo."
   },
   "refutacao": {
     "contexto": "Na física do início do século XX, o teste envolve instrumentos e pressupostos teóricos.",
@@ -102,7 +112,8 @@
     "preparacao": {
       "inducao": "O problema da previsão prepara o exame de hipóteses auxiliares."
     },
-    "nivelProposto": "Pesquisa avançada"
+    "nivelProposto": "Pesquisa avançada",
+    "notaEditorial": "No texto francês de 1906, procure a comparação de Foucault entre a velocidade da luz na água e no ar. Liste o que é preciso supor para passar da medição ao juízo sobre uma teoria."
   },
   "alienacao": {
     "contexto": "A crítica da economia política retoma problemas do idealismo alemão em condições industriais.",
@@ -111,7 +122,8 @@
     "preparacao": {
       "abolicao": "Comparar autonomia jurídica e controle material distingue dois sentidos de liberdade."
     },
-    "nivelProposto": "Pesquisa avançada"
+    "nivelProposto": "Pesquisa avançada",
+    "notaEditorial": "O título da seção aparece entre colchetes na transcrição alemã. Na versão inglesa de Martin Milligan, compare o controle sobre o produto com o controle sobre a própria atividade. O caso da cooperativa é uma hipótese do exercício."
   },
   "referencia": {
     "contexto": "Na lógica do fim do século XIX, a igualdade desafia uma teoria puramente referencial.",
@@ -120,32 +132,36 @@
     "preparacao": {
       "validade": "A forma da identidade permite isolar o problema do ganho de informação."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "O verbete de Stanford identifica a tradução de M. Black como On Sense and Reference. A escolha de “referência” para Bedeutung precisa ser examinada no contexto do artigo. A consulta até aqui foi ao verbete."
   },
   "situacao": {
     "contexto": "O existencialismo francês do pós-guerra interroga a liberdade diante da opressão.",
     "atividade": "Se escolhas dependem de possibilidades sociais, ainda podemos atribuir responsabilidade? Compare dois casos com opções desiguais.",
-    "leitura": "Simone de Beauvoir, Por uma moral da ambiguidade",
+    "leitura": "Simone de Beauvoir, Por uma moral da ambiguidade, III.2",
     "preparacao": {
       "alienacao": "A análise das condições do trabalho prepara a discussão da liberdade situada."
     },
-    "nivelProposto": "Pesquisa avançada"
+    "nivelProposto": "Pesquisa avançada",
+    "notaEditorial": "Na tradução inglesa de Bernard Frechtman, a seção Freedom and Liberation discute como o opressor interpreta a ausência de oposição. Que alternativas teria uma pessoa que parecesse aceitar a situação?"
   },
   "sombra": {
     "contexto": "O ensaio japonês dos anos 1930 confronta práticas arquitetônicas e eletrificação.",
     "atividade": "Compare uma tigela sob duas luzes. A mudança na experiência implica mudança de valor? Conteste a generalização cultural.",
     "leitura": "Tanizaki Jun’ichirō, Em louvor da sombra",
     "preparacao": {},
-    "nivelProposto": "Leitura complementar"
+    "nivelProposto": "Leitura complementar",
+    "notaEditorial": "Localizamos o catálogo inglês da Vintage Classics de 2025. Ainda falta identificar a tradução e conferir a passagem. A experiência com a tigela é uma proposta deste roteiro."
   },
   "traducao": {
     "contexto": "A colaboração entre um pensador yanomami e um antropólogo envolve oralidade, escrita e tradução.",
     "atividade": "Imagine que uma narradora relata uma viagem. Ao organizar o livro, o editor acrescenta um título que atribui uma intenção à viajante. Quem sustenta essa interpretação? Indique o que mudaria se a narradora tivesse aprovado o título. Ao estudar a obra candidata, procure indícios próprios de como cada voz participa da escrita. O exemplo é fictício.",
-    "leitura": "Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico",
+    "leitura": "Davi Kopenawa e Bruce Albert, A queda do céu, cap. 1 e postscriptum",
     "preparacao": {
       "caridade": "Separar citação e reconstrução ajuda a distinguir as vozes na narrativa."
     },
-    "nivelProposto": "Pesquisa avançada"
+    "nivelProposto": "Pesquisa avançada",
+    "notaEditorial": "Na amostra de 2015 da Companhia das Letras, traduzida por Beatriz Perrone-Moisés, observe como o narrador relata a recusa de um nome e a aceitação de outro. Que parte da decisão você pode atribuir a ele com base nesse relato?"
   },
   "formas": {
     "contexto": "No Fédon, o debate sobre a alma mobiliza o contraste entre coisas iguais e o igual em si.",
@@ -154,7 +170,8 @@
     "preparacao": {
       "virtude": "A distinção entre exemplo e definição ajuda a separar um padrão de suas instâncias."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "Fowler e Jowett traduzem a igualdade em termos de abstração e de absoluto, respectivamente. Em 75a–c, procure a premissa que faria o conhecimento do padrão anteceder a experiência."
   },
   "habito": {
     "contexto": "A ética aristotélica relaciona educação na pólis, hábito e deliberação.",
@@ -163,7 +180,8 @@
     "preparacao": {
       "rito": "Compare duas explicações do exercício sem traduzir lǐ automaticamente por hábito."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "Na tradução inglesa de W. D. Ross, compare a formação pelo hábito em II.1 com o papel da escolha em II.4. Duas pessoas podem agir da mesma maneira por razões diferentes."
   },
   "tempo": {
     "contexto": "Na Antiguidade tardia, Agostinho interroga a criação e o tempo por meio do exemplo de um canto.",
@@ -172,7 +190,8 @@
     "preparacao": {
       "caridade": "Separar a voz da pergunta da resposta evita tomar uma dificuldade como conclusão."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "Na versão inglesa de J. G. Pilkington, os capítulos 26 a 28 correspondem aos parágrafos 33 a 38. Ao chegar à recitação do salmo, pergunte o que muda na memória e na expectativa a cada sílaba."
   },
   "ideias": {
     "contexto": "No debate moderno sobre o inatismo, Locke discute o que se pode atribuir à mente antes da experiência.",
@@ -181,7 +200,8 @@
     "preparacao": {
       "duvida": "A dúvida sobre o que sabemos permite separar origem e certeza de uma ideia."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "No livro I, capítulo II, §5 do texto inglês, separe a capacidade de aprender uma verdade da afirmação de que ela já está inscrita na mente. Examine a resposta sobre o uso da razão nos parágrafos seguintes."
   },
   "perspectiva": {
     "contexto": "O debate sobre consciência na década de 1970 interroga o alcance de uma descrição objetiva da ecolocalização.",
@@ -190,7 +210,8 @@
     "preparacao": {
       "duvida": "O contraste entre experiência em primeira pessoa e evidência externa orienta o experimento mental."
     },
-    "nivelProposto": "Pesquisa avançada"
+    "nivelProposto": "Pesquisa avançada",
+    "notaEditorial": "Localizamos o artigo de 1974 pelo DOI 10.2307/2183914. As bibliografias consultadas divergem sobre a última página. Falta conferir o texto integral antes de atribuir ao autor uma conclusão sobre os limites da explicação física."
   },
   "obediencia": {
     "contexto": "O diálogo platônico encena as Leis de Atenas diante da possibilidade de fuga de Sócrates.",
@@ -199,7 +220,8 @@
     "preparacao": {
       "abolicao": "O problema do acesso desigual à defesa testa o pressuposto de consentimento."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "Em 50a, Sócrates dá voz às Leis. Na tradução inglesa de Fowler, compare a alternativa entre persuadir e obedecer em 51b–c com a ideia de acordo em 52a. Quem assume cada compromisso?"
   },
   "reconhecimento": {
     "contexto": "Hegel aborda a formação da consciência de si em uma relação assimétrica de dominação e trabalho.",
@@ -208,16 +230,18 @@
     "preparacao": {
       "abolicao": "O contraste com a história brasileira ajuda a marcar os limites de uma figura conceitual."
     },
-    "nivelProposto": "Pesquisa avançada"
+    "nivelProposto": "Pesquisa avançada",
+    "notaEditorial": "A numeração segue a versão inglesa do Marxists Internet Archive. Compare o reconhecimento recíproco em 184 com a assimetria em 190–193. Ainda falta identificar o tradutor dessa versão."
   },
   "dialogo": {
     "contexto": "Na pedagogia brasileira de Paulo Freire, a crítica à educação bancária põe em questão quem pode nomear a experiência.",
     "atividade": "Se memorizar uma resposta não ensina a investigar, toda exposição impede autonomia? Transforme uma definição pronta em pergunta e explicite o papel docente.",
-    "leitura": "Paulo Freire, Pedagogia do oprimido, cap. 2",
+    "leitura": "Paulo Freire, Pedagogia do oprimido, cap. 2 e início do cap. 3",
     "preparacao": {
       "caridade": "Reconstruir uma tese antes de criticá-la evita identificar exposição com imposição."
     },
-    "nivelProposto": "Leitura fundamental"
+    "nivelProposto": "Leitura fundamental",
+    "notaEditorial": "O Instituto Paulo Freire disponibiliza o manuscrito de 1968 sob CC BY-SA 4.0. Na página 55 do arquivo, observe quem escolhe o conteúdo. Na página 76, examine a relação entre ação e reflexão. A licença se refere ao manuscrito disponibilizado pelo acervo."
   },
   "autoria": {
     "contexto": "Na filosofia africana do século XX, Hountondji contesta a apresentação de povos inteiros como sujeitos de um pensamento unânime.",
@@ -226,24 +250,27 @@
     "preparacao": {
       "caridade": "Distinguir a posição descrita da posição do intérprete permite localizar o desacordo."
     },
-    "nivelProposto": "Pesquisa avançada"
+    "nivelProposto": "Pesquisa avançada",
+    "notaEditorial": "O sumário da segunda edição inglesa de 1996 distingue a introdução de Abiola Irele dos capítulos de Hountondji. Falta conferir o texto e sua relação com a edição francesa antes de atribuir uma tese ao autor."
   },
   "conquista": {
     "contexto": "Na América Latina, Dussel investiga a relação entre a conquista e a narrativa europeia de emancipação.",
     "atividade": "Se a expansão colonial condiciona a centralidade europeia, uma explicação interna basta? Teste também os limites de escolher um único marco continental.",
-    "leitura": "Enrique Dussel, 1492: El encubrimiento del Otro, conferência 1",
+    "leitura": "Enrique Dussel, 1492: El encubrimiento del Otro, preliminares e conferência 1",
     "preparacao": {
       "autoria": "A crítica à voz coletiva ajuda a perguntar quais agentes desaparecem de cada narrativa."
     },
-    "nivelProposto": "Pesquisa avançada"
+    "nivelProposto": "Pesquisa avançada",
+    "notaEditorial": "Nos preliminares, procure o papel de 1492 na explicação da modernidade. Na abertura da primeira parte, Dussel avisa que vai reconstruir a perspectiva europeia. Marque onde muda a voz do argumento."
   },
   "ensaio": {
     "contexto": "Retome o debate sobre tradução e autoridade na colaboração yanomami e antropológica.",
     "atividade": "Escolha uma passagem e duas interpretações rivais. Se ainda não tiver uma edição, retome o caso fictício do título no roteiro de tradução. Redija uma tese, indique a evidência que a enfraqueceria e responda à melhor objeção. Anexe uma nota explicando uma mudança entre versões. Separe o exercício hipotético das conclusões que exigem pesquisa em fontes.",
-    "leitura": "Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico",
+    "leitura": "Davi Kopenawa e Bruce Albert, A queda do céu, cap. 1 e postscriptum",
     "preparacao": {
       "traducao": "A distinção entre narrador e mediador oferece um problema delimitado para o ensaio."
     },
-    "nivelProposto": "Pesquisa avançada"
+    "nivelProposto": "Pesquisa avançada",
+    "notaEditorial": "Na edição de 2015, o sumário indica o postscriptum “Quando eu é um outro (e vice-versa)” na página 512. A amostra permite ler o início do capítulo 1. Falta consultar o postscriptum para avaliar o que a colaboração editorial permite concluir."
   }
 }
