@@ -51,7 +51,12 @@ As [disciplinas consultadas](CURRICULAR_RESEARCH.md) permitem orientar a busca p
 
 ## Pesquisa complementar
 
-A [lista de consultas](research/CONSULTAS.md) registra os alvos 34–44. Buscar na Brasiliana e nos repositórios a tradição textual da carta de Gama. Confrontar o recorte de lógica com as entradas indicadas de Stanford e da Internet Encyclopedia of Philosophy. Consultar SciELO e PhilPapers para identificar divergências interpretativas e retornar ao periódico ou editora de origem. Conferir edição, acesso e direitos individualmente nos acervos digitais. Os dois alvos de enciclopédia tampouco foram recuperados. Nenhuma das buscas fornece, por si, uma leitura recomendada.
+**Piloto de lógica, `validade`.** Em 30/12/2026, foram lidas por amostragem duas fontes secundárias em inglês, com acesso gratuito. Permanecem em triagem, fora da contagem de obras primárias.
+
+- [*Classical Logic*, §4, Semantics](https://plato.stanford.edu/entries/logic-classical/#Sem), Stewart Shapiro e Teresa Kouri Kissel, *Stanford Encyclopedia of Philosophy*. Primeira publicação em 16/09/2000, revisão substancial em 17/06/2026. O trecho sobre consequência semântica exige que toda interpretação que satisfaça as premissas também satisfaça a conclusão. No laboratório, uma interpretação com premissas verdadeiras e conclusão falsa basta para refutar a validade. Um caso favorável isolado não basta para estabelecê-la.
+- [*Validity and Soundness*](https://iep.utm.edu/val-snd/), *Internet Encyclopedia of Philosophy*, abertura e “Author Information”. O endereço 39 da [lista original](research/CONSULTAS.md) retornou HTTP 404. A página recuperada declara autoria anônima e procura substituição. Não foi localizada data de revisão. A definição inicial distingue validade de solidez, que exige ainda a verdade efetiva das premissas. Usar essa distinção para perguntar se é preciso acreditar nas premissas para testar a inferência.
+
+Os trechos se complementam. Ainda falta um comentário histórico para distinguir semântica moderna e silogística aristotélica, além de leitura em português e parecer independente. As páginas apresentam avisos de direitos autorais. Não presumir autorização de redistribuição. Para `abolicao`, localizar a cadeia de transmissão da carta de Gama na Brasiliana e nos repositórios. Buscar interpretações divergentes em periódicos e conferir os originais.
 
 ## Triagem de recortes · Missão 003
 

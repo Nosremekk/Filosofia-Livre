@@ -14,7 +14,14 @@ Os cinco registros são **candidatos**. Rótulos e vínculo com a UFJF foram inf
 
 ## Conferência de 30/12/2026
 
-Para cada vídeo acima, a única evidência de identificação continua sendo o §8.3 da Missão 002. Os cinco endereços e os cinco pontos de pesquisa abaixo retornaram recusa do proxy (CONNECT 403) antes da entrega de metadados ou áudio. Data de publicação, autoria, idioma e duração ficam pendentes individualmente. Nenhuma palestra foi classificada como curso. A data desta seção indica a nova tentativa pelo relógio da instância.
+A [página de extensão do Departamento de Filosofia da UFJF](https://www2.ufjf.br/filosofia/extensao/) foi recuperada na retomada. Os cinco identificadores dos links curtos da instituição coincidem com os endereços originais da tabela. Na seção de atividades do professor Antônio Campolina, a UFJF distingue dois contextos.
+
+- **História da Filosofia Medieval I (FIL059).** As duas partes de Santo Agostinho aparecem nessa ordem entre as conferências introdutórias. Conferir se alguma trata do livro XI antes de associá-la a `tempo`.
+- **Ética (FIL012).** Rosenzweig, Buber e Levinas constam entre as aulas abertas. O rótulo institucional é “Martim Buber.”, enquanto o §8.3 traz “Martin Buber”. O identificador é o mesmo. Verificar o título no próprio vídeo.
+
+A página também situa a série sobre cultura em Estética (FIL032), na seção do professor Humberto Schubert Coelho. “Arte e beleza” aparece em três partes. A série permanece como pista de pesquisa fora dos cinco vínculos.
+
+A tentativa inicial foi bloqueada. Em nova consulta aos metadados oEmbed do YouTube, os cinco pedidos receberam CONNECT 403. O agrupamento institucional não confirma quem fala em cada gravação nem a conta que a publicou. Permanecem pendentes data, autoria individual, duração, idioma, legendas, condições de uso, minutagem e avaliação integral. Não houve visualização ou aprovação.
 
 Fontes indicadas pelo mantenedor no §6 da continuação da Missão 003 — [UFBA](https://www.youtube.com/@ufbaphilosophylectures4264), [FFLCH](https://www.youtube.com/@uspfflch), [extensão da UFJF](https://www2.ufjf.br/filosofia/extensao/), [UFSC](https://fil.cfh.ufsc.br/videos/) e [Univesp Integra](https://apps.univesp.br/integra/). Ao receber novos links do mantenedor, distinguir quem publica de quem apresenta e registrar se a análise alcançou metadados, uma amostra ou a íntegra.
 

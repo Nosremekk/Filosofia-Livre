@@ -7,7 +7,7 @@ A coluna central funciona também como amostra da revisão acadêmica interna da
 | Disciplina e IDs dos tópicos | O que testar na atividade | Curadoria necessária e diálogo interdisciplinar |
 |---|---|---|
 | Introdução · `virtude` | Pedir um critério e um caso que o contrarie. Evitar concluir que toda classificação exige uma essência. | Cotejar Jowett com o impresso de Iglésias, verificar acesso em português e buscar comentário sobre o estatuto da definição. Filosofia e linguística. |
-| Lógica · `validade` | No piloto, a testemunha da segunda premissa pode ser um cão. Separar demonstração de exemplo favorável. | Uma introdução aberta a modelos que distinga vocabulário moderno e silogística. Matemática. |
+| Lógica · `validade` | No piloto, a testemunha da segunda premissa pode ser um cão. Separar demonstração de exemplo favorável. | Cotejar a semântica apresentada em Stanford com um comentário sobre a silogística. Matemática. |
 | Escrita · `caridade` | Separar as premissas da analogia médica de uma interpretação sobre a justiça. | Buscar traduções anotadas e uma defesa rival da analogia. Retórica e escrita. |
 | Antiga · `prazer`, `formas`, `habito` | Não igualar prazer, reminiscência e hábito. Pedir comparação apenas do papel da aprendizagem. | Carta, diálogo e tratado com numeração consistente. Pesquisar controvérsias de tradução e gênero literário. |
 | Pensamento chinês · `rito` | Uma cerimônia insincera permite distinguir condição necessária e suficiente. | Cotejar textos comentados e estudos de especialistas de língua chinesa. História da educação. |
@@ -30,6 +30,6 @@ A coluna central funciona também como amostra da revisão acadêmica interna da
 
 ## Histórico e prioridades
 
-Na Missão 002 foram anotadas pistas. Na 003 foram examinados os recortes propostos. Nesta rodada a amostra foi confrontada com os objetivos dos planos. Nenhuma aprovação foi emitida. A [fila audiovisual](research/VIDEO_CANDIDATES.md) segue com cinco vídeos. Não houve nova indicação. Nenhum curso, aula, palestra ou playlist foi identificado diretamente.
+Na Missão 002 foram anotadas pistas. Na 003 foram examinados os recortes propostos. Nesta rodada a amostra foi confrontada com os objetivos dos planos. Nenhuma aprovação foi emitida. A [fila audiovisual](research/VIDEO_CANDIDATES.md) segue com cinco vídeos. Não houve nova indicação. A página da UFJF confirmou os cinco links e suas disciplinas, sem avaliação das gravações.
 
 Priorizar validade e abolição, pois exercitam dois tipos diferentes de evidência, formal e histórica. No primeiro, exigir um comentário que distinga as duas linguagens da lógica. No segundo, documentar a cadeia de transmissão e a autoria da interpretação. Em ambos, buscar uma alternativa gratuita e registrar o que se leu antes de uma recomendação. Faltam perspectivas de mulheres, pesquisadores atuais e interlocutores de cada tradição. Uma menção no plano não corrige a lacuna de leitura.
