@@ -38,6 +38,8 @@ Na USP, FLF0388 reúne ética e política, e FLF0368 reúne conhecimento e ciên
 
 “Significado” foi agrupado em linguagem e “teoria do conhecimento” em epistemologia como aproximações analíticas. Na revisão de 30/12/2026, o §2.2 acrescentou introdução, epistemologia e ética na Unicamp. Monografia na UFRJ (§2.4) e ensaios e possível dissertação em Cambridge (§2.6) contam como escrita. Não permitem deduzir uma disciplina de metodologia. História sem recorte na Unicamp e em Harvard não foi desmembrada em períodos. A indicação de matrizes por turno na UFMG não descreve o conteúdo de nenhuma delas. A menção de estudos clássicos em Oxford não estabelece exigência de grego ou latim.
 
+O [quadro por código e grupo](CURRICULUM_JUSTIFICATION.md#da-comparação-institucional-às-escolhas-de-leitura) localiza os problemas correspondentes no projeto e indica o limite de cada associação. Em particular, a repetição de FLF0388 e FLF0368 em áreas diferentes não representa códigos adicionais.
+
 ## Dez consequências para o desenho editorial
 
 1. Lógica aparece em quatro relatos. Conhecimento, ética, política e estética aparecem em pelo menos três. A amostra selecionada não permite estimar prevalência nacional.

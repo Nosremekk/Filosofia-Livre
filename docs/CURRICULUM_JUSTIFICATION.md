@@ -212,3 +212,33 @@ Testemunho yanomami, colaboração com o antropólogo e mediação da tradução
 
 - **traducao** — Distinguir narrador e mediador editorial e indicar que evidência mudaria a atribuição de uma afirmação. Preparação sugerida em `caridade`. Separar citação e reconstrução ajuda a distinguir as vozes na narrativa.
 - **ensaio** — Defender um argumento próprio com fontes e limites explícitos. Preparação sugerida em `traducao`. A distinção entre narrador e mediador oferece um problema delimitado para o ensaio.
+
+## Da comparação institucional às escolhas de leitura
+
+Este quadro relaciona os títulos e extratos do [anexo de 30/12/2026](CURRICULAR_RESEARCH.md) aos [problemas do projeto](../CURRICULUM.md). Os códigos e grupos vêm do relato sobre os bacharelados. As correspondências e as lacunas são interpretações editoriais. Um ID indica onde estudar uma pergunta. Não representa equivalência de disciplina, crédito ou carga horária. A [matriz](UNIVERSITY_COMPARISON.md) distingue a disciplina fixa das escolhas por grupo.
+
+| Área a comparar | USP no anexo | UFRJ no anexo | Tópicos do projeto | Decisão e limite |
+|---|---|---|---|---|
+| Introdução e escrita | FLF0113, FLF0115 | Seminários, argumentação e escrita | `virtude`, `caridade`, `ensaio` | Retomar a reconstrução do argumento no ensaio final. O extrato sobre leitura estrutural motiva uma prática, sem identificar Mênon como bibliografia da USP. |
+| Filosofia Geral | FLF0114, FLF0116 | Sem correspondência estabelecida | Em aberto | As duas URLs são derivadas. Aguardar os programas antes de decidir se há uma lacuna de conteúdo ou apenas de nomenclatura. |
+| Lógica | FLF0258 | Lógica I, fixa | `validade`, `necessidade` | Usar o contramodelo e depois testar o alcance dos quantificadores. Conferir se as ementas abrangem outras técnicas. O nome Lógica I não resolve essa questão. |
+| Antiga | FLF0228 | A, duas escolhas | `formas`, `habito`, `prazer` | O extrato menciona Platão e Aristóteles. A inclusão de Epicuro é decisão própria. Três tópicos de uma disciplina não reproduzem duas escolhas de curso. |
+| Medieval | FLF0268 | B, duas escolhas | `tempo`, `necessidade` | Distinguir o problema tardo-antigo da memória da prova escolástica. Falta confronto com uma tradição medieval não latina. |
+| Moderna | FLF0238, FLF0239 | C, duas escolhas | `duvida`, `ideias`, `inducao` | Comparar origem de ideias e justificação de crenças. A divisão I e II não permite distribuir autores entre os dois códigos. |
+| Contemporânea | FLF0248 | D, duas escolhas | `referencia`, `situacao`, `autoria` | Explicitar os diferentes problemas de significado, liberdade e historiografia. Os casos não compõem uma história contínua do período. |
+| Estética | FLF0218 | E, uma escolha | `sombra` | O exercício sobre iluminação distingue aparência e valor. Falta um contraponto à interpretação do ensaio japonês. |
+| Ética | FLF0388 | F, uma escolha | `habito`, `maxima` | Confrontar formação do caráter e universalização. A mesma ficha da USP aparece também em política. |
+| Teoria do Conhecimento | FLF0368 | G, uma escolha | `duvida`, `inducao` | Separar a memória de uma ocorrência da regra de projeção. Voltar a essa diferença no teste de uma previsão. |
+| Metafísica | Sem código específico demonstrado | H, uma escolha | `necessidade`, `vazio` | Comparar dois sentidos de dependência mantendo distintos os contextos escolástico e Madhyamaka. A falta de código não prova ausência na USP. |
+| Política | FLF0388 | I, uma escolha | `abolicao`, `obediencia` | Separar a atribuição de consentimento da possibilidade material de defesa. A leitura de Luiz Gama é escolha editorial. |
+| Ciência | FLF0368 | Oferta complementar | `refutacao` | O exercício do sensor exige propor um controle. Verificar se um resultado discrimina as hipóteses sem presumir a confiabilidade de ambos os instrumentos. |
+| Teoria das Ciências Humanas | FLF0278 | Sem correspondência estabelecida | `conquista`, `traducao` | Há perguntas sobre arquivo e mediação de testemunhos. Elas não bastam para afirmar cobertura da área. Aguardar a ementa para avaliar o tratamento de método e explicação. |
+
+### Teste de progressão entre o quarto e o sexto períodos
+
+A [trilha de ciência](../data/trilhas.json) liga validade, indução e refutação. Para verificar se a passagem entre os dois últimos problemas funciona, retome o caso do sino da quarta oficina e o do sensor da sexta. Em ambos, peça ao estudante que escreva uma observação, uma hipótese e uma condição da qual depende sua conclusão.
+
+- No caso do sino, conceda que a gravação seja autêntica. O que ainda seria preciso supor para prever o toque de amanhã? A resposta deve explicitar a continuidade de alguma condição, como o horário de funcionamento.
+- No caso do sensor, conceda que a leitura registrada tenha caído. Que teste poderia separar o resfriamento do ambiente de um efeito sobre o aparelho? A resposta deve indicar ao menos um resultado que favoreça explicações diferentes.
+
+Considere a passagem bem justificada quando o estudante explicar por que confiar no registro de hoje não garante o evento de amanhã e por que a leitura de um aparelho, por si só, não identifica a causa da mudança. Se a resposta se limitar a dizer que tudo é incerto, peça a reescrita de uma conclusão condicional. Este é um critério de avaliação proposto. Ainda não há resultado de aplicação com estudantes.
