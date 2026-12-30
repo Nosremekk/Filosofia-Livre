@@ -12,7 +12,7 @@ A coluna central funciona também como amostra da revisão acadêmica interna da
 | Antiga · `prazer`, `formas`, `habito` | Não igualar prazer, reminiscência e hábito. Pedir comparação apenas do papel da aprendizagem. | Carta, diálogo e tratado com numeração consistente. Pesquisar controvérsias de tradução e gênero literário. |
 | Pensamento chinês · `rito` | Uma cerimônia insincera permite distinguir condição necessária e suficiente. | Cotejar textos comentados e estudos de especialistas de língua chinesa. História da educação. |
 | Medieval · `necessidade`, `tempo` | O modelo de escalas mostra uma dificuldade de inferência. A recitação exige análise temporal distinta. | Situar Antiguidade tardia, recepção escolástica e tradições árabe e judaica. Teologia e história da transmissão. |
-| Metafísica · `vazio` | Exigir resposta à objeção de niilismo sem reduzir vacuidade a ausência física. | Edição com texto de partida explícito e leituras budistas divergentes. Filologia. |
+| Metafísica · `vazio` | Exigir resposta à objeção de niilismo sem reduzir vacuidade a ausência física. | Identificar a base do GRETIL e confrontar duas interpretações de 24.18. Filologia. |
 | Moderna · `duvida`, `ideias` | Testar se a resposta ao inatismo distingue disposição e assentimento. | Confrontar fontes em língua de partida e comentários sobre aquisição de ideias. Psicologia. |
 | Conhecimento · `inducao` | Distinguir justificação de previsão e prudência prática no problema do alarme. | Cotejar a tradução portuguesa das seções IV e V com Selby-Bigge e consultar defesa probabilística alternativa. Estatística. |
 | Mente · `perspectiva` | Evitar inferir impossibilidade física de uma dificuldade da imaginação. | Artigo completo e réplica fisicalista, com pesquisa contemporânea sobre percepção. Neurociência. |
@@ -22,10 +22,10 @@ A coluna central funciona também como amostra da revisão acadêmica interna da
 | Ciência · `refutacao` | Explicar qual premissa o controle experimental distingue. | Texto com exemplo original e artigo sobre instrumento e teste conjunto. Física. |
 | Crítica social · `reconhecimento`, `alienacao` | A dependência do produto não resolve por si a questão do reconhecimento. | Cotejar traduções e debates sobre trabalho não remunerado. Economia e sociologia. |
 | Educação · `dialogo` | O estudante deve poder modificar a pergunta, sem identificar toda exposição com imposição. | Ler a passagem entre crítica e proposta em Freire e procurar experiências brasileiras avaliadas. Pedagogia. |
-| Linguagem · `referencia` | Distinguir informar uma identidade de descobrir novo objeto. | Identificar tradução de Bedeutung e debate sobre nomes. Linguística e astronomia. |
+| Linguagem · `referencia` | Distinguir informar uma identidade de descobrir novo objeto. | Comparar uma tradução portuguesa com o fac-símile de 1892, pp. 25–27 e 50. Linguística e astronomia. |
 | Fenomenologia · `situacao` | Duas escolhas em restrições distintas não esgotam o problema da responsabilidade. | Delimitar passagem de Beauvoir e incluir intérpretes contemporâneas. Sociologia e estudos de gênero. |
 | Historiografia · `autoria`, `conquista` | O critério de autoria não deve apagar discordância oral. Uma periodização requer justificar seus marcos. | Incluir críticas internas africanas e latino-americanas e arquivos de agentes sub-representados. História e antropologia. |
-| Estética · `sombra` | A troca de iluminação não prova uma preferência cultural coletiva. | Estudar a tradução do ensaio japonês e um contraponto sobre eletrificação. Arquitetura e tecnologia. |
+| Estética · `sombra` | A troca de iluminação não prova uma preferência cultural coletiva. | Conferir a cena da tigela em Gotoda e procurar um contraponto sobre eletrificação. Arquitetura e tecnologia. |
 | Pesquisa · `traducao`, `ensaio` | Separar voz narrativa, interpretação editorial e argumento do estudante. | Confrontar o episódio dos nomes no capítulo 1 com o postscriptum da p. 512 da edição de 2015. Localizar interlocução indígena autoral e estudos sobre mediação linguística. Antropologia. |
 
 ## Histórico e prioridades

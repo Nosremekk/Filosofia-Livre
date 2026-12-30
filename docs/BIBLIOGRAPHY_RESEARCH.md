@@ -2,7 +2,7 @@
 
 Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes e a mesma indicação de A queda do céu cumpre duas funções. A origem imediata é o [roteiro editorial](../data/roteiros.json), com 17 vínculos herdados da Missão 001 e 11 propostas de leitura desta revisão. A tabela identifica obras para busca. Os dados históricos da tabela são preliminares. A extensão da consulta varia por exemplar. Os títulos traduzidos servem de identificação, sem atribuição a tradução específica.
 
-**Estado comum a todas as linhas — candidato.** As [fichas de versões e direitos](research/EDICOES.md) distinguem originais, traduções, amostras e registros comerciais. A triagem das 26 obras alcançou trechos ou amostras de 21, incluindo adaptações e textos em outros idiomas. Para Nāgārjuna, Nagel, Frege, Hountondji e Tanizaki há somente catálogos, metadados ou fontes secundárias. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
+**Estado comum a todas as linhas — candidato.** As [fichas de versões e direitos](research/EDICOES.md) distinguem originais, traduções, amostras e registros comerciais. A triagem das 26 obras alcançou trechos ou amostras de 24, incluindo adaptações e textos em outros idiomas. O artigo de Nagel e o livro de Hountondji ainda exigem consulta direta. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
 
 | Tópico | Autor, obra e recorte procurado | Época e língua de partida a conferir | Critério para escolher a edição |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes
 | situacao | Simone de Beauvoir, Por uma moral da ambiguidade, III.2 | 1947, francês | Localizar passagem sobre opressão e liberdade. |
 | autoria | Paulin Hountondji, Sur la philosophie africaine | Década de 1970, francês | Confrontar prefácios e revisões sobre etnofilosofia. |
 | conquista | Enrique Dussel, 1492: El encubrimiento del Otro, preliminares e conferência 1 | 1992, espanhol | Distinguir exposição da tese europeia e voz crítica do autor. |
-| sombra | Tanizaki Jun’ichirō, Em louvor da sombra | Década de 1930, japonês | Conferir termos materiais e imagens da arquitetura. |
+| sombra | Tanizaki Jun’ichirō, Em louvor da sombra | 1933–34, japonês | Conferir termos materiais e imagens da arquitetura. |
 | traducao | Davi Kopenawa e Bruce Albert, A queda do céu, cap. 1 e postscriptum | Relatos em yanomami, edição francesa de 2010 | Registrar a mediação linguística e distinguir o texto de Albert do testemunho de Kopenawa. |
 | ensaio | Davi Kopenawa e Bruce Albert, A queda do céu, cap. 1 e postscriptum | Mesmo volume de traducao | Cotejar o paratexto com uma passagem da narrativa e duas leituras secundárias. |
 

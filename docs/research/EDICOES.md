@@ -19,18 +19,18 @@ Os níveis F (fundamental), C (complementar) e P (pesquisa avançada) indicam a 
 | Analectos · `rito` | F | Comparar os dois ditos sem impor uma tradução unívoca de rén. | Distinguir camada textual, organizador e comentários. |
 | Confissões · `tempo` | F | Conferir se a edição distingue capítulo e parágrafo. Localizar o exemplo da recitação pelo contexto. | Anotar a divisão da edição consultada. |
 | Suma teológica · `necessidade` | P | A atividade examina a terceira via. O título amplo pede delimitação a contingência e necessidade. | Distinguir objeções, corpo e réplicas. |
-| Versos do caminho do meio · `vazio` | P | Selecionar a objeção e a resposta de XXIV em conjunto antes de delimitar versos. | Registrar texto-base e língua intermediária. |
+| Versos do caminho do meio · `vazio` | P | Confrontar 24.1 e 24.20 à luz da resposta de 24.7–10 e 24.16–19. | Registrar texto-base e língua intermediária. |
 | Meditações · `duvida` | F | Localizar o sonho na primeira meditação. A continuidade da memória é hipótese para discussão posterior. | Conferir versão latina ou francesa adotada. |
 | Ensaio de Locke · `ideias` | F | Procurar o argumento do assentimento e a defesa disposicional. Não usar apenas um resumo do capítulo. | Checar parágrafos de I.ii. |
 | Investigação de Hume · `inducao` | F | Separar o problema da seção IV da resposta pelo hábito. Conferir também a seção V para a segunda tarefa. | Registrar título original e edição de partida. |
 | Fundamentação · `maxima` | F | Delimitar o exemplo da promessa. Uma situação de emergência é uma variação didática. | Procurar paginação da Academia. |
 | Fenomenologia do espírito · `reconhecimento` | P | Conferir a extensão de §§178–196 e localizar a passagem da reciprocidade à assimetria. | Anotar divergência de numeração entre traduções. |
 | Manuscritos de 1844 · `alienacao` | P | Verificar a parte sobre o produto. A cooperativa é uma objeção proposta pelo roteiro. | Distinguir manuscrito, título editorial e compilação. |
-| Sobre o sentido e a referência · `referencia` | F | Delimitar o exemplo de identidade e as expressões para Vênus. | Registrar como se traduzem Sinn e Bedeutung. |
+| Sobre o sentido e a referência · `referencia` | F | Ler as pp. 25–27 e retomar a conclusão na p. 50. | Registrar como se traduzem Sinn e Bedeutung. |
 | Por uma moral da ambiguidade · `situacao` | P | Testar a passagem sobre consentimento à opressão em III.2. | Conferir o texto francês e os créditos da tradução no impresso. |
 | Sur la philosophie africaine · `autoria` | P | Identificar edição e seção sobre etnofilosofia. Distinguir posições do autor e de interlocutores. | Conferir prefácio, revisões e tradução. |
 | 1492 · `conquista` | P | Investigar se a primeira conferência basta ou se o argumento necessita a introdução. | Verificar título e subtítulo na edição em espanhol. |
-| Em louvor da sombra · `sombra` | C | Localizar a passagem sobre material e iluminação. A experiência com a tigela é proposta pedagógica. | Conferir se as imagens pertencem ao ensaio ou à edição. |
+| Em louvor da sombra · `sombra` | C | Cotejar a cena do restaurante no japonês com o impresso brasileiro. O teste da mesma tigela sob duas luzes é autoral. | Conferir se as imagens pertencem ao ensaio ou à edição. |
 | Pedagogia do oprimido · `dialogo` | F | Distinguir a crítica à concepção bancária no capítulo 2 de uma teoria desenvolvida do diálogo. Conferir também o capítulo 3. | Separar arquivo autorizado de reprodução sem procedência. |
 | Carta de Gama · `abolicao` | F | Verificar destinatário, data e parágrafos de letramento e defesa. A conclusão jurídica é hipótese do leitor. | Cotejar a transcrição do Literafro com o fac-símile quando disponível. |
 | Artigo de Nagel · `perspectiva` | P | Confrontar o limite da imaginação e o que se poderia concluir sobre explicação física. | Confirmar periódico, paginação, DOI e acesso do artigo específico. |
@@ -137,6 +137,15 @@ No art. 3, ler as objeções sobre o mal e a suficiência de menos princípios [
 
 **Limite.** A página comercial permitiu identificar a edição. Não houve leitura do capítulo XXIV nessa versão. Verificar língua de partida, edição de base, eventuais mediações e acesso gratuito legítimo. Manter como hipótese de trabalho a leitura conjunta da objeção sobre as quatro verdades e da resposta acerca da vacuidade. Sem autorização documentada de redistribuição ou exigência de compra.
 
+**Texto sânscrito.** [Mūlamadhyamakakārikā](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-mUlamadhyamakakArikA.htm), GRETIL, Biblioteca Estatal e Universitária de Göttingen. A [ficha XML](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml) identifica a conversão de 31/07/2020. A nota do [arquivo anterior](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagmmk_u.htm) credita a entrada a Douglas Bachman e a revisão a Richard Mahoney. O campo bibliográfico de origem está vazio. Esta transcrição gratuita não identifica a edição impressa de base nem contém o aparato da tradução de Siderits e Katsura. O GRETIL declara [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Para reutilizar esse arquivo, observar atribuição, uso não comercial, indicação de mudanças e compartilhamento de adaptações sob a mesma licença ou compatível.
+
+**Leitura proposta para XXIV.** Os localizadores abaixo usam a numeração do arquivo. A divisão das vozes é interpretação editorial sujeita a revisão por especialista.
+
+- Em 24.1–6, reconstruir a objeção. Se a vacuidade eliminasse o surgir e o cessar, o que aconteceria com as quatro verdades e sua prática?
+- A expressão *atra brūmaḥ* em 24.7 assinala a resposta. Em 24.8–10, perguntar por que a distinção entre as duas verdades importa para o ensino.
+- Em 24.16–19, examinar a relação entre natureza própria (*svabhāva*), causas e condições. Em 24.18 aparecem a originação dependente (*pratītyasamutpāda*), a vacuidade e a designação dependente. Avaliar o que se perde ao ler apenas esse verso.
+- Comparar *śūnyam* em 24.1 com *aśūnyam* em 24.20. A consequência enunciada é retomada com a condição invertida. Explicar por que algo inteiramente independente de condições teria dificuldade para mudar. Em 24.40, verificar a retomada das quatro verdades. Conferir essas escolhas em tradução comentada antes de consolidar o vocabulário português.
+
 ## De Descartes a Luiz Gama · itens 11–16
 
 **Condições comuns aos três eBooks do Project Gutenberg abaixo.** Os registros de Locke, Hume e Kant indicam domínio público nos Estados Unidos e permitem consulta gratuita. Verificar a jurisdição do leitor (§1.D dos termos de cada arquivo), os créditos da versão e as condições de uso da marca antes de qualquer redistribuição no Brasil. As datas de atualização pertencem aos arquivos.
@@ -205,9 +214,15 @@ O [expediente da versão inglesa](https://www.marxists.org/archive/marx/works/18
 
 ### Gottlob Frege · `referencia`
 
-**Fonte secundária.** O [verbete de Stanford sobre Frege](https://plato.stanford.edu/entries/frege/) registra *Über Sinn und Bedeutung*, alemão, *Zeitschrift für Philosophie und philosophische Kritik* 100 (1892), pp. 25–50. A bibliografia identifica *On Sense and Reference*, tradução inglesa de M. Black, em Geach e Black (orgs.), 1980, pp. 56–78. Acesso gratuito ao verbete. Texto original, tradução e direitos de reprodução ainda por conferir.
+**Artigo original.** Gottlob Frege, *Über Sinn und Bedeutung*, alemão, *Zeitschrift für Philosophie und philosophische Kritik*, nova série, vol. 100, 1892, pp. 25–50. O [registro do Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C3%9Cber_Sinn_und_Bedeutung.djvu) identifica o periódico e assinala domínio público com a [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/). A marca descreve a situação jurídica indicada para o original digitalizado. As traduções exigem exame próprio.
 
-O verbete contrasta a identidade trivial da estrela da manhã consigo mesma com a identificação das estrelas da manhã e da tarde. Reconstruir por que a segunda pode informar algo mesmo quando os termos designam Vênus. Conferir no artigo a função do exemplo antes de atribuir ao autor a formulação do verbete. Registrar a escolha de *reference* para *Bedeutung* ao comparar traduções portuguesas.
+**Fac-símile.** Conferência visual das imagens 1–3 e 26 do [DjVu gratuito](https://upload.wikimedia.org/wikipedia/commons/c/c8/%C3%9Cber_Sinn_und_Bedeutung.djvu). A p. 25 começa com o fim de outro texto. Entrar pelo título e pela assinatura de G. Frege. A p. 50 termina com o início do artigo seguinte. Para quem usa leitor de tela, buscar uma transcrição acessível e cotejada. O arquivo consultado não forneceu camada textual na extração.
+
+- Na p. 25, comparar o valor cognitivo de `a = a` e `a = b`. A nota delimita o uso de *Gleichheit* como identidade.
+- Na p. 26, desenhar as três medianas de um triângulo. Descrever um ponto como interseção de duas delas e, em seguida, de outro par. Perguntar o que é preciso saber sobre as retas para reconhecer a identidade. O exemplo antecede a distinção explícita entre *Bedeutung* e *Sinn*.
+- No alto da p. 27, Frege confronta *Abendstern* e *Morgenstern*. Distinguir o referente comum dos modos de apresentação. Na p. 50, examinar como o mesmo valor de verdade é compatível com pensamentos diferentes. O exercício compara primeiro nomes e depois enunciados.
+
+**Tradução e comentário.** O [verbete de Stanford](https://plato.stanford.edu/entries/frege/) identifica *On Sense and Reference*, tradução inglesa de M. Black, em Geach e Black (orgs.), 1980, pp. 56–78. A tradução não foi consultada. “Sentido” e “referência” continuam escolhas de trabalho em português. Conferir a opção de cada tradutor e a passagem de nomes a frases completas.
 
 ## De Beauvoir a Duhem · itens 21–26
 
@@ -231,9 +246,15 @@ Distinguir o prefácio da segunda edição da introdução de Abiola Irele. Comp
 
 ### Tanizaki Jun’ichirō · `sombra`
 
-**Catálogo.** [In Praise of Shadows](https://www.penguin.co.uk/books/355259/in-praise-of-shadows-by-tanizaki-junichiro/9780099283577), inglês, Vintage Classics, 12/06/2025, 80 páginas, ISBN 9780099283577. Registro comercial de consulta gratuita. Não foi possível verificar no exemplar o título japonês, o tradutor, a edição de partida, o trecho sobre iluminação ou uma permissão de reprodução. Restringir a versão comercial à pesquisa complementar.
+**Publicação japonesa.** A [ficha 56642 da Aozora Bunko](https://www.aozora.gr.jp/cards/001383/card56642.html) registra *陰翳礼讃* (*In’ei raisan*), de 谷崎潤一郎, publicado em *経済往来* em dezembro de 1933 e janeiro de 1934. O [texto japonês](https://www.aozora.gr.jp/cards/001383/files/56642_59575.html) usa grafia modernizada. A ficha distingue o volume da coleção Chūkō Bunko, Chūō Kōronsha, de 1975, a revisão de 1995 e as impressões de 2013 e 2014 usadas para digitação e conferência. Arquivo XHTML publicado em 10/06/2016, atualizado em 24/02/2019.
 
-Para avaliar a pertinência do recorte, localizar uma descrição que varie a iluminação e preserve o material observado. Distinguir a mudança perceptiva do juízo de valor e da generalização sobre uma tradição japonesa. A tigela do exercício é um exemplo do projeto.
+**Edição brasileira.** [Em louvor da sombra](https://www.companhiadasletras.com.br/9788582850596-em-louvor-da-sombra/p), São Paulo, Penguin Classics Companhia das Letras, primeira edição, 15/09/2017, 72 páginas, ISBN 978-85-8285-059-6. A [amostra da editora](https://cdl-static.s3-sa-east-1.amazonaws.com/trechos/9788582850596.pdf) distingue tradução do japonês e notas de Leiko Gotoda, prefácio de Pedro Erber e início do ensaio na p. 15. A amostra identifica o título original e não determina se o texto de partida coincide com a impressão usada pela Aozora.
+
+**Confronto e limites.** No bloco japonês iniciado por 紙と云うものは e na p. 28 de Gotoda, comparar a textura do papel, o comportamento da luz e a imagem da primeira neve. Anotar a passagem da percepção tátil a um juízo sobre o brilho. O que autorizaria estender uma preferência do narrador a uma população?
+
+No bloco seguinte do japonês, localizar o restaurante わらんじや, em Kyoto. O narrador pede a troca da luz elétrica pela de vela e discute utensílios laqueados. Ao tratar da tigela de sopa, considera também temperatura, peso, vapor e aroma. A experiência de manter a mesma tigela sob duas luzes isola uma variável por decisão do projeto. A amostra brasileira termina na p. 28, antes dessa cena. Falta conferir a passagem em português.
+
+**Condições de uso.** Leitura gratuita do japonês e da amostra brasileira. As [regras da Aozora](https://www.aozora.gr.jp/guide/kijyunn.html) distinguem arquivos de obras protegidas e obras com direitos expirados. Para uso no Brasil, verificar jurisdição, tratados e prazo de proteção, considerando a morte do autor em 1965 e os arts. 2º e 41 da [Lei 9.610/1998](https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html). Não presumir domínio público no Brasil. A edição brasileira reserva os direitos à Editora Schwarcz. Consultar a [política da editora](https://www.companhiadasletras.com.br/licenciamento-de-trechos-e-imagens) para reprodução. O catálogo inglês de [In Praise of Shadows](https://www.penguin.co.uk/books/355259/in-praise-of-shadows-by-tanizaki-junichiro/9780099283577), Vintage Classics, 12/06/2025, 80 páginas, ISBN 9780099283577, permanece separado e sem tradutor confirmado.
 
 ### Davi Kopenawa e Bruce Albert · `traducao` e `ensaio`
 
