@@ -2,7 +2,7 @@
 
 Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes e a mesma indicação de A queda do céu cumpre duas funções. A origem imediata é o [roteiro editorial](../data/roteiros.json), com 17 vínculos herdados da Missão 001 e 11 propostas de leitura desta revisão. A tabela identifica obras para busca. Os dados históricos são orientações preliminares, sem verificação de exemplar. Os títulos traduzidos servem de identificação, sem atribuição a tradução específica.
 
-**Estado comum a todas as linhas — candidato.** As [fichas de versões e direitos](research/EDICOES.md) distinguem originais, traduções, amostras e registros comerciais. Entre as 20 primeiras obras, a consulta alcançou passagens de 17. Para Nāgārjuna, Nagel e Frege há apenas evidências bibliográficas ou secundárias. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
+**Estado comum a todas as linhas — candidato.** As [fichas de versões e direitos](research/EDICOES.md) distinguem originais, traduções, amostras e registros comerciais. A triagem das 26 obras alcançou trechos ou amostras de 21, incluindo adaptações e textos em outros idiomas. Para Nāgārjuna, Nagel, Frege, Hountondji e Tanizaki há somente catálogos, metadados ou fontes secundárias. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
 
 | Tópico | Autor, obra e recorte procurado | Época e língua de partida a conferir | Critério para escolher a edição |
 |---|---|---|---|
@@ -47,7 +47,7 @@ As [disciplinas consultadas](CURRICULAR_RESEARCH.md) permitem orientar a busca p
 - FLF0268 distingue *Confissões* (M. L. J. Amarante, Paulus, 1997) e o livro XI na *Antologia de Textos Filosóficos* (Ayoub e Novaes, SEED/PR, 2009, pp. 18–56). A extensão da antologia deve ser conferida para `tempo`.
 - FLF0238 aponta *Meditações metafísicas* (Martins Fontes, 2005) e *Ensaio sobre o entendimento humano* (Fundação Calouste Gulbenkian, 1999). Verificar a divisão interna dos recortes de `duvida` e `ideias`.
 - FLF0368 cita *A teoria física* de Duhem, tradução de R. S. da Costa (EdUERJ, 2014). Verificar o trecho sobre teste de hipóteses para `refutacao`.
-- A ficha FCF009 da UFRJ cita *A queda do céu* com a grafia “David” para Kopenawa e a indicação Schwarcz, 2016. Conferir autoria, edição, tradução e paratextos no exemplar antes de usar essa referência para `traducao` ou `ensaio`.
+- A ficha FCF009 da UFRJ cita *A queda do céu* com a grafia “David” para Kopenawa e a indicação Schwarcz, 2016. A [amostra de 2015](research/EDICOES.md#davi-kopenawa-e-bruce-albert--traducao-e-ensaio) identifica Davi Kopenawa, Bruce Albert e a tradutora Beatriz Perrone-Moisés. Falta verificar o exemplar de 2016 e o localizador “Pacto etnográfico” em ambas as versões.
 
 ## Pesquisa complementar
 
@@ -74,7 +74,7 @@ O §4 de *Continuação do Goal — Filosofia Livre* corresponde às 26 obras ac
 4. De Gama a Frege (16–20) — `abolicao`, `reconhecimento`, `alienacao`, `dialogo`, `referencia`.
 5. De Beauvoir a Duhem (21–26) — `situacao`, `autoria`, `conquista`, `sombra`, `traducao` e `ensaio` para o mesmo volume, `refutacao`.
 
-O pacote identifica obras, sem reproduzir folhas de rosto. Mesmo títulos de busca na possível língua de publicação, como os de Nagel, Hountondji e Dussel, aguardam cotejo do título original completo. Verificar a data do manuscrito separadamente da data da primeira publicação e da edição lida. As condições de leitura e redistribuição dependem de cada edição. Para Mênon, distinguir os termos da Perseus, do Project Gutenberg e do impresso brasileiro. Consultar as [fichas individuais](research/EDICOES.md) para o nível proposto, a razão do recorte e as perguntas específicas.
+O pacote identifica obras, sem reproduzir folhas de rosto. O catálogo inglês de Hountondji ainda requer confronto com o francês. A ficha de Dussel conserva a divergência entre folha de rosto e sumário. Verificar a data do manuscrito separadamente da data da primeira publicação e da edição lida. As condições de leitura e redistribuição dependem de cada edição. Para Mênon, distinguir os termos da Perseus, do Project Gutenberg e do impresso brasileiro. Consultar as [fichas individuais](research/EDICOES.md) para o nível proposto, a razão do recorte e as perguntas específicas.
 
 ### Fontes para a próxima busca
 

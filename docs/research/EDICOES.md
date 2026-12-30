@@ -208,3 +208,44 @@ O [expediente da versão inglesa](https://www.marxists.org/archive/marx/works/18
 **Fonte secundária.** O [verbete de Stanford sobre Frege](https://plato.stanford.edu/entries/frege/) registra *Über Sinn und Bedeutung*, alemão, *Zeitschrift für Philosophie und philosophische Kritik* 100 (1892), pp. 25–50. A bibliografia identifica *On Sense and Reference*, tradução inglesa de M. Black, em Geach e Black (orgs.), 1980, pp. 56–78. Acesso gratuito ao verbete. Texto original, tradução e direitos de reprodução ainda por conferir.
 
 O verbete contrasta a identidade trivial da estrela da manhã consigo mesma com a identificação das estrelas da manhã e da tarde. Reconstruir por que a segunda pode informar algo mesmo quando os termos designam Vênus. Conferir no artigo a função do exemplo antes de atribuir ao autor a formulação do verbete. Registrar a escolha de *reference* para *Bedeutung* ao comparar traduções portuguesas.
+
+## De Beauvoir a Duhem · itens 21–26
+
+### Simone de Beauvoir · `situacao`
+
+*Pour une morale de l’ambiguïté* (francês, 1947). O [índice de The Ethics of Ambiguity](https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/) atribui a tradução inglesa a Bernard Frechtman e indica Citadel Press, 1949. A versão do MIA remete à Webster University e registra correção por Dawn Gaitis em 2006. Acesso gratuito com as ressalvas sobre direitos do MIA acima. Conferir o expediente impresso e a passagem francesa.
+
+Em [III.2, Freedom and Liberation](https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch03.htm), localizar o parágrafo iniciado por “Moreover, the oppressor” e a objeção seguinte. Reconstruir a inferência que toma a falta de oposição manifesta como desejo positivo de permanecer sob opressão. Identificar quais possibilidades de agir a situação restringe e discutir a objeção de quem diz perder a liberdade de oprimir.
+
+### Paulin J. Hountondji · `autoria`
+
+**Catálogo e sumário.** [African Philosophy: Myth and Reality](https://iupress.org/9780253210968/african-philosophy-second-edition), em inglês, segunda edição, Indiana University Press, novembro de 1996, 248 páginas. ISBN 9780253210968 e 9780253113795. Acesso gratuito à descrição comercial. Falta conferir o expediente da tradução, a relação com o exemplar francês de *Sur la philosophie africaine*, os direitos e o texto dos capítulos. Não exigir aquisição.
+
+Distinguir o prefácio da segunda edição da introdução de Abiola Irele. Comparar os capítulos 2 e 3 sobre o mito com o 8 sobre pluralismo. Investigar quem pode criticar um enunciado atribuído coletivamente a um povo e como uma discordância individual mudaria a atribuição de autoria. Esta pergunta orienta a busca e não antecipa a resposta do autor.
+
+### Enrique Dussel · `conquista`
+
+**Divergência interna.** O [fac-símile no site do autor](https://enriquedussel.com/txt/Textos_Obras_Selectas/(F)19.1492_encubrimiento.pdf) traz “1942” na imagem 5 e “1492” no sumário da imagem 7. A ficha na imagem 6 identifica *Obras selectas*, XIX, Buenos Aires, Docencia, primeira edição de 2012, ISBN 978-987-506-357-0, 250 páginas. Distinguir essa reimpressão fac-similar do texto espanhol de 1992. O [índice da CLACSO](https://bibliotecavirtual.clacso.org.ar/ar/libros/dussel/1492/1492.html) também apresenta “1942”. Manter como título de busca *1492. El encubrimiento del otro (Hacia el origen del “mito de la modernidad”)*, registrando a variante. Consulta gratuita, com direitos reservados no volume. Não hospedar cópias.
+
+**Leitura cruzada.** Em Docencia, localizar os preliminares na p. 9 e a conferência 1, *El eurocentrismo*, na p. 19. Nos arquivos da CLACSO, ler as [palavras preliminares](https://bibliotecavirtual.clacso.org.ar/ar/libros/dussel/1492/pala.pdf) e a [abertura da primeira parte e conferência 1](https://bibliotecavirtual.clacso.org.ar/ar/libros/dussel/1492/conf1.pdf) sem transpor a paginação. Marcar a tese sobre 1492 e a constituição da modernidade, a reconstrução deliberada do ponto de vista europeu e os trechos atribuídos a Kant e Hegel. Sem o enquadramento inicial, o leitor pode tomar a posição reconstruída como conclusão de Dussel.
+
+### Tanizaki Jun’ichirō · `sombra`
+
+**Catálogo.** [In Praise of Shadows](https://www.penguin.co.uk/books/355259/in-praise-of-shadows-by-tanizaki-junichiro/9780099283577), inglês, Vintage Classics, 12/06/2025, 80 páginas, ISBN 9780099283577. Registro comercial de consulta gratuita. Não foi possível verificar no exemplar o título japonês, o tradutor, a edição de partida, o trecho sobre iluminação ou uma permissão de reprodução. Restringir a versão comercial à pesquisa complementar.
+
+Para avaliar a pertinência do recorte, localizar uma descrição que varie a iluminação e preserve o material observado. Distinguir a mudança perceptiva do juízo de valor e da generalização sobre uma tradição japonesa. A tigela do exercício é um exemplo do projeto.
+
+### Davi Kopenawa e Bruce Albert · `traducao` e `ensaio`
+
+**Edição identificada.** [A queda do céu: Palavras de um xamã yanomami](https://www.companhiadasletras.com.br/livro/9788535926200/a-queda-do-ceu), São Paulo, Companhia das Letras, primeira edição, 20/08/2015, 768 páginas, ISBN 978-85-359-2620-0. A [amostra da editora](https://cdl-static.s3-sa-east-1.amazonaws.com/trechos/9788535926200.pdf) identifica tradução de Beatriz Perrone-Moisés e prefácio de Eduardo Viveiros de Castro. Separar a narração em yanomami, a colaboração escrita com Albert, a edição francesa *La Chute du ciel: Paroles d’un chaman yanomami* (Plon, 2010) e a tradução brasileira. Amostra gratuita, direitos desta edição reservados à Editora Schwarcz. Consultar a [política de licenciamento](https://www.companhiadasletras.com.br/licenciamento-de-trechos-e-imagens) antes de reutilizar trechos ou imagens.
+
+**O que foi lido.** O sumário aponta o capítulo 1, *Desenhos de escrita*, na p. 69 e *Postscriptum — Quando eu é um outro (e vice-versa)* na p. 512. “Pacto etnográfico” é uma pista de busca no roteiro. Não aparece como entrada autônoma nesse sumário. A amostra não permite determinar se é subtítulo interno. O postscriptum ainda precisa ser consultado.
+
+- Em `traducao`, comparar no início do capítulo 1 a recusa do nome Yosi e a aceitação de Davi. Quais razões vêm do narrador e quais informações adicionais dependeriam de notas ou da história editorial?
+- Em `ensaio`, examinar se a decisão sobre um nome permite inferir o controle sobre a redação de todo o livro. Para testar tal inferência, procurar a descrição da colaboração no postscriptum e duas interpretações secundárias independentes. Manter a alternativa fictícia do roteiro até reunir as fontes.
+
+### Pierre Duhem · `refutacao`
+
+[La Théorie physique. Son objet et sa structure](https://fr.wikisource.org/wiki/La_Th%C3%A9orie_physique), francês, Chevalier & Rivière, 1906, transcrição na Wikisource. A página permite leitura gratuita e remete à [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) e a condições adicionais. Antes de reutilizar a contribuição digital, conferir histórico, atribuição e termos aplicáveis. Não transferir essa indicação a traduções ou reedições.
+
+Na [segunda parte, capítulo VI](https://fr.wikisource.org/wiki/La_Th%C3%A9orie_physique/SECONDE_PARTIE/Chapitre_VI), localizar a discussão do teste de uma hipótese isolada e a experiência de Foucault. A luz se propaga mais lentamente na água que no ar no relato. Distinguir a incompatibilidade do resultado com o sistema de emissão examinado e a tentativa de identificar uma única hipótese responsável. Pedir ao estudante que explicite uma condição auxiliar da previsão e a medida necessária para testá-la separadamente.

@@ -14,7 +14,7 @@ A coluna central funciona também como amostra da revisão acadêmica interna da
 | Medieval · `necessidade`, `tempo` | O modelo de escalas mostra uma dificuldade de inferência. A recitação exige análise temporal distinta. | Situar Antiguidade tardia, recepção escolástica e tradições árabe e judaica. Teologia e história da transmissão. |
 | Metafísica · `vazio` | Exigir resposta à objeção de niilismo sem reduzir vacuidade a ausência física. | Edição com texto de partida explícito e leituras budistas divergentes. Filologia. |
 | Moderna · `duvida`, `ideias` | Testar se a resposta ao inatismo distingue disposição e assentimento. | Confrontar fontes em língua de partida e comentários sobre aquisição de ideias. Psicologia. |
-| Conhecimento · `inducao` | Distinguir justificação de previsão e prudência prática no problema do alarme. | Verificar as seções IV e V e consultar defesa probabilística alternativa. Estatística. |
+| Conhecimento · `inducao` | Distinguir justificação de previsão e prudência prática no problema do alarme. | Cotejar a tradução portuguesa das seções IV e V com Selby-Bigge e consultar defesa probabilística alternativa. Estatística. |
 | Mente · `perspectiva` | Evitar inferir impossibilidade física de uma dificuldade da imaginação. | Artigo completo e réplica fisicalista, com pesquisa contemporânea sobre percepção. Neurociência. |
 | Ética · `maxima` | Explicitar se a exceção altera a descrição da máxima. | Edição com paginação de referência e comentário crítico sobre deveres conflitantes. Direito. |
 | Política · `abolicao` | Distinguir evidência autobiográfica de tese normativa sobre defesa. | Confrontar a transcrição do Literafro com o manuscrito e a hipótese de circulação de Lígia Fonseca Ferreira com a imprensa de 1931. História social. |
@@ -26,7 +26,7 @@ A coluna central funciona também como amostra da revisão acadêmica interna da
 | Fenomenologia · `situacao` | Duas escolhas em restrições distintas não esgotam o problema da responsabilidade. | Delimitar passagem de Beauvoir e incluir intérpretes contemporâneas. Sociologia e estudos de gênero. |
 | Historiografia · `autoria`, `conquista` | O critério de autoria não deve apagar discordância oral. Uma periodização requer justificar seus marcos. | Incluir críticas internas africanas e latino-americanas e arquivos de agentes sub-representados. História e antropologia. |
 | Estética · `sombra` | A troca de iluminação não prova uma preferência cultural coletiva. | Estudar a tradução do ensaio japonês e um contraponto sobre eletrificação. Arquitetura e tecnologia. |
-| Pesquisa · `traducao`, `ensaio` | Separar voz narrativa, interpretação editorial e argumento do estudante. | Cotejar testemunho e paratexto. Localizar interlocução indígena autoral e estudos sobre mediação linguística. Antropologia. |
+| Pesquisa · `traducao`, `ensaio` | Separar voz narrativa, interpretação editorial e argumento do estudante. | Confrontar o episódio dos nomes no capítulo 1 com o postscriptum da p. 512 da edição de 2015. Localizar interlocução indígena autoral e estudos sobre mediação linguística. Antropologia. |
 
 ## Histórico e prioridades
 
