@@ -1,4 +1,4 @@
-# Missão 003 · verificação do dossiê de 30/12/2026
+# Missão 003 · fontes, currículo e roteiros de 30/12/2026
 
 **Missão aberta.** Há evidência direta das sete instituições em níveis diferentes. Permanecem pendentes documentos por ingresso, conferência de exemplares, direitos e revisão acadêmica independente. Nenhuma referência foi promovida. Não houve publicação, release ou alteração de DNS.
 
@@ -8,13 +8,21 @@
 - A [comparação de 21 áreas](UNIVERSITY_COMPARISON.md) inclui a DAC da Unicamp, as páginas de curso e a resolução da UFMG, a concentração básica de Harvard, PPE de Oxford e o BA de Cambridge. As [decisões editoriais](CURRICULUM_JUSTIFICATION.md) mantêm a lógica acessível desde o início, a reescrita ao longo do percurso e as escolhas temáticas. Os oito períodos não representam equivalência institucional.
 - As [edições de Mênon](research/EDICOES.md) continuam candidatas. Foram lidos trechos de Jowett e Lamb. O catálogo editorial identifica a tradução de Iglésias. Falta examinar esse impresso e estabelecer condições de uso. Permanecem 26 obras primárias e 28 vínculos, com 15 usos fundamentais, dois complementares e 11 avançados propostos.
 - Duas fontes de [lógica](BIBLIOGRAPHY_RESEARCH.md) foram examinadas por amostragem. A UFJF lista os [cinco vídeos](research/VIDEO_CANDIDATES.md). Os links institucionais não substituem a avaliação das gravações.
-- A [fila atual](ROADMAP.md) destaca o conflito entre 300 e 303 h na USP e entre oito e doze segmentos na UFRJ. O PDF do IFCS não pôde ser recuperado. Faltam também os PPCs, matrizes por turno da UFMG e confirmação das opções anuais nos cursos estrangeiros.
+- A [fila atual](ROADMAP.md) destaca o conflito entre 300 e 303 h na USP e entre oito e doze segmentos na UFRJ. O PDF do IFCS não pôde ser recuperado. Faltam também os PPCs, as matrizes por turno da UFMG e a confirmação das regras por turma.
+
+## Resultados da triagem bibliográfica
+
+A [pesquisa bibliográfica](BIBLIOGRAPHY_RESEARCH.md) chegou a **21 obras com passagens ou amostras consultadas**. A contagem inclui traduções e adaptações. Em cinco casos, a consulta alcançou apenas catálogo, metadados ou bibliografia secundária. São os registros de Nāgārjuna, Nagel, Frege, Hountondji e Tanizaki. Nenhuma das 26 obras nem os cinco vídeos da UFJF entraram em recomendações.
+
+- **Leitura e direitos.** O cotejo parcial de *Mênon* em grego e inglês delimita a resposta que atravessa 73c–d. A tradução portuguesa continua pendente de exame. A transcrição da carta de Gama remete à organização de Lígia Fonseca Ferreira e requer confronto com o original. O acervo de Freire declara CC BY-SA 4.0 para o manuscrito de 1968. Essa licença não se transfere à edição impressa. A amostra autorizada de *A queda do céu* permite ler o início do capítulo 1 e localizar o postscriptum no sumário. A leitura do postscriptum segue pendente.
+- **Currículo.** As planilhas de Harvard identificam opções de filosofia antiga e moderna. O programa de Cambridge de 2026–27 documenta esses temas no primeiro ano e em opções posteriores. Os manuais de Oxford confirmam a escolha do núcleo de PPE. A data de entrada no segundo ano diverge entre o site e o §1.1 do manual FHS.
+- **Aplicação.** Todos os [28 roteiros](../data/roteiros.json) têm notas específicas. Mudaram os localizadores de Hume, Freire, Beauvoir, Dussel e dos dois usos de Kopenawa e Albert. Os [oito períodos](../CURRICULUM.md), 21 disciplinas, 28 eixos, 28 tópicos e as alternativas sem compra permanecem. A avaliação pedagógica independente está em aberto.
 
 ## Verificação da retomada
 
-- `npm run verify` passou com 34 testes, catálogo de 77 unidades, TypeScript e 59 páginas estáticas. Os dois novos testes conferem as somas da USP, os nove grupos e os totais das duas modalidades da UFRJ. São verificações internas dos registros. A conferência das fontes é documental.
-- `python3 tools/check_static.py` verificou 1.301 links internos. Os 77 IDs, as 16 trilhas, os 21 planos e as relações foram preservados. Nenhuma mudança de arquitetura ou esquema. A auditoria do npm informou zero vulnerabilidades.
-- No Chromium local, a verificação incluiu seis larguras, zoom de 200%, teclado, armazenamento, navegação sem JavaScript, oito oficinas e 59 rotas com axe-core. Nenhuma violação automática nas regras selecionadas. Permanecem necessários testes assistidos com leitores e outros navegadores.
+- `npm ci` instalou 197 pacotes. `npm run verify` passou com 36 testes, catálogo de 77 unidades, TypeScript e 59 páginas estáticas. Há testes para as somas da USP, os nove grupos e os totais das duas modalidades da UFRJ. Dois testes adicionais verificam as notas por vínculo e os localizadores de *A queda do céu*. São verificações internas dos registros. A conferência das fontes é documental.
+- `python3 tools/check_static.py` verificou 1.301 links internos. A conferência do HTML encontrou as 28 notas nas respectivas páginas e os 28 vínculos como candidatos. Os 77 IDs, as 16 trilhas, os 21 planos e as relações foram preservados. Nenhuma mudança de arquitetura ou esquema. A auditoria do npm informou zero vulnerabilidades.
+- No Chromium local, a verificação incluiu seis larguras, zoom de 200%, teclado, persistência, exportação, cancelamento e confirmação da importação, armazenamento indisponível, navegação sem JavaScript pelos 28 tópicos, oito oficinas e 59 rotas com axe-core. Nenhuma violação automática nas regras selecionadas. Permanecem necessários testes assistidos com leitores e outros navegadores.
 
 ## Etapas confirmadas em main
 
@@ -25,6 +33,13 @@
 - [cc86a6e](https://github.com/Nosremekk/Filosofia-Livre/commit/cc86a6e9d6b5bec2482370ed63c8bb4a2c7642ed) · Comparação das outras cinco universidades
 - [2da92d4](https://github.com/Nosremekk/Filosofia-Livre/commit/2da92d4583e8dd14ac1f72e7d21c3524df31c384) · Fontes de lógica e vídeos da UFJF
 - [5a024c3](https://github.com/Nosremekk/Filosofia-Livre/commit/5a024c3ca84e642bf2e828de2fe3269fb8f44d69) · Testes de créditos, horas e grupos
+- [3957e9b](https://github.com/Nosremekk/Filosofia-Livre/commit/3957e9b2c6eaafbc4f7757c834f8756a93eb043f) · Síntese do dossiê
+- [bcc16f4](https://github.com/Nosremekk/Filosofia-Livre/commit/bcc16f4700f0ada12e6c760228ef463dd3590fad) · Primeiras dez obras e direitos por versão
+- [e2463e5](https://github.com/Nosremekk/Filosofia-Livre/commit/e2463e55d267a8677508ea06027e02040b9d5af0) · Descartes a Luiz Gama
+- [d64d85d](https://github.com/Nosremekk/Filosofia-Livre/commit/d64d85d6c4edfe82e4813fec8f847a830adcf8b1) · Hegel a Frege e manuscrito de Freire
+- [363e51d](https://github.com/Nosremekk/Filosofia-Livre/commit/363e51dde9dd268e721e1ca487f228e9d7c53cfd) · Beauvoir a Duhem e conclusão da triagem inicial
+- [bc19dca](https://github.com/Nosremekk/Filosofia-Livre/commit/bc19dca931e20d773c8341319280f1a8bf2ae93d) · Notas por tópico, seis recortes e testes
+- [4f607c5](https://github.com/Nosremekk/Filosofia-Livre/commit/4f607c5f68ab36f0bc06556e84c1defb0ff7f3b8) · Documentos anuais de Harvard, Cambridge e Oxford
 
 O commit deste relatório consta do histórico do arquivo. Os registros seguintes são históricos e descrevem consultas anteriores, inclusive tentativas bloqueadas que tiveram êxito depois.
 

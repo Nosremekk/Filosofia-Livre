@@ -7,8 +7,14 @@ Esta fila detalha o [plano geral](../ROADMAP.md). Para cada fonte, registrar ver
 - **USP 8010/103.** As 14 fichas foram lidas. Esclarecer se a extensão para ingressantes desde 2023 segue as 300 h da nota ou as 303 h do quadro de impressão. Conferir a aplicação de FLF0512 e a oferta efetiva das optativas.
 - **UFRJ.** O SIGA permitiu separar as duas modalidades. Confrontar o PDF 2024.2 e o PPC do bacharelado de 07/2024 com os nove grupos registrados. Resolver a diferença entre oito e doze segmentos para o máximo. Verificar no PPC da licenciatura de 05/2022 o estágio, a extensão e eventuais regras de transição.
 - **Unicamp e UFMG.** Conferir o PPC do IFCH frente aos catálogos da DAC. Obter os PPCs e as matrizes por turno da FAFICH, com normas de Formação Livre, data de vigência e créditos aproveitáveis.
-- **Harvard, Cambridge e Oxford.** Cotejar a concentração básica com o regulamento por turma. Confirmar listas de textos, opções e formas de avaliação anuais do BA de Cambridge e de PPE em Oxford.
-- **Mênon.** Cotejar as traduções inglesas com o texto grego e o impresso de Iglésias. A [ficha](research/EDICOES.md) indica a mudança de resposta em 73c e as condições de consulta de cada fonte. Confirmar acesso gratuito em português, direitos e parecer independente.
+- **Harvard, Cambridge e Oxford.** Cotejar a concentração básica com o regulamento por turma. Distinguir o programa 2026–27 de Cambridge das listas de edição e da oferta efetiva. Consultar as regras de exames de Oxford para resolver a divergência de 2025 e 2026 no manual FHS.
+- **Mênon.** Completar o cotejo parcial das traduções inglesas com o grego. Examinar o impresso de Iglésias. A [ficha](research/EDICOES.md) indica a mudança de resposta em 73c e as condições de consulta de cada fonte. Confirmar acesso gratuito em português, direitos e parecer independente.
+
+## Depois da triagem das 26 obras
+
+- **Sem passagem primária consultada.** Para Nāgārjuna, obter o capítulo XXIV com separação entre versos e comentários. Para Nagel, confirmar o fim do artigo. Para Frege, conferir o texto de 1892 e a tradução de Black. Para Hountondji, confrontar o francês com os prefácios da segunda edição inglesa. Para Tanizaki, identificar a tradução e localizar a descrição da luz.
+- **Leitura parcial.** Conferir o manuscrito de Gama e a publicação de 1931. Verificar as intervenções no texto impresso de Freire. Em *A queda do céu*, confrontar o capítulo 1 com o postscriptum da edição de 2015 e distinguir o exemplar citado na ficha da UFRJ.
+- **Parecer por uso.** Priorizar os testes de leitura em português de `virtude`, `validade`, `abolicao` e `dialogo`. Documentar uma objeção e a resposta de um leitor independente, acessibilidade e condições de consulta e reprodução antes de reavaliar cada vínculo.
 
 ## Trabalho que pode prosseguir em paralelo
 

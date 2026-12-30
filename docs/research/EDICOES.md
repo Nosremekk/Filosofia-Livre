@@ -2,7 +2,7 @@
 
 ## Como ler as fichas
 
-Cada linha representa uma obra. A chave em código aponta para a linha da [bibliografia](../BIBLIOGRAPHY_RESEARCH.md) com autoria, título de busca, localizador, língua de partida e período estimado. O parecer é uma revisão da relação entre a tarefa e o recorte informado. Os pareceres da tabela orientam a busca. As fichas abaixo registram o que se conseguiu ler, incluindo amostras de textos e páginas de catálogo, e delimitam as lacunas restantes.
+Cada linha representa uma obra. A chave em código aponta para a linha da [bibliografia](../BIBLIOGRAPHY_RESEARCH.md) com autoria, título de busca, localizador, língua de partida e período estimado. O parecer é uma revisão da relação entre a tarefa e o recorte informado. A tabela preserva as perguntas da triagem inicial. Os resultados atualizados por edição vêm depois dela. As fichas abaixo registram o que se conseguiu ler, incluindo amostras de textos e páginas de catálogo, e delimitam as lacunas restantes.
 
 **Alcance das consultas de 30/12/2026, pelo relógio da instância.** As datas da obra e o idioma de partida seguem a fila bibliográfica. As datas das fichas pertencem às versões indicadas. Quando não se identifica ISBN, DOI, edição impressa de base, tradutor ou licença, o campo fica sem confirmação. O acesso gratuito a uma página ou amostra não garante acesso à obra inteira. Os termos de uso dizem respeito apenas à versão citada. Não incorporamos os arquivos nem emitimos aprovação por vínculo.
 
@@ -27,19 +27,19 @@ Os níveis F (fundamental), C (complementar) e P (pesquisa avançada) indicam a 
 | Fenomenologia do espírito · `reconhecimento` | P | Conferir a extensão de §§178–196 e localizar a passagem da reciprocidade à assimetria. | Anotar divergência de numeração entre traduções. |
 | Manuscritos de 1844 · `alienacao` | P | Verificar a parte sobre o produto. A cooperativa é uma objeção proposta pelo roteiro. | Distinguir manuscrito, título editorial e compilação. |
 | Sobre o sentido e a referência · `referencia` | F | Delimitar o exemplo de identidade e as expressões para Vênus. | Registrar como se traduzem Sinn e Bedeutung. |
-| Por uma moral da ambiguidade · `situacao` | P | Falta passagem precisa sobre a opressão. Não indicar o livro inteiro como requisito. | Procurar sumário e recorte licitamente acessível. |
+| Por uma moral da ambiguidade · `situacao` | P | Testar a passagem sobre consentimento à opressão em III.2. | Conferir o texto francês e os créditos da tradução no impresso. |
 | Sur la philosophie africaine · `autoria` | P | Identificar edição e seção sobre etnofilosofia. Distinguir posições do autor e de interlocutores. | Conferir prefácio, revisões e tradução. |
 | 1492 · `conquista` | P | Investigar se a primeira conferência basta ou se o argumento necessita a introdução. | Verificar título e subtítulo na edição em espanhol. |
 | Em louvor da sombra · `sombra` | C | Localizar a passagem sobre material e iluminação. A experiência com a tigela é proposta pedagógica. | Conferir se as imagens pertencem ao ensaio ou à edição. |
 | Pedagogia do oprimido · `dialogo` | F | Distinguir a crítica à concepção bancária no capítulo 2 de uma teoria desenvolvida do diálogo. Conferir também o capítulo 3. | Separar arquivo autorizado de reprodução sem procedência. |
-| Carta de Gama · `abolicao` | F | Verificar destinatário, data e parágrafos de letramento e defesa. A conclusão jurídica é hipótese do leitor. | Comparar transcrição e fac-símile, sem reproduzir o acervo. |
+| Carta de Gama · `abolicao` | F | Verificar destinatário, data e parágrafos de letramento e defesa. A conclusão jurídica é hipótese do leitor. | Cotejar a transcrição do Literafro com o fac-símile quando disponível. |
 | Artigo de Nagel · `perspectiva` | P | Confrontar o limite da imaginação e o que se poderia concluir sobre explicação física. | Confirmar periódico, paginação, DOI e acesso do artigo específico. |
 | A teoria física · `refutacao` | P | Localizar o trecho sobre teste conjunto na parte II. Não atribuir um experimento novo a Duhem. | Distinguir edição original de reedição ampliada. |
 | A queda do céu · `traducao`, `ensaio` | P | O paratexto isolado é insuficiente. Cotejar uma passagem narrativa antes de usar como prova de autoria. O ensaio requer ainda duas leituras secundárias. | Distinguir narração, mediação escrita, tradução e direitos de cada camada. |
 
 ## Decisão
 
-As 28 relações ficam candidatas. Após a localização, abrir uma ficha por edição, não por título abstrato. Registrar o trecho efetivamente lido, risco de corte, adequação, alternativa acessível, evidência dos direitos e decisão por tópico. Um mesmo exemplar pode ter dois pareceres de uso distintos.
+As 28 relações ficam candidatas. Ampliar a documentação conforme se localizem outros exemplares. Registrar o trecho efetivamente lido, risco de corte, adequação, alternativa acessível, evidência dos direitos e decisão por tópico. Um mesmo exemplar pode ter dois pareceres de uso distintos.
 
 ## Mênon · traduções candidatas para `virtude`
 
