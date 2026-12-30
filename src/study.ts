@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { disciplines, topics } from "./content.ts";
+import { disciplines, readingLevels, topics } from "./content.ts";
 import plans from "../data/planos.json" with { type: "json" };
 import notes from "../data/roteiros.json" with { type: "json" };
 
@@ -14,6 +14,7 @@ const note = z.strictObject({
   contexto: text,
   atividade: text,
   leitura: text,
+  nivelProposto: z.enum(readingLevels),
   preparacao: z.record(text, text)
 });
 

@@ -121,3 +121,19 @@ test("a mesma edição admite níveis distintos conforme o tópico", () => {
     {...r, links: [{...links[2], role:"essential"}]}
   ]}), /conflitante/);
 });
+
+test("a consulta gratuita independe da permissão de redistribuir", () => {
+  const r = sampleResource();
+  function check(redistribution?: unknown, access = "free") {
+    const edition = {...r.specific.edition, redistribution};
+    return validate({...raw, resources: [{...r, access, specific: {edition}}]})
+      .resources[0].specific?.edition.redistribution;
+  }
+  assert.equal(check(), undefined);
+  const grant = {status: "permitted", evidence: "https://teste.invalid/termos", terms: "Simulação"};
+  assert.deepEqual(check(grant), grant);
+  assert.equal(check({...grant, status: "prohibited"})?.status, "prohibited");
+  for (const changes of [{status: "free"}, {terms: " "}, {evidence: undefined}, {evidence: "200"}])
+    assert.throws(() => check({...grant, ...changes}));
+  for (const access of ["paid", "institutional", "partial"]) assert.throws(() => check(grant, access));
+});

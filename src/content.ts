@@ -41,6 +41,11 @@ const edition = z.strictObject({
   year: z.number().int().positive().nullable(),
   originalLanguage: z.string().regex(/^[a-z]{2,3}(-[A-Za-z0-9]+)*$/),
   translation: z.strictObject({translator: text, rights: text}).nullable(),
+  redistribution: z.strictObject({
+    status: z.enum(["permitted", "prohibited"]),
+    evidence: url,
+    terms: text
+  }).optional(),
   isbn: text.optional(),
   doi: text.optional()
 });
@@ -124,9 +129,11 @@ export function validate(input: unknown) {
   return data;
 }
 
+export const readingLevels = ["Leitura fundamental", "Leitura complementar", "Pesquisa avançada"] as const;
+
 export function readingLevel(link: z.infer<typeof resource>["links"][number]) {
-  if (link.role === "essential") return "Leitura fundamental";
-  return link.specific?.advanced ? "Pesquisa avançada" : "Leitura complementar";
+  if (link.role === "essential") return readingLevels[0];
+  return link.specific?.advanced ? readingLevels[2] : readingLevels[1];
 }
 
 export const catalog = validate(source);

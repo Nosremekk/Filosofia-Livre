@@ -1,0 +1,32 @@
+---
+import { readingLevel, readingLevels, site, view } from "../content.ts";
+import { topicIds } from "../pathways.ts";
+import { roteiros } from "../study.ts";
+
+interface Props { disciplina: string }
+const entries = topicIds(Astro.props.disciplina).map(id => {
+  const { title, materials } = view("topicos/" + id);
+  return { id, title, note: roteiros[id], materials: site.demo ? [] : materials };
+});
+const levels = readingLevels.map(level => ({
+  level,
+  candidates: entries.filter(e => e.note.nivelProposto === level),
+  approved: entries.flatMap(e => e.materials.filter(m => readingLevel(m.l) === level)
+    .map(({r}) => ({ id: e.id, title: e.title, r })))
+}));
+const gaps = levels.filter(g => !g.candidates.length && !g.approved.length);
+---
+{levels.map(({level, candidates, approved}) => (candidates.length > 0 || approved.length > 0) && <div>
+  <p><strong>{level}</strong></p>
+  <ul>
+    {approved.map(({id, title, r}) => <li>
+      <a href={"/topicos/"+id+"/#fonte-"+r.id}>{title}</a>
+      <p>Recomendada · {r.author}, {r.title}</p>
+    </li>)}
+    {candidates.map(({id, title, note}) => <li>
+      <a href={"/topicos/"+id+"/"}>{title}</a>
+      <p>Candidata · {note.leitura}</p>
+    </li>)}
+  </ul>
+</div>)}
+{gaps.length > 0 && <small>Sem indicação · {gaps.map(g => g.level.toLowerCase()).join(" e ")}</small>}

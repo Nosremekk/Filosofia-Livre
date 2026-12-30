@@ -1,8 +1,7 @@
 ---
 import Layout from "../components/Layout.astro";
-import { catalog, readingLevel, site, view } from "../content.ts";
-import { topicIds } from "../pathways.ts";
-import { roteiros } from "../study.ts";
+import { catalog, site, view } from "../content.ts";
+import Leituras from "../components/Leituras.astro";
 const hasRecommendations = !site.demo && catalog.resources.length > 0;
 ---
 <Layout title="Bibliografia por disciplina" description="Índice de leituras por tópico, em ordem de período.">
@@ -12,18 +11,15 @@ const hasRecommendations = !site.demo && catalog.resources.length > 0;
     <p>{hasRecommendations
       ? "As recomendações indicam uma edição e um uso específicos. As pistas candidatas continuam em pesquisa."
       : "Ainda não há edições aprovadas. Cada pista de leitura leva à pergunta de estudo correspondente."}</p>
+    <p>Os níveis propostos distinguem o texto central, uma leitura de apoio e a investigação de um debate.
+      Nenhuma candidata é obrigatória. Você pode fazer as atividades sem comprar livros.</p>
     <a href="/fontes/">Como avaliamos as fontes →</a>
   </div>
   {view("").groups.map((group, i) => <section>
     <h2>{i+1}º período</h2>
     {group.map(d => <article>
       <h3><a href={"/disciplinas/"+d.id+"/"}>{d.title}</a></h3>
-      <ul>{topicIds(d.id).map(id => <li>
-        <a href={"/topicos/"+id+"/"}>{view("topicos/"+id).title}</a>
-        <p>Candidata · {roteiros[id].leitura}</p>
-        {hasRecommendations && view("topicos/"+id).materials.map(({r,l}) =>
-          <p><a href={"/topicos/"+id+"/#fonte-"+r.id}>{readingLevel(l)} · {r.author}, {r.title}</a></p>)}
-      </li>)}</ul>
+      <Leituras disciplina={d.id}/>
     </article>)}
   </section>)}
 </Layout>

@@ -3,7 +3,8 @@
     "contexto": "No diálogo grego, a diversidade dos papéis sociais desafia a procura de uma só definição.",
     "atividade": "Se todos os casos são virtudes, precisam compartilhar uma propriedade? Proponha um contraexemplo por semelhança parcial.",
     "leitura": "Platão, Mênon, 71e–73c",
-    "preparacao": {}
+    "preparacao": {},
+    "nivelProposto": "Leitura fundamental"
   },
   "validade": {
     "contexto": "A investigação antiga do silogismo distingue o que se admite do que se segue necessariamente.",
@@ -11,7 +12,8 @@
     "leitura": "Aristóteles, Analíticos anteriores I.1",
     "preparacao": {
       "virtude": "Separar um caso de uma regra prepara o teste por contraexemplo."
-    }
+    },
+    "nivelProposto": "Leitura complementar"
   },
   "caridade": {
     "contexto": "Na prisão, Sócrates examina o peso da opinião da maioria.",
@@ -19,7 +21,8 @@
     "leitura": "Platão, Críton, 46b–48b",
     "preparacao": {
       "validade": "Reconhecer a forma da inferência ajuda a tornar explícita uma premissa omitida."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "prazer": {
     "contexto": "Na ética helenística, escolher prazeres exige avaliar suas consequências.",
@@ -27,13 +30,15 @@
     "leitura": "Epicuro, Carta a Meneceu, §§127–132",
     "preparacao": {
       "caridade": "Distinguir afirmação de interpretação evita confundir prazer e excesso."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "rito": {
     "contexto": "Na tradição confuciana, lǐ e rén articulam formação pessoal e convivência. As traduções exigem comparação.",
     "atividade": "O gesto repetido pode formar uma disposição. Uma cerimônia insincera seria um contraexemplo? Delimite o alcance da tese.",
     "leitura": "Confúcio, Analectos, 3.3 e 12.1",
-    "preparacao": {}
+    "preparacao": {},
+    "nivelProposto": "Leitura fundamental"
   },
   "necessidade": {
     "contexto": "A escolástica latina discute diferentes vias para demonstrar a existência de Deus.",
@@ -41,7 +46,8 @@
     "leitura": "Tomás de Aquino, Suma teológica I, q. 2, a. 3",
     "preparacao": {
       "validade": "O teste de validade permite examinar trocas de quantificadores."
-    }
+    },
+    "nivelProposto": "Pesquisa avançada"
   },
   "vazio": {
     "contexto": "No debate budista indiano sobre as quatro verdades, discute-se a possibilidade de mudança.",
@@ -49,7 +55,8 @@
     "leitura": "Nāgārjuna, Versos fundamentais do caminho do meio, XXIV",
     "preparacao": {
       "validade": "Reconstruir a hipótese do oponente ajuda a acompanhar uma redução ao absurdo."
-    }
+    },
+    "nivelProposto": "Pesquisa avançada"
   },
   "duvida": {
     "contexto": "Na busca seiscentista de fundamentos, a dúvida põe à prova a confiança nos sentidos.",
@@ -57,7 +64,8 @@
     "leitura": "Descartes, Meditações, I",
     "preparacao": {
       "caridade": "A paráfrase distingue uma hipótese provisória de uma crença do autor."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "inducao": {
     "contexto": "O empirismo britânico investiga o fundamento das expectativas causais.",
@@ -65,7 +73,8 @@
     "leitura": "Hume, Investigação sobre o entendimento humano, IV",
     "preparacao": {
       "duvida": "O exame da certeza permite avaliar uma inferência apenas provável."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "maxima": {
     "contexto": "A filosofia moral iluminista pergunta pela força obrigatória do dever.",
@@ -73,7 +82,8 @@
     "leitura": "Kant, Fundamentação da metafísica dos costumes, II",
     "preparacao": {
       "validade": "Distinguir contradição e resultado indesejável evita confundir dois testes da máxima."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "abolicao": {
     "contexto": "No Brasil escravista, a narrativa de Gama permite investigar o papel da alfabetização e da ação judicial.",
@@ -81,7 +91,8 @@
     "leitura": "Luiz Gama, Carta a Lúcio de Mendonça",
     "preparacao": {
       "caridade": "Separar relato e inferência evita atribuir ao autor uma tese do leitor."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "refutacao": {
     "contexto": "Na física do início do século XX, o teste envolve instrumentos e pressupostos teóricos.",
@@ -89,7 +100,8 @@
     "leitura": "Pierre Duhem, A teoria física, parte II, cap. VI",
     "preparacao": {
       "inducao": "O problema da previsão prepara o exame de hipóteses auxiliares."
-    }
+    },
+    "nivelProposto": "Pesquisa avançada"
   },
   "alienacao": {
     "contexto": "A crítica da economia política retoma problemas do idealismo alemão em condições industriais.",
@@ -97,7 +109,8 @@
     "leitura": "Marx, Manuscritos econômico-filosóficos de 1844, Trabalho estranhado",
     "preparacao": {
       "abolicao": "Comparar autonomia jurídica e controle material distingue dois sentidos de liberdade."
-    }
+    },
+    "nivelProposto": "Pesquisa avançada"
   },
   "referencia": {
     "contexto": "Na lógica do fim do século XIX, a igualdade desafia uma teoria puramente referencial.",
@@ -105,7 +118,8 @@
     "leitura": "Frege, Sobre o sentido e a referência",
     "preparacao": {
       "validade": "A forma da identidade permite isolar o problema do ganho de informação."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "situacao": {
     "contexto": "O existencialismo francês do pós-guerra interroga a liberdade diante da opressão.",
@@ -113,13 +127,15 @@
     "leitura": "Simone de Beauvoir, Por uma moral da ambiguidade",
     "preparacao": {
       "alienacao": "A análise das condições do trabalho prepara a discussão da liberdade situada."
-    }
+    },
+    "nivelProposto": "Pesquisa avançada"
   },
   "sombra": {
     "contexto": "O ensaio japonês dos anos 1930 confronta práticas arquitetônicas e eletrificação.",
     "atividade": "Compare uma tigela sob duas luzes. A mudança na experiência implica mudança de valor? Conteste a generalização cultural.",
     "leitura": "Tanizaki Jun’ichirō, Em louvor da sombra",
-    "preparacao": {}
+    "preparacao": {},
+    "nivelProposto": "Leitura complementar"
   },
   "traducao": {
     "contexto": "A colaboração entre um pensador yanomami e um antropólogo envolve oralidade, escrita e tradução.",
@@ -127,7 +143,8 @@
     "leitura": "Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico",
     "preparacao": {
       "caridade": "Separar citação e reconstrução ajuda a distinguir as vozes na narrativa."
-    }
+    },
+    "nivelProposto": "Pesquisa avançada"
   },
   "formas": {
     "contexto": "No Fédon, o debate sobre a alma mobiliza o contraste entre coisas iguais e o igual em si.",
@@ -135,7 +152,8 @@
     "leitura": "Platão, Fédon, 74a–76e",
     "preparacao": {
       "virtude": "A distinção entre exemplo e definição ajuda a separar um padrão de suas instâncias."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "habito": {
     "contexto": "A ética aristotélica relaciona educação na pólis, hábito e deliberação.",
@@ -143,7 +161,8 @@
     "leitura": "Aristóteles, Ética a Nicômaco, II.1 e II.4",
     "preparacao": {
       "rito": "Compare duas explicações do exercício sem traduzir lǐ automaticamente por hábito."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "tempo": {
     "contexto": "Na Antiguidade tardia, Agostinho interroga a criação e o tempo por meio do exemplo de um canto.",
@@ -151,7 +170,8 @@
     "leitura": "Agostinho, Confissões, XI, 26–28",
     "preparacao": {
       "caridade": "Separar a voz da pergunta da resposta evita tomar uma dificuldade como conclusão."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "ideias": {
     "contexto": "No debate moderno sobre o inatismo, Locke discute o que se pode atribuir à mente antes da experiência.",
@@ -159,7 +179,8 @@
     "leitura": "John Locke, Ensaio sobre o entendimento humano, I.ii",
     "preparacao": {
       "duvida": "A dúvida sobre o que sabemos permite separar origem e certeza de uma ideia."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "perspectiva": {
     "contexto": "O debate sobre consciência na década de 1970 interroga o alcance de uma descrição objetiva da ecolocalização.",
@@ -167,7 +188,8 @@
     "leitura": "Thomas Nagel, What Is It Like to Be a Bat?",
     "preparacao": {
       "duvida": "O contraste entre experiência em primeira pessoa e evidência externa orienta o experimento mental."
-    }
+    },
+    "nivelProposto": "Pesquisa avançada"
   },
   "obediencia": {
     "contexto": "O diálogo platônico encena as Leis de Atenas diante da possibilidade de fuga de Sócrates.",
@@ -175,7 +197,8 @@
     "leitura": "Platão, Críton, 50a–54d",
     "preparacao": {
       "abolicao": "O problema do acesso desigual à defesa testa o pressuposto de consentimento."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "reconhecimento": {
     "contexto": "Hegel aborda a formação da consciência de si em uma relação assimétrica de dominação e trabalho.",
@@ -183,7 +206,8 @@
     "leitura": "Hegel, Fenomenologia do espírito, §§178–196",
     "preparacao": {
       "abolicao": "O contraste com a história brasileira ajuda a marcar os limites de uma figura conceitual."
-    }
+    },
+    "nivelProposto": "Pesquisa avançada"
   },
   "dialogo": {
     "contexto": "Na pedagogia brasileira de Paulo Freire, a crítica à educação bancária põe em questão quem pode nomear a experiência.",
@@ -191,7 +215,8 @@
     "leitura": "Paulo Freire, Pedagogia do oprimido, cap. 2",
     "preparacao": {
       "caridade": "Reconstruir uma tese antes de criticá-la evita identificar exposição com imposição."
-    }
+    },
+    "nivelProposto": "Leitura fundamental"
   },
   "autoria": {
     "contexto": "Na filosofia africana do século XX, Hountondji contesta a apresentação de povos inteiros como sujeitos de um pensamento unânime.",
@@ -199,7 +224,8 @@
     "leitura": "Paulin Hountondji, Sur la philosophie africaine",
     "preparacao": {
       "caridade": "Distinguir a posição descrita da posição do intérprete permite localizar o desacordo."
-    }
+    },
+    "nivelProposto": "Pesquisa avançada"
   },
   "conquista": {
     "contexto": "Na América Latina, Dussel investiga a relação entre a conquista e a narrativa europeia de emancipação.",
@@ -207,7 +233,8 @@
     "leitura": "Enrique Dussel, 1492: El encubrimiento del Otro, conferência 1",
     "preparacao": {
       "autoria": "A crítica à voz coletiva ajuda a perguntar quais agentes desaparecem de cada narrativa."
-    }
+    },
+    "nivelProposto": "Pesquisa avançada"
   },
   "ensaio": {
     "contexto": "Retome o debate sobre tradução e autoridade na colaboração yanomami e antropológica.",
@@ -215,6 +242,7 @@
     "leitura": "Davi Kopenawa e Bruce Albert, A queda do céu, Pacto etnográfico",
     "preparacao": {
       "traducao": "A distinção entre narrador e mediador oferece um problema delimitado para o ensaio."
-    }
+    },
+    "nivelProposto": "Pesquisa avançada"
   }
 }

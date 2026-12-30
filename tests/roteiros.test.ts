@@ -35,3 +35,14 @@ test("rejeita plano órfão, justificativa ausente e leitura vazia", () => {
   assert.throws(() => validateStudy(planos, {...roteiros, validade: {...roteiros.validade, preparacao: {}}}), /validade/);
   assert.throws(() => validateStudy(planos, {...roteiros, rito: {...roteiros.rito, leitura: ""}}));
 });
+
+test("a função proposta da leitura não pode substituir a decisão de curadoria", () => {
+  for (const nivelProposto of [undefined, "Aprovada", "Obrigatória"]) {
+    const rito = {...roteiros.rito, nivelProposto};
+    assert.throws(() => validateStudy(planos, {...roteiros, rito}));
+  }
+  const {roteiros: revisados} = validateStudy(planos, roteiros);
+  assert.equal(revisados.rito.nivelProposto, "Leitura fundamental");
+  assert.equal(revisados.validade.nivelProposto, "Leitura complementar");
+  assert.equal(revisados.ensaio.nivelProposto, "Pesquisa avançada");
+});
