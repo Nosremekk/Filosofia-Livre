@@ -137,3 +137,16 @@ test("a consulta gratuita independe da permissão de redistribuir", () => {
     assert.throws(() => check({...grant, ...changes}));
   for (const access of ["paid", "institutional", "partial"]) assert.throws(() => check(grant, access));
 });
+
+test("cada uso recomendado de uma edição identifica seu próprio recorte", () => {
+  const r = sampleResource();
+  const [first] = r.links;
+  const check = (locator?: string) => {
+    const second = {...first, unit: "caridade", locator};
+    return validate({...raw, resources: [{...r, links: [first, second]}]});
+  };
+  assert.throws(() => check(), /Recorte.*caridade/);
+  assert.throws(() => check("   "));
+  assert.deepEqual(check("§§ 7–9").resources[0].links.map(l => l.locator), ["§ 2", "§§ 7–9"]);
+  assert.equal(check("Artigo integral").resources[0].links[1].locator, "Artigo integral");
+});

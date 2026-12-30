@@ -109,6 +109,7 @@ export function validate(input: unknown) {
       const demo = site.demo && v.publication === "listed" && v.decision === "pending"
         && new URL(r.url).hostname === "example.org" && link.role === "study";
       if (demo) continue;
+      if (!link.locator) throw Error("Recorte ausente: " + r.id + " em " + link.unit);
       const ed = r.specific?.edition;
       if (!ed || !r.language || !(r.rights || r.license))
         throw Error("Edição, idioma ou direitos não identificados: " + r.id);

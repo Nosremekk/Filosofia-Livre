@@ -9,9 +9,15 @@
 - **Currículo.** A [revisão](../CURRICULUM.md) manteve oito períodos, 21 disciplinas, 28 eixos, 28 tópicos, 16 trilhas e todos os IDs. Foram ajustados 23 objetivos, sete ementas com justificativas e cinco atividades. As [oito oficinas](PILOTO.md) receberam casos fictícios e respostas comentadas em revisão. Permanecem três aulas piloto. A leitura, a argumentação e a reescrita atravessam o percurso. Os extratos da USP e as escolhas da UFRJ orientam hipóteses editoriais, sem equivalência de créditos.
 - **Site.** Índice e disciplinas indicam função e lacunas da bibliografia. O tópico de virtude distingue a edição inglesa candidata da busca em português. A validação local separa consulta gratuita de redistribuição documentada. Nenhuma alteração ao schema compartilhado v3, hospedagem de obra alheia ou publicação do site.
 
+## Conferência cruzada dos registros
+
+O [quadro por área](CURRICULUM_JUSTIFICATION.md#da-comparação-institucional-às-escolhas-de-leitura) reúne os 14 códigos atribuídos à USP, os nove grupos indicados para o bacharelado da UFRJ e 23 tópicos locais. FLF0388 e FLF0368 reaparecem em duas áreas cada. Filosofia Geral permanece sem correspondência proposta, pois os links de FLF0114 e FLF0116 são derivados. O quadro indica também como avaliar a passagem de indução para refutação.
+
+A suíte compara os códigos das fichas com o curso, a habilitação e o parâmetro de disciplina em cada URL, além de conferir os vínculos e os níveis bibliográficos contra os roteiros. Em cópia isolada, trocar o destino da ficha FLF0113, alterar o fim do recorte de Mênon e mudar o nível de Críton produziram as três falhas esperadas. O perfil local também passou a rejeitar uma recomendação sem indicação de recorte para o tópico, mesmo se outra associação da mesma edição estiver completa. Esses controles detectam divergências internas. A leitura e o parecer sobre a fonte original continuam necessários.
+
 ## Verificação técnica
 
-Instalação limpa com npm ci, npm run verify com 28 testes aprovados, validação de catálogo e esquemas, TypeScript e build. npm audit informou zero vulnerabilidades conhecidas. Conferidos 59 HTML, 1.301 links internos, referências locais e indexação desativada. Em uma cópia isolada, uma edição fictícia com três usos preservou consulta gratuita e proibição de redistribuição. O catálogo efetivo permaneceu sem materiais aprovados.
+Instalação limpa com npm ci, npm run verify com 32 testes aprovados, validação de catálogo e esquemas, TypeScript e build. npm audit informou zero vulnerabilidades conhecidas. Conferidos 59 HTML, 1.301 links internos, referências locais e indexação desativada. Em uma cópia isolada, uma edição fictícia com três usos preservou consulta gratuita e proibição de redistribuição. O catálogo efetivo permaneceu sem materiais aprovados.
 
 A execução local em Chromium cobriu as 59 páginas em 320, 375, 390, 768, 1024 e 1440 px e zoom nativo de 200%, sem excesso horizontal. Passaram percurso sequencial dos 28 tópicos sem JavaScript, abertura das oito respostas por teclado, salto ao conteúdo, oito estados do laboratório, marcação, recarga, exportação, exclusão, cancelamento e confirmação da importação e modo temporário sem armazenamento. Não houve solicitações externas no carregamento. A solicitação automática do navegador por favicon.ico retornou 404 no servidor local. Não há link de navegação para esse ícone.
 
@@ -23,9 +29,10 @@ O axe-core não sinalizou violações nas regras selecionadas nas 59 rotas, com 
 - [b6fb636](https://github.com/Nosremekk/Filosofia-Livre/commit/b6fb63631603f40c1bdd5cec098c5ff2ba9961ca) · feat: organiza leituras candidatas por nível e separa consulta de redistribuição
 - [02b2c9c](https://github.com/Nosremekk/Filosofia-Livre/commit/02b2c9c5cd7c8a2361294008f62d125f308d9337) · docs: registra evidências do anexo para USP, bacharelado da UFRJ e Mênon de Jowett
 - [78b9214](https://github.com/Nosremekk/Filosofia-Livre/commit/78b92145422f628659f8c88d5d39b2f301b2aeec) · feat: revisa objetivos e integra casos comentados às oito oficinas de escrita
+- [2eb8712](https://github.com/Nosremekk/Filosofia-Livre/commit/2eb8712866ef99e28af828dd11c3e5de2328ce00) · relatório e fila de pesquisa
+- [7ee0b2e](https://github.com/Nosremekk/Filosofia-Livre/commit/7ee0b2ee33c58754f474896be61c975a772cfacc) · correspondências entre as áreas do anexo e os problemas de estudo
 
-
-O commit deste relatório consta do histórico do arquivo. A [fila de pesquisa](ROADMAP.md) detalha as próximas fontes necessárias. A Missão 003 continua aberta. Não houve implantação, release ou alteração de DNS.
+O commit desta revisão consta do histórico do arquivo. A [fila de pesquisa](ROADMAP.md) detalha as próximas fontes necessárias. A Missão 003 continua aberta. Não houve implantação, release ou alteração de DNS.
 
 ---
 
