@@ -1,14 +1,14 @@
 # Decisões curriculares e competências
 
-Os oito períodos vêm da missão e encontram paralelo na duração indicada para a USP. A versão abaixo é uma hipótese de trabalho. Os nomes institucionais remetem às [fichas indiretas](CURRICULAR_RESEARCH.md) e identificam inspiração no nível da área ou do método. A seleção de obras, relações e ementas é do Filosofia Livre. Nenhuma escola endossa esta proposta.
+Os oito períodos vêm da missão e encontram paralelo na duração indicada para a USP. A versão abaixo é uma hipótese de trabalho. Os nomes institucionais remetem às [fichas de pesquisa](CURRICULAR_RESEARCH.md) e identificam inspiração no nível da área ou do método. A seleção de obras, relações e ementas é do Filosofia Livre. Nenhuma escola endossa esta proposta.
 
 Mantivemos a divisão de períodos por continuidade com a primeira versão. Há uma diferença entre o recorte da hipótese e a sequência efetiva. Linguagem permanece no sétimo período para associar a análise de Frege ao debate sobre a experiência. O estudo sistemático da mente entra antes, junto à dúvida e ao empirismo. A crítica da historiografia antecede o ensaio. A filosofia contemporânea atravessa os últimos três períodos. Cada preparação indicada a seguir é opcional. Onde não há indicação, a entrada é direta.
 
-Na revisão de 30/12/2026, o [anexo documental](research/EVIDENCIAS_003.md) acrescentou três extratos temáticos da USP e regras relatadas do bacharelado da UFRJ. Os códigos abaixo indicam uma pista de pesquisa. A numeração de seções com decimais remete ao pacote anterior, *Continuação do Goal*. As escolhas de sequência e os casos fictícios das oficinas são editoriais.
+Na revisão de 30/12/2026, confrontamos o [anexo documental](research/EVIDENCIAS_003.md) e o dossiê com as fichas da USP. Os códigos abaixo indicam uma pista de pesquisa. A numeração de seções com decimais remete ao pacote anterior, *Continuação do Goal*. As escolhas de sequência e os casos fictícios das oficinas são editoriais.
 
 ## 1º período
 
-Começamos por definições, inferências e paráfrases para que o estudante tenha como mostrar onde discorda de uma leitura. A ênfase em redação e argumentação da síntese da Unicamp (§2.2), somada aos extratos sobre leitura em FLF0113 e fichamento em FLF0115, motiva retomar a escrita a cada período.
+Começamos por definições, inferências e paráfrases para que o estudante tenha como mostrar onde discorda de uma leitura. A ênfase em redação e argumentação da síntese da Unicamp (§2.2), somada aos programas sobre leitura em FLF0113 e fichamento em FLF0115, motiva retomar a escrita a cada período.
 
 ### Introdução à Filosofia (`introducao`)
 
@@ -36,7 +36,7 @@ Citação, paráfrase e premissas implícitas. Reconstrução de uma analogia en
 
 ## 2º período
 
-O extrato de FLF0228 reúne Platão e Aristóteles, sem identificar os textos. Nossa comparação entre gêneros gregos antecede um confronto com os Analectos. Há uma pergunta comum sobre formação, mas o vocabulário do rito exige uma ficha própria. A proximidade na grade não supõe influência histórica.
+FLF0228 inclui Platão e Aristóteles e cita Mênon e Ética a Nicômaco na bibliografia. A seleção das passagens cabe ao projeto. Nossa comparação entre gêneros gregos antecede um confronto com os Analectos. Há uma pergunta comum sobre formação, mas o vocabulário do rito exige uma ficha própria. A proximidade na grade não supõe influência histórica.
 
 ### Filosofia Antiga (`antiga`)
 
@@ -136,7 +136,7 @@ Obrigação política, consentimento e injustiça. Análise das razões atribuí
 
 ## 6º período
 
-FLF0368 aproxima teoria do conhecimento e ciência pelo título. A UFRJ distingue o grupo G das ofertas em ciência. Optamos por retomar a indução do quarto período em um plano para investigar uma previsão frustrada. Em paralelo, o contraste entre reconhecimento e trabalho testa os limites de uma explicação de dependência. Educação permite perguntar quem formula o problema em cada caso.
+FLF0368 discute explicação e mudança científica. A UFRJ distingue o grupo G das ofertas em ciência. Optamos por retomar a indução do quarto período em um plano para investigar uma previsão frustrada. Em paralelo, o contraste entre reconhecimento e trabalho testa os limites de uma explicação de dependência. Educação permite perguntar quem formula o problema em cada caso.
 
 ### Filosofia da Ciência (`ciencia`)
 
@@ -215,24 +215,24 @@ Testemunho yanomami, colaboração com o antropólogo e mediação da tradução
 
 ## Da comparação institucional às escolhas de leitura
 
-Este quadro relaciona os títulos e extratos do [anexo de 30/12/2026](CURRICULAR_RESEARCH.md) aos [problemas do projeto](../CURRICULUM.md). Os códigos e grupos vêm do relato sobre os bacharelados. As correspondências e as lacunas são interpretações editoriais. Um ID indica onde estudar uma pergunta. Não representa equivalência de disciplina, crédito ou carga horária. A [matriz](UNIVERSITY_COMPARISON.md) distingue a disciplina fixa das escolhas por grupo.
+Este quadro relaciona as [fontes curriculares consultadas em 30/12/2026](CURRICULAR_RESEARCH.md) aos [problemas do projeto](../CURRICULUM.md). Os códigos da USP foram cotejados com a grade e as fichas do bacharelado. As correspondências e as lacunas são interpretações editoriais. Um ID indica onde estudar uma pergunta. Não representa equivalência de disciplina, crédito ou carga horária. A [matriz](UNIVERSITY_COMPARISON.md) distingue a disciplina fixa das escolhas por grupo.
 
-| Área a comparar | USP no anexo | UFRJ no anexo | Tópicos do projeto | Decisão e limite |
+| Área a comparar | USP 8010/103 | UFRJ no anexo | Tópicos do projeto | Decisão e limite |
 |---|---|---|---|---|
-| Introdução e escrita | FLF0113, FLF0115 | Seminários, argumentação e escrita | `virtude`, `caridade`, `ensaio` | Retomar a reconstrução do argumento no ensaio final. O extrato sobre leitura estrutural motiva uma prática, sem identificar Mênon como bibliografia da USP. |
-| Filosofia Geral | FLF0114, FLF0116 | Sem correspondência estabelecida | Em aberto | As duas URLs são derivadas. Aguardar os programas antes de decidir se há uma lacuna de conteúdo ou apenas de nomenclatura. |
-| Lógica | FLF0258 | Lógica I, fixa | `validade`, `necessidade` | Usar o contramodelo e depois testar o alcance dos quantificadores. Conferir se as ementas abrangem outras técnicas. O nome Lógica I não resolve essa questão. |
-| Antiga | FLF0228 | A, duas escolhas | `formas`, `habito`, `prazer` | O extrato menciona Platão e Aristóteles. A inclusão de Epicuro é decisão própria. Três tópicos de uma disciplina não reproduzem duas escolhas de curso. |
+| Introdução e escrita | FLF0113, FLF0115 | Seminários, argumentação e escrita | `virtude`, `caridade`, `ensaio` | Retomar a reconstrução do argumento no ensaio final. FLF0113 trata de leitura estrutural. A referência a Mênon aparece em FLF0228. |
+| Filosofia Geral | FLF0114, FLF0116 | Sem correspondência estabelecida | `obediencia`, `situacao` | FLF0116 permite contrastar servidão e consentimento. A discussão de afetos e ação em FLF0114 segue como lacuna, sem reduzir Espinosa ao problema da escolha situada. |
+| Lógica | FLF0258 | Lógica I, fixa | `validade`, `necessidade` | Usar o contramodelo e depois testar o alcance dos quantificadores. FLF0258 inclui quantificação múltipla e funções. O exercício de classes ainda não cobre esses métodos. |
+| Antiga | FLF0228 | A, duas escolhas | `formas`, `habito`, `prazer` | O programa menciona a unidade das virtudes e a crítica ao platonismo. A inclusão de Epicuro é decisão própria. Três tópicos de uma disciplina não reproduzem duas escolhas de curso. |
 | Medieval | FLF0268 | B, duas escolhas | `tempo`, `necessidade` | Distinguir o problema tardo-antigo da memória da prova escolástica. Falta confronto com uma tradição medieval não latina. |
-| Moderna | FLF0238, FLF0239 | C, duas escolhas | `duvida`, `ideias`, `inducao` | Comparar origem de ideias e justificação de crenças. A divisão I e II não permite distribuir autores entre os dois códigos. |
-| Contemporânea | FLF0248 | D, duas escolhas | `referencia`, `situacao`, `autoria` | Explicitar os diferentes problemas de significado, liberdade e historiografia. Os casos não compõem uma história contínua do período. |
+| Moderna | FLF0238, FLF0239 | C, duas escolhas | `duvida`, `ideias`, `inducao` | Comparar origem de ideias e justificação de crenças. FLF0238 discute o século XVII. FLF0239 aborda a crítica kantiana do conhecimento, pouco explorada no nosso roteiro de ética. |
+| Contemporânea | FLF0248 | D, duas escolhas | `referencia`, `situacao`, `autoria` | Explicitar os diferentes problemas de significado, liberdade e historiografia. Permanece uma lacuna sobre genealogia e crítica dos valores, centrais na ementa de FLF0248. |
 | Estética | FLF0218 | E, uma escolha | `sombra` | O exercício sobre iluminação distingue aparência e valor. Falta um contraponto à interpretação do ensaio japonês. |
 | Ética | FLF0388 | F, uma escolha | `habito`, `maxima` | Confrontar formação do caráter e universalização. A mesma ficha da USP aparece também em política. |
 | Teoria do Conhecimento | FLF0368 | G, uma escolha | `duvida`, `inducao` | Separar a memória de uma ocorrência da regra de projeção. Voltar a essa diferença no teste de uma previsão. |
-| Metafísica | Sem código específico demonstrado | H, uma escolha | `necessidade`, `vazio` | Comparar dois sentidos de dependência mantendo distintos os contextos escolástico e Madhyamaka. A falta de código não prova ausência na USP. |
+| Metafísica | FLF0113, FLF0238 (conteúdo integrado) | H, uma escolha | `necessidade`, `vazio` | Comparar dois sentidos de dependência mantendo distintos os contextos escolástico e Madhyamaka. A USP aborda também a metafísica moderna. |
 | Política | FLF0388 | I, uma escolha | `abolicao`, `obediencia` | Separar a atribuição de consentimento da possibilidade material de defesa. A leitura de Luiz Gama é escolha editorial. |
 | Ciência | FLF0368 | Oferta complementar | `refutacao` | O exercício do sensor exige propor um controle. Verificar se um resultado discrimina as hipóteses sem presumir a confiabilidade de ambos os instrumentos. |
-| Teoria das Ciências Humanas | FLF0278 | Sem correspondência estabelecida | `conquista`, `traducao` | Há perguntas sobre arquivo e mediação de testemunhos. Elas não bastam para afirmar cobertura da área. Aguardar a ementa para avaliar o tratamento de método e explicação. |
+| Teoria das Ciências Humanas | FLF0278 | Sem correspondência estabelecida | `conquista`, `traducao` | Há perguntas sobre arquivo e mediação de testemunhos. Elas não bastam para afirmar cobertura da área. FLF0278 inclui teoria crítica e estruturalismo, tópicos que exigem investigação adicional. |
 
 ### Teste de progressão entre o quarto e o sexto períodos
 

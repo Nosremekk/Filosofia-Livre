@@ -2,39 +2,39 @@
 
 ## Resultado documental
 
-Para as 21 áreas abaixo, a classificação **oficial** continua indeterminada em todas as instituições. Foi recebido o anexo do mantenedor, sem cópias das fontes primárias. A tabela seguinte registra pistas do mantenedor, separadas dos resultados confirmados. As siglas O (obrigatória), E (optativa), I (integrada) e A (aprofundamento) ficam reservadas para regras verificadas por modalidade e versão. Uma menção (M) orienta a busca. O sinal ? registra classificação indeterminada.
+A [ficha da USP](CURRICULAR_RESEARCH.md) incorpora a consulta direta à grade 8010/103 e às páginas individuais. A tabela distingue disciplina obrigatória (O), optativa (E), conteúdo integrado a uma disciplina (I), aprofundamento (A) e menção sem estatuto curricular estabelecido (M). O sinal ? indica informação insuficiente, inclusive quando o nome de uma área não aparece. Cada marca descreve o nível de evidência disponível para a versão indicada.
 
-## Matriz de pistas indiretas
+## Matriz por área
 
-A [leitura do anexo documental de 30/12/2026](CURRICULAR_RESEARCH.md) permite distinguir três tipos de informação relatada. `F*` indica disciplina fixa, `G*` indica uma área em que se deve escolher dentro de um grupo e `C*` uma opção complementar. O asterisco identifica exclusivamente o relato do anexo. As marcas representam áreas cobertas por títulos, sem afirmar que cada área corresponde a uma disciplina distinta. As demais colunas preservam as sínteses anteriores.
+Na coluna UFRJ, `F*` indica uma disciplina fixa relatada, `G*` uma escolha dentro de grupo e `C*` uma oferta complementar segundo o anexo. A distinção entre escolha de disciplina e exigência de área impede tratar todas as alternativas como obrigatórias.
 
 | Área | USP | Unicamp | UFMG | UFRJ | Harvard | Oxford | Cambridge |
 |---|---|---|---|---|---|---|---|
-| Introdução | F* | M | ? | ? | M | ? | ? |
-| Lógica | F* | ? | ? | F* | M | ? | M |
-| Antiga | F* | ? | ? | G* | ? | ? | M |
-| Medieval | F* | ? | ? | G* | ? | ? | ? |
-| Moderna | F* | ? | ? | G* | ? | ? | M |
-| Contemporânea | F* | ? | ? | G* | ? | ? | ? |
-| Metafísica | ? | ? | ? | G* | M | ? | M |
-| Epistemologia | F* | M | ? | G* | M | ? | M |
-| Ética | F* | M | ? | G* | M | ? | M |
-| Política | F* | ? | ? | G* | M | ? | M |
-| Estética | F* | ? | ? | G* | M | ? | M |
-| Ciência | F* | ? | ? | C* | ? | ? | M |
-| Linguagem | ? | ? | ? | C* | ? | ? | M |
+| Introdução | O | M | ? | ? | M | ? | ? |
+| Lógica | O | ? | ? | F* | M | ? | M |
+| Antiga | O | ? | ? | G* | ? | ? | M |
+| Medieval | O | ? | ? | G* | ? | ? | ? |
+| Moderna | O | ? | ? | G* | ? | ? | M |
+| Contemporânea | O | ? | ? | G* | ? | ? | ? |
+| Metafísica | I | ? | ? | G* | M | ? | M |
+| Epistemologia | O | M | ? | G* | M | ? | M |
+| Ética | O | M | ? | G* | M | ? | M |
+| Política | O | ? | ? | G* | M | ? | M |
+| Estética | O | ? | ? | G* | M | ? | M |
+| Ciência | O | ? | ? | C* | ? | ? | M |
+| Linguagem | E | ? | ? | C* | ? | ? | M |
 | Mente | ? | ? | ? | C* | ? | ? | M |
 | Religião | ? | ? | ? | C* | ? | ? | ? |
 | Direito | ? | ? | ? | ? | ? | ? | ? |
 | Educação | ? | ? | ? | ? | ? | ? | ? |
-| Metodologia de pesquisa | ? | M | ? | ? | ? | ? | ? |
-| Escrita | M | M | ? | M | ? | ? | M |
+| Metodologia de pesquisa | I | M | ? | ? | ? | ? | ? |
+| Escrita | I | M | ? | M | ? | ? | M |
 | Línguas clássicas | ? | ? | ? | ? | ? | ? | ? |
-| Interdisciplinaridade | ? | ? | ? | ? | ? | M | ? |
+| Interdisciplinaridade | I | ? | ? | ? | ? | M | ? |
 
-Na USP, FLF0388 reúne ética e política, e FLF0368 reúne conhecimento e ciência. A escrita em FLF0115 é uma prática relatada. Filosofia Geral e Teoria das Ciências Humanas não foram convertidas em metafísica ou interdisciplinaridade por aproximação. Na UFRJ, A–D pedem duas escolhas por grupo, E–I pedem uma. A presença de seminários de escrita é uma menção. O PDF relatado não permite atribuir exigências à licenciatura.
+Na USP, FLF0388 reúne ética e política, e FLF0368 reúne conhecimento e ciência. FLF0113 trabalha metafísica em Descartes e Kant. FLF0115 inclui escrita e iniciação à pesquisa. FLF0368 articula filosofia e história da ciência. Essas integrações foram verificadas nos programas. FLF0461 é uma eletiva de filosofia da linguagem. Não se deduz uma exigência de língua clássica pelo estudo de autores gregos. Na UFRJ, A–D pedem duas escolhas por grupo, E–I pedem uma. A presença de seminários de escrita é uma menção. O PDF relatado não permite atribuir exigências à licenciatura.
 
-**Decisão editorial** — conservar a lógica como ponto de entrada disponível a todos. Retomar a escrita em problemas distintos ao longo dos oito períodos, como sugere a leitura transversal de FLF0113 e FLF0115. Manter o eixo histórico e as escolhas temáticas sem importar os mínimos da UFRJ ou as horas da USP. A comparação de FLF0368 com a separação entre o grupo G e a oferta complementar de ciência na UFRJ justifica testar a ligação entre indução e refutação em períodos diferentes.
+**Decisão editorial** — conservar a lógica como ponto de entrada disponível a todos. Retomar a escrita em problemas distintos ao longo dos oito períodos, como sugerem a análise de texto em FLF0113 e o fichamento em FLF0115. Manter o eixo histórico e as escolhas temáticas sem importar os mínimos da UFRJ ou as horas da USP. A comparação de FLF0368 com a separação entre o grupo G e a oferta complementar de ciência na UFRJ justifica testar a ligação entre indução e refutação em períodos diferentes.
 
 “Significado” foi agrupado em linguagem e “teoria do conhecimento” em epistemologia como aproximações analíticas. Na revisão de 30/12/2026, o §2.2 acrescentou introdução, epistemologia e ética na Unicamp. Monografia na UFRJ (§2.4) e ensaios e possível dissertação em Cambridge (§2.6) contam como escrita. Não permitem deduzir uma disciplina de metodologia. História sem recorte na Unicamp e em Harvard não foi desmembrada em períodos. A indicação de matrizes por turno na UFMG não descreve o conteúdo de nenhuma delas. A menção de estudos clássicos em Oxford não estabelece exigência de grego ou latim.
 
