@@ -6,37 +6,37 @@ A [ficha da USP](CURRICULAR_RESEARCH.md) incorpora a consulta direta à grade 80
 
 ## Matriz por área
 
-Na coluna UFRJ, `F*` indica uma disciplina fixa relatada, `G*` uma escolha dentro de grupo e `C*` uma oferta complementar segundo o anexo. A distinção entre escolha de disciplina e exigência de área impede tratar todas as alternativas como obrigatórias.
+Na UFRJ, a coluna trata do bacharelado 3301020100 a partir de 2024.2. G indica área de escolha restrita e E uma alternativa de escolha condicionada. As letras A–I dos grupos aparecem na [ficha institucional](CURRICULAR_RESEARCH.md). A licenciatura 3301020400 tem distribuição própria, inclusive didáticas, estágio e oito grupos de escolha restrita.
 
 | Área | USP | Unicamp | UFMG | UFRJ | Harvard | Oxford | Cambridge |
 |---|---|---|---|---|---|---|---|
 | Introdução | O | M | ? | ? | M | ? | ? |
-| Lógica | O | ? | ? | F* | M | ? | M |
-| Antiga | O | ? | ? | G* | ? | ? | M |
-| Medieval | O | ? | ? | G* | ? | ? | ? |
-| Moderna | O | ? | ? | G* | ? | ? | M |
-| Contemporânea | O | ? | ? | G* | ? | ? | ? |
-| Metafísica | I | ? | ? | G* | M | ? | M |
-| Epistemologia | O | M | ? | G* | M | ? | M |
-| Ética | O | M | ? | G* | M | ? | M |
-| Política | O | ? | ? | G* | M | ? | M |
-| Estética | O | ? | ? | G* | M | ? | M |
-| Ciência | O | ? | ? | C* | ? | ? | M |
-| Linguagem | E | ? | ? | C* | ? | ? | M |
-| Mente | ? | ? | ? | C* | ? | ? | M |
-| Religião | ? | ? | ? | C* | ? | ? | ? |
+| Lógica | O | ? | ? | O | M | ? | M |
+| Antiga | O | ? | ? | G | ? | ? | M |
+| Medieval | O | ? | ? | G | ? | ? | ? |
+| Moderna | O | ? | ? | G | ? | ? | M |
+| Contemporânea | O | ? | ? | G | ? | ? | ? |
+| Metafísica | I | ? | ? | G | M | ? | M |
+| Epistemologia | O | M | ? | G | M | ? | M |
+| Ética | O | M | ? | G | M | ? | M |
+| Política | O | ? | ? | G | M | ? | M |
+| Estética | O | ? | ? | G | M | ? | M |
+| Ciência | O | ? | ? | E | ? | ? | M |
+| Linguagem | E | ? | ? | E | ? | ? | M |
+| Mente | ? | ? | ? | E | ? | ? | M |
+| Religião | ? | ? | ? | E | ? | ? | ? |
 | Direito | ? | ? | ? | ? | ? | ? | ? |
-| Educação | ? | ? | ? | ? | ? | ? | ? |
+| Educação | ? | ? | ? | E | ? | ? | ? |
 | Metodologia de pesquisa | I | M | ? | ? | ? | ? | ? |
-| Escrita | I | M | ? | M | ? | ? | M |
+| Escrita | I | M | ? | E | ? | ? | M |
 | Línguas clássicas | ? | ? | ? | ? | ? | ? | ? |
 | Interdisciplinaridade | I | ? | ? | ? | ? | M | ? |
 
-Na USP, FLF0388 reúne ética e política, e FLF0368 reúne conhecimento e ciência. FLF0113 trabalha metafísica em Descartes e Kant. FLF0115 inclui escrita e iniciação à pesquisa. FLF0368 articula filosofia e história da ciência. Essas integrações foram verificadas nos programas. FLF0461 é uma eletiva de filosofia da linguagem. Não se deduz uma exigência de língua clássica pelo estudo de autores gregos. Na UFRJ, A–D pedem duas escolhas por grupo, E–I pedem uma. A presença de seminários de escrita é uma menção. O PDF relatado não permite atribuir exigências à licenciatura.
+Na USP, FLF0388 reúne ética e política, e FLF0368 reúne conhecimento e ciência. FLF0113 trabalha metafísica em Descartes e Kant. FLF0115 inclui escrita e iniciação à pesquisa. FLF0368 articula filosofia e história da ciência. Essas integrações foram verificadas nos programas. FLF0461 é uma eletiva de filosofia da linguagem. Não se deduz uma exigência de língua clássica pelo estudo de autores gregos. Na UFRJ, A–D pedem duas escolhas por grupo, E–I pedem uma. As optativas FCF014 e FCF015 tratam especificamente de escrita. A monografia FCFK04 é um requisito suplementar obrigatório.
 
 **Decisão editorial** — conservar a lógica como ponto de entrada disponível a todos. Retomar a escrita em problemas distintos ao longo dos oito períodos, como sugerem a análise de texto em FLF0113 e o fichamento em FLF0115. Manter o eixo histórico e as escolhas temáticas sem importar os mínimos da UFRJ ou as horas da USP. A comparação de FLF0368 com a separação entre o grupo G e a oferta complementar de ciência na UFRJ justifica testar a ligação entre indução e refutação em períodos diferentes.
 
-“Significado” foi agrupado em linguagem e “teoria do conhecimento” em epistemologia como aproximações analíticas. Na revisão de 30/12/2026, o §2.2 acrescentou introdução, epistemologia e ética na Unicamp. Monografia na UFRJ (§2.4) e ensaios e possível dissertação em Cambridge (§2.6) contam como escrita. Não permitem deduzir uma disciplina de metodologia. História sem recorte na Unicamp e em Harvard não foi desmembrada em períodos. A indicação de matrizes por turno na UFMG não descreve o conteúdo de nenhuma delas. A menção de estudos clássicos em Oxford não estabelece exigência de grego ou latim.
+“Significado” foi agrupado em linguagem e “teoria do conhecimento” em epistemologia como aproximações analíticas. Na revisão de 30/12/2026, o §2.2 acrescentou introdução, epistemologia e ética na Unicamp. Monografia na UFRJ (SIGA) e ensaios e possível dissertação em Cambridge (§2.6) contam como escrita. Não permitem deduzir uma disciplina de metodologia. História sem recorte na Unicamp e em Harvard não foi desmembrada em períodos. A indicação de matrizes por turno na UFMG não descreve o conteúdo de nenhuma delas. A menção de estudos clássicos em Oxford não estabelece exigência de grego ou latim.
 
 O [quadro por código e grupo](CURRICULUM_JUSTIFICATION.md#da-comparação-institucional-às-escolhas-de-leitura) localiza os problemas correspondentes no projeto e indica o limite de cada associação. Em particular, a repetição de FLF0388 e FLF0368 em áreas diferentes não representa códigos adicionais.
 

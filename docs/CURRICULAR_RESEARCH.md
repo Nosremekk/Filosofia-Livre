@@ -6,7 +6,7 @@ A reabertura das consultas permitiu confrontar o arquivo `Dossie_Fontes_Filosofi
 
 ## Histórico das tentativas · anexo anterior de 30/12/2026
 
-A fonte lida é `Anexo_Pesquisa_Filosofia_Livre_Missao_003.md`, §§1–2, enviado pelo mantenedor. A data é de preparação do anexo. Na tentativa direta de 30/12/2026, o proxy recusou os 16 endereços da USP e os dois da UFRJ antes de entregar conteúdo (CONNECT 403). As informações específicas abaixo têm origem no anexo. A [trilha de conferência](research/EVIDENCIAS_003.md) delimita o que foi checado localmente. A [comparação](UNIVERSITY_COMPARISON.md) separa exigência individual, escolha em grupo e oferta complementar.
+A fonte lida é `Anexo_Pesquisa_Filosofia_Livre_Missao_003.md`, §§1–2, enviado pelo mantenedor. A data é de preparação do anexo. Na tentativa direta de 30/12/2026, o proxy recusou os 16 endereços da USP e os dois da UFRJ antes de entregar conteúdo (CONNECT 403). Esse resultado descreve a tentativa anterior. A [trilha de conferência](research/EVIDENCIAS_003.md) delimita o que foi checado localmente. A [comparação](UNIVERSITY_COMPARISON.md) separa exigência individual, escolha em grupo e oferta complementar.
 
 ## Sínteses anteriores de 30/12/2026 · relógio da instância
 
@@ -154,19 +154,55 @@ Bacharelado em Filosofia como alvo. A indicação de percursos complementares mo
 
 ### UFRJ · Universidade Federal do Rio de Janeiro, Brasil · 07–08
 
-**IFCS · bacharelado a partir de 2024.2.** [Página de estrutura](https://filosofia.ifcs.ufrj.br/122-2/) e [Estrutura Curricular detalhada do Bacharelado, PDF](https://filosofia.ifcs.ufrj.br/wp-content/uploads/2024/09/Estrutura-Curricular-detalhada-Bacharelado-a-partir-de-2024.2.pdf). O anexo §2 atribui o documento de oito páginas à UFRJ, IFCS e Coordenação dos Cursos de Filosofia. Não recebemos o arquivo PDF nem conferimos sua paginação. O intervalo de oito a doze segmentos vem da síntese anterior (§2.4).
+**Fontes e versões.** Consulta de 30/12/2026 pelo [repositório curricular da UFRJ](https://siga.ufrj.br/sira/repositorio-curriculo/ListaCursos.html). Os cabeçalhos do SIGA de [bacharelado](https://siga.ufrj.br/sira/repositorio-curriculo/combo380C4E68-0A2A-0637-0860-4E2EC8C01AFB.html) e [licenciatura](https://siga.ufrj.br/sira/repositorio-curriculo/combo372796C8-0A2A-0637-0860-4E2E0538A51E.html) registram atualização em 15/12/2026. O fim de vigência aparece como 9999/9 em ambos. Os endereços do IFCS indicados no dossiê §2, [página de grades e PPCs](https://filosofia.ifcs.ufrj.br/122-2/) e [Estrutura Curricular detalhada do Bacharelado](https://filosofia.ifcs.ufrj.br/wp-content/uploads/2024/09/Estrutura-Curricular-detalhada-Bacharelado-a-partir-de-2024.2.pdf), retornaram HTTP 502 nesta rodada. A descrição do PDF de oito páginas vem do anexo anterior. Faltam cotejar o próprio PDF e os projetos pedagógicos indicados para 07/2024 e 05/2022, respectivamente.
 
-| Natureza segundo o anexo | Componentes | Mínimo relatado |
-|---|---|---|
-| Disciplina fixa | Lógica I | Uma disciplina, quatro créditos, 60 horas |
-| Escolha em grupos históricos | A Antiga, B Medieval, C Moderna, D Contemporânea | Duas de cada grupo, oito ao todo |
-| Escolha em grupos sistemáticos | E Estética, F Ética, G Teoria do Conhecimento, H Metafísica, I Filosofia Política | Uma de cada grupo, cinco ao todo |
+#### Bacharelado integral · 3301020100 · ingressantes desde 2024.2
 
-O cálculo **4 × 2 + 5 × 1 = 13** confere com os 52 créditos e 780 horas atribuídos pelo anexo ao conjunto dos grupos (média de quatro créditos e 60 horas por escolha). Lógica I está discriminada à parte. Não se deduz daí a carga total do curso.
+A [distribuição curricular do SIGA](https://siga.ufrj.br/sira/repositorio-curriculo/distribuicoes/381EE8D4-0A2A-0637-0860-4E2E55C9208D.html) registra a aprovação da reforma em 29/11/2023 e a publicação em 21/12/2023. A seção “Para fazer jus ao grau e diploma” exige **158 créditos e 2.800 horas**. As 2.400 horas do cabeçalho indicam o mínimo do CNE.
 
-O relato de complementares abrange linguagem, história da lógica, matemática, metaética, religião, mente, filosofia oriental, história da filosofia no Brasil, ciência, cultura, natureza, gênero, sexualidade, colonialidade, raça, filosofia africana e ameríndia. Há ainda menção a seminários históricos e sistemáticos, argumentação e escrita acadêmica, disciplinas livres, monografia, atividades complementares e extensão. Conferir mínimos, códigos, oferta e regras por ingresso no PDF e no PPC. A presença de uma área entre as ofertas não obriga o estudante a cursá-la.
+| Item | Créditos | Horas | Como se cumpre |
+|---|---:|---:|---|
+| Disciplina obrigatória | 4 | 60 | [FCF361 Lógica I](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/9733A4AF-92A4-F713-0056-3E392D762A95.html), análise em lógica de primeira ordem |
+| Requisitos suplementares | 6 | 520 | [FCWZ52 extensão](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/F7089EC4-92A4-F799-4F11-241E3E30DA66.html) 280 h sem créditos, FCWX06 atividades complementares 120 h e [FCFK04 monografia](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/3815BCAE-0A2A-0637-0860-4E2E7A609A56.html) 120 h, três créditos em cada uma destas duas últimas |
+| Escolha restrita | 52 | 780 | 13 escolhas nos nove grupos abaixo |
+| Escolha condicionada | 72 | 1.080 | Optativas do elenco indicado |
+| Livre escolha | 24 | 360 | Na distribuição proposta, 12 créditos no 7º e 12 no 8º |
 
-**Licenciatura** — aguardar PPC, matriz própria e versão por ingresso, inclusive normas de estágio. Não transportar grupos, créditos ou requisitos do bacharelado.
+A extensão equivale a 10% das horas totais. A ficha de FCFK04 prevê orientação por docente efetivo do departamento e avaliação por dois outros professores. Não se infere defesa pública. A distribuição sugere a extensão no 1º período, atividades complementares no 5º e monografia no 7º. A escolha condicionada soma 12 + 12 + 20 + 20 + 4 + 4 créditos do 3º ao 8º.
+
+**Escolha restrita.** Letras e mínimos seguem o anexo §2 e o dossiê §2. Nomes, alternativas e períodos foram cotejados com “Disciplinas Optativas (Escolha Restrita)” e com a sequência sugerida no SIGA. Os códigos na última coluna têm prefixo FCF. Cada escolha vale quatro créditos e 60 horas.
+
+| Grupo | Área | Mínimo de escolhas | Períodos sugeridos | Alternativas FCF |
+|---|---|---:|---|---|
+| A | História da Filosofia Antiga | 2 | 1º e 3º | 135, 136, 231, 627, 628, 629 |
+| B | História da Filosofia Medieval | 2 | 2º e 4º | 234, 235, 236, 630, 631, 632 |
+| C | História da Filosofia Moderna | 2 | 1º e 3º | 244, 335, 336, 633, 634, 635 |
+| D | História da Filosofia Contemporânea | 2 | 2º e 4º | 353, 435, 436, 636, 637, 638 |
+| E | Estética | 1 | 2º | 362, 624, 625, 626 |
+| F | Ética | 1 | 1º | 108, 614, 615, 616 |
+| G | Teoria do Conhecimento | 1 | 2º | 306, 597, 598, 599 |
+| H | Metafísica | 1 | 1º | 441, 442, 443, 444 |
+| I | Filosofia Política | 1 | 2º | 352, 617, 618, 619 |
+
+Oito escolhas históricas e cinco sistemáticas perfazem as 13. Lógica I fica fora dessa conta. A distribuição admite estudar Antiga e Moderna no mesmo período. A sequência histórica do Filosofia Livre é uma opção didática própria.
+
+**Escolha condicionada.** [FCF013](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/38380778-0A2A-0637-0860-4E2E57C1489B.html) trabalha argumentação, [FCF014](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/38387C42-0A2A-0637-0860-4E2E436CD067.html) técnicas de escrita acadêmica e [FCF015](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/3838A4AC-0A2A-0637-0860-4E2EB84629B0.html) produção de texto filosófico. Há alternativas em ciência (FCF651), linguagem (FCF657), mente (FCF542), religião (FCF675) e educação (FCF591). [FCF007](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/38349414-0A2A-0637-0860-4E2EB4E4AC9B.html) aborda filosofia africana na Antiguidade e [FCF009](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/3835B83B-0A2A-0637-0860-4E2EDA02371F.html) investiga cosmologias ameríndias. Essas ementas ajudam a identificar lacunas históricas e temáticas dos nossos roteiros sobre autoria e tradução. O elenco curricular não comprova oferta em cada semestre.
+
+**Prazo a esclarecer.** O dossiê atribui ao IFCS intervalo de oito a doze segmentos e flexibilidade sem pré-requisitos gerais. O SIGA indica oito segmentos tanto para duração recomendada como para prazo máximo do bacharelado. Confirmar o limite por ingresso no PPC e na regulamentação da UFRJ. A posição sugerida no fluxo não estabelece precedência obrigatória.
+
+#### Licenciatura integral · 3301020400 · versão 2009.1
+
+A [distribuição própria](https://siga.ufrj.br/sira/repositorio-curriculo/distribuicoes/376D2F06-0A2A-0637-0860-4E2E3C191F9B.html) registra em “Observações” a entrada separada desde 2023.1. A duração recomendada é de oito segmentos e o máximo informado é doze. A integralização exige **167 créditos e 3.190 horas**.
+
+| Componente | Créditos | Horas | Particularidade |
+|---|---:|---:|---|
+| Obrigatórias | 37 | 660 | Incluem Lógica I, Educação Brasileira, Psicologia da Educação, Libras, didáticas e Seminários de Licenciatura I e II |
+| Suplementares | 18 | 850 | FCWX01 atividades complementares 210 h, EDDU13 estágio 400 h e FCFK02 monografia 240 h |
+| Escolha restrita | 48 | 720 | Quatro grupos históricos com duas escolhas cada e quatro com uma cada (Estética, Ética, Teoria do Conhecimento e Metafísica) |
+| Escolha condicionada | 56 | 840 | Elenco próprio da licenciatura |
+| Livre escolha | 8 | 120 | Distribuída no 4º e no 6º períodos |
+
+No 6º período sugerido, [EDDU13](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/84B50C53-92A4-F79D-342B-E5BC18E6F0E5.html) envolve observação e análise de experiências docentes na educação básica. Tanto o estágio como [EDD539 Didática da Filosofia I](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/84993303-92A4-F79D-342B-E5BC76DB69D4.html) indicam EDD241 Didática como pré-requisito. EDD539 antecede [EDD628 Didática da Filosofia II](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/849E85DF-92A4-F79D-342B-E5BCD2E3B497.html), que aborda planejamento e avaliação. A [monografia FCFK02](https://siga.ufrj.br/sira/repositorio-curriculo/disciplinas/F5EC9C74-92A4-F799-6C01-3EFCD775FE22.html) pode tratar de filosofia ou de seu ensino. Conferir no PPC a regulamentação do estágio e a extensão aplicável a cada ingresso. A exigência de 280 horas do bacharelado não foi transferida à licenciatura.
 
 ### Harvard University, Estados Unidos · 09–10
 

@@ -4,7 +4,7 @@ Os oito períodos vêm da missão e encontram paralelo na duração indicada par
 
 Mantivemos a divisão de períodos por continuidade com a primeira versão. Há uma diferença entre o recorte da hipótese e a sequência efetiva. Linguagem permanece no sétimo período para associar a análise de Frege ao debate sobre a experiência. O estudo sistemático da mente entra antes, junto à dúvida e ao empirismo. A crítica da historiografia antecede o ensaio. A filosofia contemporânea atravessa os últimos três períodos. Cada preparação indicada a seguir é opcional. Onde não há indicação, a entrada é direta.
 
-Na revisão de 30/12/2026, confrontamos o [anexo documental](research/EVIDENCIAS_003.md) e o dossiê com as fichas da USP. Os códigos abaixo indicam uma pista de pesquisa. A numeração de seções com decimais remete ao pacote anterior, *Continuação do Goal*. As escolhas de sequência e os casos fictícios das oficinas são editoriais.
+Na revisão de 30/12/2026, confrontamos o [anexo documental](research/EVIDENCIAS_003.md) e o dossiê com as fichas da USP e o SIGA da UFRJ. Os códigos abaixo indicam uma pista de pesquisa. A numeração de seções com decimais remete ao pacote anterior, *Continuação do Goal*. As escolhas de sequência e os casos fictícios das oficinas são editoriais.
 
 ## 1º período
 
@@ -194,7 +194,7 @@ Autoria e dissenso na crítica de Hountondji à etnofilosofia. Conquista e narra
 
 ## 8º período
 
-O julgamento sobre um objeto sob duas luzes treina a passagem de descrição a avaliação. O seminário exige aplicar essa cautela a vozes e fontes. Os relatos de monografia na UFRJ (§2.4) e escrita em Cambridge (§2.6) inspiram a revisão de um ensaio autônomo, sem exigência de titulação.
+O julgamento sobre um objeto sob duas luzes treina a passagem de descrição a avaliação. O seminário exige aplicar essa cautela a vozes e fontes. A monografia orientada da UFRJ (FCFK04) e a escrita em Cambridge inspiram a revisão de um ensaio autônomo, sem exigência de titulação.
 
 ### Estética e pensamento japonês (`estetica`)
 
@@ -217,11 +217,11 @@ Testemunho yanomami, colaboração com o antropólogo e mediação da tradução
 
 Este quadro relaciona as [fontes curriculares consultadas em 30/12/2026](CURRICULAR_RESEARCH.md) aos [problemas do projeto](../CURRICULUM.md). Os códigos da USP foram cotejados com a grade e as fichas do bacharelado. As correspondências e as lacunas são interpretações editoriais. Um ID indica onde estudar uma pergunta. Não representa equivalência de disciplina, crédito ou carga horária. A [matriz](UNIVERSITY_COMPARISON.md) distingue a disciplina fixa das escolhas por grupo.
 
-| Área a comparar | USP 8010/103 | UFRJ no anexo | Tópicos do projeto | Decisão e limite |
+| Área a comparar | USP 8010/103 | UFRJ 2024.2 | Tópicos do projeto | Decisão e limite |
 |---|---|---|---|---|
-| Introdução e escrita | FLF0113, FLF0115 | Seminários, argumentação e escrita | `virtude`, `caridade`, `ensaio` | Retomar a reconstrução do argumento no ensaio final. FLF0113 trata de leitura estrutural. A referência a Mênon aparece em FLF0228. |
+| Introdução e escrita | FLF0113, FLF0115 | FCF013–015, optativas | `virtude`, `caridade`, `ensaio` | Retomar a reconstrução do argumento no ensaio final. FLF0113 trata de leitura estrutural. A referência a Mênon aparece em FLF0228. |
 | Filosofia Geral | FLF0114, FLF0116 | Sem correspondência estabelecida | `obediencia`, `situacao` | FLF0116 permite contrastar servidão e consentimento. A discussão de afetos e ação em FLF0114 segue como lacuna, sem reduzir Espinosa ao problema da escolha situada. |
-| Lógica | FLF0258 | Lógica I, fixa | `validade`, `necessidade` | Usar o contramodelo e depois testar o alcance dos quantificadores. FLF0258 inclui quantificação múltipla e funções. O exercício de classes ainda não cobre esses métodos. |
+| Lógica | FLF0258 | FCF361 Lógica I, fixa | `validade`, `necessidade` | Usar o contramodelo e depois testar o alcance dos quantificadores. FLF0258 inclui quantificação múltipla e funções. O exercício de classes ainda não cobre esses métodos. |
 | Antiga | FLF0228 | A, duas escolhas | `formas`, `habito`, `prazer` | O programa menciona a unidade das virtudes e a crítica ao platonismo. A inclusão de Epicuro é decisão própria. Três tópicos de uma disciplina não reproduzem duas escolhas de curso. |
 | Medieval | FLF0268 | B, duas escolhas | `tempo`, `necessidade` | Distinguir o problema tardo-antigo da memória da prova escolástica. Falta confronto com uma tradição medieval não latina. |
 | Moderna | FLF0238, FLF0239 | C, duas escolhas | `duvida`, `ideias`, `inducao` | Comparar origem de ideias e justificação de crenças. FLF0238 discute o século XVII. FLF0239 aborda a crítica kantiana do conhecimento, pouco explorada no nosso roteiro de ética. |
