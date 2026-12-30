@@ -27,16 +27,16 @@ Na UFRJ, a coluna trata do bacharelado 3301020100 a partir de 2024.2. G indica �
 | Estética | O | O | ? | G | G | E | E |
 | Ciência | O | E | ? | E | G | E | E |
 | Linguagem | E | E | ? | E | G | E | O |
-| Mente | ? | ? | ? | E | G | E | E |
+| Mente | I | ? | ? | E | G | E | E |
 | Religião | ? | ? | ? | E | ? | E | ? |
-| Direito | ? | ? | ? | ? | ? | E | E |
-| Educação | ? | E | ? | E | ? | ? | ? |
+| Direito | I | ? | ? | ? | ? | E | E |
+| Educação | M | E | ? | E | ? | ? | ? |
 | Metodologia de pesquisa | I | I | ? | ? | ? | ? | ? |
 | Escrita | I | O | ? | E | I | I | I |
 | Línguas clássicas | ? | G | E | ? | ? | ? | ? |
 | Interdisciplinaridade | I | G | E | ? | M | O | E |
 
-Na USP, FLF0388 reúne ética e política, e FLF0368 reúne conhecimento e ciência. FLF0113 trabalha metafísica em Descartes e Kant. FLF0115 inclui escrita e iniciação à pesquisa. FLF0368 articula filosofia e história da ciência. Essas integrações foram verificadas nos programas. FLF0461 é uma eletiva de filosofia da linguagem. Não se deduz uma exigência de língua clássica pelo estudo de autores gregos. Na UFRJ, A–D pedem duas escolhas por grupo, E–I pedem uma. As optativas FCF014 e FCF015 tratam especificamente de escrita. A monografia FCFK04 é um requisito suplementar obrigatório.
+Na USP, FLF0388 reúne ética e política, e FLF0368 reúne conhecimento e ciência. FLF0113 trabalha metafísica em Descartes e Kant. FLF0115 inclui escrita e iniciação à pesquisa. FLF0368 articula filosofia e história da ciência. Essas integrações foram verificadas nos programas. FLF0461 é uma eletiva de linguagem que integra filosofia da mente. FLF0278 inclui teorias da sociedade e do direito. A menção a educação remete à aplicação ao ensino médio em FLF0115, sem afirmar que exista disciplina autônoma de filosofia da educação. Não se deduz uma exigência de língua clássica pelo estudo de autores gregos. Na UFRJ, A–D pedem duas escolhas por grupo, E–I pedem uma. As optativas FCF014 e FCF015 tratam especificamente de escrita. A monografia FCFK04 é um requisito suplementar obrigatório.
 
 **Decisão editorial** — conservar a lógica como ponto de entrada disponível a todos. Retomar a escrita em problemas distintos ao longo dos oito períodos, como sugerem a análise de texto em FLF0113 e o fichamento em FLF0115. Manter o eixo histórico e as escolhas temáticas sem importar os mínimos da UFRJ ou as horas da USP. A comparação de FLF0368 com a separação entre o grupo G e a oferta complementar de ciência na UFRJ justifica testar a ligação entre indução e refutação em períodos diferentes.
 

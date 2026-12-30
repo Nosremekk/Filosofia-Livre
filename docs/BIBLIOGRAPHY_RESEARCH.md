@@ -72,11 +72,11 @@ O §4 de *Continuação do Goal — Filosofia Livre* corresponde às 26 obras ac
 4. De Gama a Frege (16–20) — `abolicao`, `reconhecimento`, `alienacao`, `dialogo`, `referencia`.
 5. De Beauvoir a Duhem (21–26) — `situacao`, `autoria`, `conquista`, `sombra`, `traducao` e `ensaio` para o mesmo volume, `refutacao`.
 
-O pacote identifica obras, sem reproduzir folhas de rosto. Mesmo títulos de busca na possível língua de publicação, como os de Nagel, Hountondji e Dussel, aguardam cotejo do título original completo. Verificar a data do manuscrito separadamente da data da primeira publicação e da edição lida. Em cada linha, **leitura gratuita integral por confirmar** e **redistribuição sem permissão documentada**. Consultar as [fichas individuais](research/EDICOES.md) para o nível proposto, a razão do recorte e as perguntas específicas.
+O pacote identifica obras, sem reproduzir folhas de rosto. Mesmo títulos de busca na possível língua de publicação, como os de Nagel, Hountondji e Dussel, aguardam cotejo do título original completo. Verificar a data do manuscrito separadamente da data da primeira publicação e da edição lida. As condições de leitura e redistribuição dependem de cada edição. Para Mênon, distinguir os termos da Perseus, do Project Gutenberg e do impresso brasileiro. Consultar as [fichas individuais](research/EDICOES.md) para o nível proposto, a razão do recorte e as perguntas específicas.
 
 ### Fontes para a próxima busca
 
-Os sete endereços do §3 tiveram o túnel HTTPS recusado pelo proxy em 30/12/2026 (403, relógio da instância). As ações abaixo são propostas editoriais, sem resultados de busca ou atribuição de acervo.
+Os sete endereços do §3 foram bloqueados na primeira tentativa em 30/12/2026. As fichas acima e o registro de edições descrevem os resultados posteriores. A lista abaixo orienta as próximas buscas.
 
 - [Perseus Digital Library](https://www.perseus.tufts.edu/) — completar a colação de Mênon 71e–73c após a amostra de Lamb e verificar os dois trechos de Críton. Localizar numeração, responsáveis pelo texto grego e créditos de cada tradução em registros separados.
 - [Project Gutenberg](https://www.gutenberg.org/) — investigar versões de Confissões e Meditações. Identificar exemplar digitalizado, tradutor, idioma e jurisdição dos avisos antes de avaliar o uso no Brasil.

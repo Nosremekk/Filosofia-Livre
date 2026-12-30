@@ -1,4 +1,36 @@
-# Missão 003 · retomada documental de 30/12/2026
+# Missão 003 · verificação do dossiê de 30/12/2026
+
+**Missão aberta.** Há evidência direta das sete instituições em níveis diferentes. Permanecem pendentes documentos por ingresso, conferência de exemplares, direitos e revisão acadêmica independente. Nenhuma referência foi promovida. Não houve publicação, release ou alteração de DNS.
+
+## O que mudou com a leitura dos originais
+
+- As [fichas institucionais](CURRICULAR_RESEARCH.md) confrontam o [dossiê](research/EVIDENCIAS_003.md) com o JúpiterWeb e o SIGA. A USP confirma 14 obrigatórias e 96 créditos. A UFRJ exige Lógica I e 13 escolhas restritas no bacharelado 2024.2. Os 158 créditos e 2.800 h desse curso distinguem-se dos 167 créditos e 3.190 h da licenciatura.
+- A [comparação de 21 áreas](UNIVERSITY_COMPARISON.md) inclui a DAC da Unicamp, as páginas de curso e a resolução da UFMG, a concentração básica de Harvard, PPE de Oxford e o BA de Cambridge. As [decisões editoriais](CURRICULUM_JUSTIFICATION.md) mantêm a lógica acessível desde o início, a reescrita ao longo do percurso e as escolhas temáticas. Os oito períodos não representam equivalência institucional.
+- As [edições de Mênon](research/EDICOES.md) continuam candidatas. Foram lidos trechos de Jowett e Lamb. O catálogo editorial identifica a tradução de Iglésias. Falta examinar esse impresso e estabelecer condições de uso. Permanecem 26 obras primárias e 28 vínculos, com 15 usos fundamentais, dois complementares e 11 avançados propostos.
+- Duas fontes de [lógica](BIBLIOGRAPHY_RESEARCH.md) foram examinadas por amostragem. A UFJF lista os [cinco vídeos](research/VIDEO_CANDIDATES.md). Os links institucionais não substituem a avaliação das gravações.
+- A [fila atual](ROADMAP.md) destaca o conflito entre 300 e 303 h na USP e entre oito e doze segmentos na UFRJ. O PDF do IFCS não pôde ser recuperado. Faltam também os PPCs, matrizes por turno da UFMG e confirmação das opções anuais nos cursos estrangeiros.
+
+## Verificação da retomada
+
+- `npm run verify` passou com 34 testes, catálogo de 77 unidades, TypeScript e 59 páginas estáticas. Os dois novos testes conferem as somas da USP, os nove grupos e os totais das duas modalidades da UFRJ. São verificações internas dos registros. A conferência das fontes é documental.
+- `python3 tools/check_static.py` verificou 1.301 links internos. Os 77 IDs, as 16 trilhas, os 21 planos e as relações foram preservados. Nenhuma mudança de arquitetura ou esquema. A auditoria do npm informou zero vulnerabilidades.
+- No Chromium local, a verificação incluiu seis larguras, zoom de 200%, teclado, armazenamento, navegação sem JavaScript, oito oficinas e 59 rotas com axe-core. Nenhuma violação automática nas regras selecionadas. Permanecem necessários testes assistidos com leitores e outros navegadores.
+
+## Etapas confirmadas em main
+
+- [41af5ce](https://github.com/Nosremekk/Filosofia-Livre/commit/41af5ceec7f85b3e363108eafad29dcfcd2f520a) · Base confirmada pelo mantenedor
+- [ebf12ce](https://github.com/Nosremekk/Filosofia-Livre/commit/ebf12ce6c9c66c148c6107583f3cd6786fcad1db) · USP e 14 fichas
+- [ab8257a](https://github.com/Nosremekk/Filosofia-Livre/commit/ab8257a839f9bc1c306766ab40e5ece4c9faa8cd) · Duas distribuições da UFRJ
+- [1351bdb](https://github.com/Nosremekk/Filosofia-Livre/commit/1351bdb6a55cdb2bb7ba0d38dd8ef58b1992dad9) · Edições de Mênon
+- [cc86a6e](https://github.com/Nosremekk/Filosofia-Livre/commit/cc86a6e9d6b5bec2482370ed63c8bb4a2c7642ed) · Comparação das outras cinco universidades
+- [2da92d4](https://github.com/Nosremekk/Filosofia-Livre/commit/2da92d4583e8dd14ac1f72e7d21c3524df31c384) · Fontes de lógica e vídeos da UFJF
+- [5a024c3](https://github.com/Nosremekk/Filosofia-Livre/commit/5a024c3ca84e642bf2e828de2fe3269fb8f44d69) · Testes de créditos, horas e grupos
+
+O commit deste relatório consta do histórico do arquivo. Os registros seguintes são históricos e descrevem consultas anteriores, inclusive tentativas bloqueadas que tiveram êxito depois.
+
+---
+
+# Histórico · Missão 003 antes do dossiê de 30/12/2026
 
 **Situação parcial.** O [anexo do mantenedor](research/EVIDENCIAS_003.md) foi lido. As 20 URLs únicas correspondem aos endereços registrados. O proxy recusou as tentativas diretas antes da entrega dos originais. Na rodada anterior deste mesmo dia, as 27 consultas às fontes do pacote e aos vídeos também foram bloqueadas. Há endereços comuns às duas rodadas. As datas das tentativas seguem o relógio da instância.
 

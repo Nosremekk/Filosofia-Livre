@@ -1,6 +1,6 @@
 # Missão 004 · parecer interno de coerência
 
-A revisão parte da [triagem de recortes](research/EDICOES.md). Sua validade é interna. A conferência universitária e as edições permanecem pendentes na Missão 003. As categorias e justificativas de inclusão estão nos [planos por disciplina](CURRICULUM_JUSTIFICATION.md).
+A revisão parte da [triagem de recortes](research/EDICOES.md). Sua validade é interna. A [pesquisa da Missão 003](research/EVIDENCIAS_003.md) avançou no cotejo universitário e bibliográfico. A avaliação independente permanece pendente. As categorias e justificativas de inclusão estão nos [planos por disciplina](CURRICULUM_JUSTIFICATION.md).
 
 ## Decisões independentes
 

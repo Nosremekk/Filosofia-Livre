@@ -1,4 +1,6 @@
-# Registro de tentativas
+# Registro histórico de tentativas
+
+Para os resultados posteriores, consulte a [conferência do dossiê](EVIDENCIAS_003.md) e as [fichas por instituição](../CURRICULAR_RESEARCH.md).
 
 29/12/2026, data do ambiente. O proxy recusou o túnel HTTPS com 403 antes da recuperação de conteúdo. Os rótulos identificam alvos, sem confirmação de título, disponibilidade, autoria ou licença. 01–23 vieram do enunciado, 24–46 são buscas complementares. A seleção exclui o identificador incompleto de playlist.
 

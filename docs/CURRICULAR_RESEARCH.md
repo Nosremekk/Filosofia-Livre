@@ -138,6 +138,8 @@ Os resumos a seguir distinguem “Ementa” e “Objetivos” do “Conteúdo Pr
 - **Programa** — Marxismo, teoria crítica, estruturalismo, direito, socialização, movimentos sociais e esfera pública.
 - **Bibliografia selecionada** — Nobre (org.), *Curso livre de teoria crítica* (Papirus, 2008) e Marx e Engels, *O manifesto comunista* (Hedra, 2010).
 
+**Optativa consultada para a comparação.** [FLF0461 Filosofia da Linguagem](https://uspdigital.usp.br/jupiterweb/jupDisciplina?sgldis=FLF0461&codcur=8010&codhab=103), ativada em 15/07/2024, tem quatro créditos-aula, dois de trabalho e 120 h. A ementa aproxima linguagem e pensamento. O programa trata de significação, representação e intencionalismo na filosofia da mente e da linguagem. A consulta de 30/12/2026 complementa as 14 obrigatórias sem alterar a soma delas.
+
 **Impacto editorial.** Preservar o acesso livre à lógica mesmo com requisitos formais na instituição de origem. Investigar o tratamento de quantificação múltipla e os limites da silogística antes de expandir o piloto. Em Moderna, separar o problema do inatismo da investigação transcendental. A distinção entre leitura, interpretação e produção de material didático motiva as oficinas. Nenhuma carga horária ou equivalência foi atribuída ao projeto.
 
 ### Unicamp · Universidade Estadual de Campinas, Brasil · 04–05, 24
@@ -252,7 +254,7 @@ A supervisão em pequenos grupos envolve leitura, redação e discussão de ensa
 | King's College London | Reino Unido | 32 | Localizar opções e regras do BA. |
 | University of Toronto | Canadá | 33 | Distinguir requisitos por tipo de programa. |
 
-São pontos de partida, alguns apenas portais gerais. Sem documento recuperado, nenhuma das 21 áreas ou características curriculares dessas nove instituições pode ser classificada. Sorbonne, Humboldt e Edinburgh ficaram fora do recorte seletivo desta rodada.
+São pontos de partida, alguns apenas portais gerais. A [página de extensão da UFJF](research/VIDEO_CANDIDATES.md) confirma vínculos de vídeos. Ainda faltam matrizes suficientes para classificar essas nove instituições nas 21 áreas. Sorbonne, Humboldt e Edinburgh ficaram fora do recorte seletivo desta rodada.
 
 ## Histórico da consulta de 29/12/2026
 

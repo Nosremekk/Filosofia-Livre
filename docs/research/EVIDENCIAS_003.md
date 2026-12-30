@@ -1,5 +1,25 @@
 # Missão 003 · evidências e limites
 
+## Conferência do dossiê · 30/12/2026
+
+A data de consulta segue o relógio da instância. Arquivo fornecido pelo mantenedor, `Dossie_Fontes_Filosofia_Livre_Missao_003.md`, 6.843 bytes, SHA-256 `ba5772dc304ba6fc3be5f5fbd0ca614c20b69f79341248f36fe637899a68a7ef`. O identificador distingue a versão recebida. A confirmação de cada informação depende do documento correspondente.
+
+Das 20 URLs distintas do dossiê, 18 entregaram conteúdo e duas retornaram HTTP 502. O registro abaixo distingue o que foi lido diretamente de documentos relacionados localizados na pesquisa. Os originais externos não foram incluídos no repositório.
+
+| Seção | Fontes diretas | Alcance |
+|---|---|---|
+| §1 | [JúpiterWeb](../CURRICULAR_RESEARCH.md) · grade e 14 fichas, 15 respostas HTTP 200 | A impressão da grade e as fichas FLF0512 e FLF0461 são consultas adicionais. Os códigos FLF0114 e FLF0116 foram confirmados. A divergência de extensão está preservada. |
+| §2 | [IFCS e SIGA](../CURRICULAR_RESEARCH.md) · página e PDF do IFCS indisponíveis | O SIGA forneceu duas distribuições independentes, créditos, horas, grupos e ementas selecionadas. Letras dos grupos e indicação dos PPCs seguem os relatos recebidos. A paginação do PDF não foi comprovada. |
+| §3 | [Project Gutenberg](EDICOES.md) · catálogo, HTML e texto simples, três respostas HTTP 200 | Identificação, cabeçalhos por formato, amostra do diálogo e termos de acesso. A Perseus e o catálogo da Editora PUC-Rio foram consultados em separado. |
+
+As [outras cinco instituições](../UNIVERSITY_COMPARISON.md) foram consultadas por fontes próprias. A [triagem de lógica](../BIBLIOGRAPHY_RESEARCH.md) e a [identificação dos cinco vídeos](VIDEO_CANDIDATES.md) têm alcance limitado às fontes descritas nas fichas. A [fila atual](../ROADMAP.md) substitui as listas de pedidos anteriores.
+
+---
+
+## Histórico de 29/12/2026 e da primeira tentativa de 30/12/2026
+
+Os resultados abaixo descrevem as condições anteriores à consulta ao dossiê.
+
 **Objetivo** — verificar a origem das afirmações curriculares, identificar edições acessíveis e avaliar a primeira seleção de referências. Estado parcial em 29/12/2026, pelo relógio da máquina de pesquisa.
 
 ## O que foi possível consultar
@@ -37,7 +57,7 @@ A falta de acesso impede a aprovação das primeiras edições e a validação u
 
 Arquivo recebido e lido — `Anexo_Pesquisa_Filosofia_Livre_Missao_003.md` (10.491 bytes, SHA-256 `d25362f46c1a007cb225242df428a0aebd8ad568a4b0ba481c58e136adf03b2a`). A identificação serve para distinguir versões do relato. A data de preparação não identifica a data de acesso do pesquisador a cada fonte.
 
-A nova rodada utilizou as 20 URLs únicas do anexo, incluindo os parâmetros de curso e habilitação. O endereço do eBook aparece duas vezes. Em todas as tentativas diretas de 30/12/2026, o proxy recusou o túnel HTTPS com 403, sem entregar bytes dos originais. A recusa não informa o estado público dessas páginas.
+A nova rodada utilizou as 20 URLs únicas do anexo, incluindo os parâmetros de curso e habilitação. O endereço do eBook aparece duas vezes. Em todas as tentativas diretas daquela rodada de 30/12/2026, o proxy recusou o túnel HTTPS com 403, sem entregar bytes dos originais. A recusa não informa o estado público dessas páginas.
 
 - **§1** — [duas visualizações da grade e 14 fichas](../CURRICULAR_RESEARCH.md). Conferimos a correspondência de cada código com o parâmetro sgldis, as somas de créditos e horas e as ressalvas para FLF0114 e FLF0116. Há três extratos temáticos e nenhuma bibliografia integral.
 - **§2** — [página e PDF do bacharelado da UFRJ](../CURRICULAR_RESEARCH.md). O mínimo de escolhas coincide com a soma dos nove grupos. Sem cópia do PDF de oito páginas, faltam localização por página e conferência dos requisitos adicionais.

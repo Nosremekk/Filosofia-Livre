@@ -2,19 +2,20 @@
 
 Esta fila detalha o [plano geral](../ROADMAP.md). Para cada fonte, registrar versão, data de consulta, URL, seção ou página, discrepância em relação ao [anexo](research/EVIDENCIAS_003.md) e consequência para a proposta.
 
-## Prioridades do anexo
+## Prioridades após a consulta ao dossiê
 
-- **USP 8010/103** — conferir a impressão da grade com início indicado em 15/07/2026, as regras por turma e a oferta optativa. Abrir as 14 fichas da [lista](CURRICULAR_RESEARCH.md). Resolver primeiro as URLs derivadas FLF0114 e FLF0116, a ementa e a bibliografia de FLF0258 e o alcance dos extratos de FLF0113, FLF0115 e FLF0228.
-- **UFRJ** — conferir as oito páginas atribuídas ao PDF do bacharelado 2024.2, Lógica I, os grupos A–I, mínimos e complementares. Solicitar separadamente o PPC e a matriz da licenciatura.
-- **Mênon** — confrontar registro e texto do eBook 1643, localizar os limites da introdução e identificar a passagem correspondente a 71e–73c. Para a edição portuguesa obter créditos, tradutor, editora, ano, ISBN quando houver e condições de acesso conforme a [ficha](research/EDICOES.md).
-- **Demais instituições** — PPC, catálogo atual e fichas da Unicamp, matrizes por turno e normas de Formação Livre e Formação Complementar Aberta da UFMG, concentração de Harvard, etapas de Cambridge e regulamento de uma combinação específica em Oxford.
+- **USP 8010/103.** As 14 fichas foram lidas. Esclarecer se a extensão para ingressantes desde 2023 segue as 300 h da nota ou as 303 h do quadro de impressão. Conferir a aplicação de FLF0512 e a oferta efetiva das optativas.
+- **UFRJ.** O SIGA permitiu separar as duas modalidades. Confrontar o PDF 2024.2 e o PPC do bacharelado de 07/2024 com os nove grupos registrados. Resolver a diferença entre oito e doze segmentos para o máximo. Verificar no PPC da licenciatura de 05/2022 o estágio, a extensão e eventuais regras de transição.
+- **Unicamp e UFMG.** Conferir o PPC do IFCH frente aos catálogos da DAC. Obter os PPCs e as matrizes por turno da FAFICH, com normas de Formação Livre, data de vigência e créditos aproveitáveis.
+- **Harvard, Cambridge e Oxford.** Cotejar a concentração básica com o regulamento por turma. Confirmar listas de textos, opções e formas de avaliação anuais do BA de Cambridge e de PPE em Oxford.
+- **Mênon.** Cotejar as traduções inglesas com o texto grego e o impresso de Iglésias. A [ficha](research/EDICOES.md) indica a mudança de resposta em 73c e as condições de consulta de cada fonte. Confirmar acesso gratuito em português, direitos e parecer independente.
 
-## Depois da recuperação
+## Trabalho que pode prosseguir em paralelo
 
 1. Relacionar cada original ao [registro de consultas](research/CONSULTAS.md) ou aos endereços do anexo. Manter o histórico da tentativa anterior.
 2. Atualizar a matriz por edição e turma. Revisar a distribuição dos oito períodos e escrever uma nota sobre cada decisão alterada. Verificar a cobertura de filosofia da religião, medieval não latina e história contemporânea.
-3. Fazer um piloto de verificação de fontes em validade e abolição. A aula de validade já pode ser testada como exercício autoral. Identificar exemplar gratuito, conferir tradução ou transcrição, localizar comentário divergente e colher parecer independente. Manter bloqueado o ingresso em resources sem evidência suficiente.
-4. Confirmar os cinco vídeos da UFJF na página institucional e nos originais. Fazer revisão amostral para triagem e integral para recomendação. Convidar leitores a testar os roteiros com leitor de tela e navegadores adicionais.
+3. Prosseguir com o piloto de verificação em validade e abolição. A aula de validade já pode ser testada como exercício autoral. Identificar exemplar gratuito, conferir tradução ou transcrição, localizar comentário divergente e colher parecer independente. Manter bloqueado o ingresso em resources sem evidência suficiente.
+4. Conferir os cinco vídeos já localizados na página da UFJF com os originais do YouTube. Fazer revisão amostral para triagem e integral para recomendação. Convidar leitores a testar os roteiros com leitor de tela e navegadores adicionais.
 
 A distribuição pública continua sujeita a revisão jurídica e autorização própria.
 
