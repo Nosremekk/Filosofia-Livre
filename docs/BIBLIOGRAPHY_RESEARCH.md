@@ -2,7 +2,7 @@
 
 Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes e a mesma indicação de A queda do céu cumpre duas funções. A origem imediata é o [roteiro editorial](../data/roteiros.json), com 17 vínculos herdados da Missão 001 e 11 propostas de leitura desta revisão. A tabela identifica obras para busca. Os dados históricos são orientações preliminares, sem verificação de exemplar. Os títulos traduzidos servem de identificação, sem atribuição a tradução específica.
 
-**Estado comum a todas as linhas — candidato.** As traduções inglesas de Jowett e Lamb foram consultadas por amostragem. Para a tradução portuguesa conferimos o catálogo editorial. Para as demais 25 obras faltam exemplares que permitam confirmar edição, trecho, acesso e direitos. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
+**Estado comum a todas as linhas — candidato.** As [fichas de versões e direitos](research/EDICOES.md) distinguem originais, traduções, amostras e registros comerciais. Foram localizados textos para as nove primeiras obras do levantamento do mantenedor, com graus distintos de conferência, e uma ficha editorial para a décima. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
 
 | Tópico | Autor, obra e recorte procurado | Época e língua de partida a conferir | Critério para escolher a edição |
 |---|---|---|---|
