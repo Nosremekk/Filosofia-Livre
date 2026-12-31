@@ -78,9 +78,11 @@ A [conferência dos cursos](CURRICULAR_RESEARCH.md) encontrou quatro correspond�
 
 O confronto oferece duas perguntas para parecer independente. O leitor consegue explicar por que um caso favorável é insuficiente? Consegue distinguir explicitar uma consequência de acrescentar uma hipótese? A resposta ainda deve ser observada com leitores.
 
-**Carta de Luiz Gama, `abolicao`.** A [ficha de transmissão](research/EDICOES.md#luiz-gama--abolicao) distingue carta, perfil biográfico e leitura de Lígia Fonseca Ferreira. Verificar o exemplar de 1931 e o manuscrito antes de comparar variantes. A relação com `obediencia` é uma proposta de leitura do projeto.
+**Carta de Luiz Gama, `abolicao`.** A [ficha de transmissão](research/EDICOES.md#luiz-gama--abolicao) distingue carta, perfil biográfico e leitura de Lígia Fonseca Ferreira. A tradução inglesa de Jones (2026) permite comparar o vocabulário sobre a obtenção de provas. O registro da Biblioteca Nacional localizado na p. 244 continua inacessível. Verificar a publicação de 1931 e o manuscrito antes de atribuir variantes ao original. A relação com `obediencia` é uma proposta de leitura do projeto.
 
 **Duas leituras em português, 30–31/12/2026.** A [tradução de Nagel](research/EDICOES.md#thomas-nagel--perspectiva) por Luís M. S. Augusto permite examinar o próprio argumento. O [artigo de Hountondji](research/EDICOES.md#paulin-j-hountondji--autoria) traduzido por Inês Martins Ferreira retoma a discussão sobre etnofilosofia em outro contexto. Esse artigo e o comentário de Souleymane Bachir Diagne ficam fora da contagem das 26 obras. A consulta aos textos não altera os níveis ou os estados editoriais.
+
+**Autoria e tradução, `autoria`.** Os [quatro registros da Library of Congress](research/EDICOES.md#paulin-j-hountondji--autoria) distinguem o livro francês de 1977, duas publicações inglesas de 1983 e a segunda edição de Indiana de 1996. Atribuir a tradução a Henri Evans com colaboração de Jonathan Rée e a introdução a Abiola Irele, segundo os catálogos. A comparação dos argumentos por capítulo aguarda exemplar.
 
 ## Triagem de recortes · Missão 003
 
