@@ -10,7 +10,7 @@ Os níveis F (fundamental), C (complementar) e P (pesquisa avançada) indicam a 
 
 | Obra e vínculos | Nível | Parecer interno e ação sobre o recorte | Conferência editorial específica |
 |---|---|---|---|
-| Mênon · `virtude` | F | Separar o pedido de definição da enumeração. Conferir se o fim em 73c basta para a resposta. | Cotejar a passagem de Jowett com edição numerada. Examinar o impresso de Iglésias e verificar acesso. |
+| Mênon · `virtude` | F | Separar o pedido de definição da enumeração. Ler também 73d se a segunda resposta entrar no exercício. | Cotejar a passagem de Jowett com edição numerada. Examinar o impresso de Iglésias e verificar acesso. |
 | Analíticos anteriores · `validade` | C | I.1 é pista para a noção de dedução. O contramodelo com conjuntos é uma atividade moderna do projeto. | Distinguir exemplo editorial do texto traduzido. |
 | Críton · `caridade`, `obediencia` | F | Conferir separadamente o exemplo do especialista e a voz das Leis. Atribuir o segundo argumento a Sócrates exige discussão. | Procurar ambos na mesma tradução e indicar cada recorte. |
 | Fédon · `formas` | F | Verificar onde começa o exemplo dos iguais. Não confundir padrão de comparação com prova de uma vida anterior. | Cotejar o vocabulário de semelhança. |
@@ -58,7 +58,7 @@ Consulta por amostragem na Perseus Digital Library, Tufts University, em 30/12/2
 
 - [71d](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+71d) dá o contexto do pedido de Sócrates. [71e](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+71e) já começa com a resposta de Mênon. Para uma leitura autônoma, explicitar a pergunta antes de pedir ao estudante que avalie a lista.
 - Em [72a](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+72a) termina a enumeração. Em [72b](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+72b) aparecem as diferenças entre abelhas. Em [72c](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+72c), comparar “common character” em Lamb e “common nature” em Jowett. Qual das expressões sugere mais fortemente que uma propriedade compartilhada explica por que algo é virtude? A tradução sozinha não resolve essa questão.
-- Em [73a](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73a), Mênon hesita em estender a analogia à virtude. [73c](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73c) já inicia outra definição, pelo poder de governar. Jowett intercala um pedido de confirmação sobre a busca de uma única definição. O recorte basta para discutir o problema da enumeração. Deixar a avaliação da nova resposta para leitura ampliada. Após nova consulta, foi possível ler também [73b](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73b), sobre justiça e temperança, e [73d](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73d), onde a fala iniciada em 73c se completa e vem a objeção. Evitar encerrar a leitura no meio da frase. O cotejo grego abaixo é parcial. Falta revisão independente.
+- Em [73a](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73a), Mênon hesita em estender a analogia à virtude. [73c](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73c) já inicia outra definição, pelo poder de governar. Jowett intercala um pedido de confirmação sobre a busca de uma única definição. O recorte basta para discutir o problema da enumeração. Deixar a avaliação da nova resposta para leitura ampliada. Após nova consulta, foi possível ler também [73b](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73b), sobre justiça e temperança, e [73d](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+73d), onde a fala iniciada em 73c se completa e vem a objeção. Evitar encerrar a leitura no meio da frase. O cotejo abaixo segue a sequência das falas. Falta revisão independente.
 - Leitura gratuita no navegador. O rodapé indica [CC BY-SA 3.0 US](https://creativecommons.org/licenses/by-sa/3.0/us/) e pede que modificações no XML sejam oferecidas ao Perseus. Conferir escopo, atribuição e condições antes de qualquer reutilização. Não estender essa licença às demais versões.
 
 ### Mênon · tradução portuguesa identificada em catálogo, exemplar pendente
@@ -81,6 +81,18 @@ A bibliografia de [FLF0228](https://uspdigital.usp.br/jupiterweb/jupDisciplina?c
 ### Mênon · `virtude`
 
 Em 71e, a resposta começa por funções socialmente atribuídas. Em 72b, a questão sobre a abelha usa οὐσία. Em 72c, o traço comum das virtudes é indicado por εἶδος. Comparar com as duas formulações inglesas anotadas acima. Perguntar o que se perde ao tratar o critério comum como simples semelhança observada. O grego em 73c–d confirma a continuidade da resposta sobre governar. **Parecer** — explicitar a pergunta de 71d e, se a segunda definição entrar no exercício, completar a frase em 73d antes de discutir a objeção.
+
+#### Como acompanhar o argumento de 71d a 73d
+
+Em 31/12/2026, cotejamos os onze marcos de Stephanus de 71d a 73d no grego de Burnet e nas páginas de Lamb com a sequência do diálogo no texto simples de Jowett. A aproximação é por fala e argumento. Os marcos pertencem às fontes numeradas. Não houve revisão filológica palavra por palavra.
+
+1. **71d–72a.** Começar na pergunta dirigida a Mênon depois que Sócrates deixa Górgias de lado. A lista varia conforme as pessoas e suas funções. Em 72a, assinalar quando a imagem do enxame passa a ser usada para interrogar a resposta. Em Jowett, separar as remissões entre parênteses da fala reconstruída.
+2. **72b–c.** A variedade observada entre abelhas permite perguntar por que são todas abelhas. Identificar a passagem da comparação à exigência de um traço comum às virtudes. Distinguir um traço que tudo na lista tem por acaso de um traço que explica a classificação.
+3. **[72d](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+72d) e [72e](https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Meno+72e).** Ao passar da virtude à saúde, Lamb usa *character* e Jowett, *nature*. No exemplo da força, ambos usam *form*, onde o grego traz *εἴδει*. O aluno deve distinguir ter graus diferentes de força e diferir no que torna alguém forte. Em 73a, Mênon põe em dúvida a extensão da analogia à virtude.
+4. **73a–c.** Ao tratar da casa e da cidade, Sócrates pergunta por justiça e temperança. Em 73b, Lamb fala de *qualities* e Jowett de *virtues*. O grego explicita justiça e temperança depois de *τῶν αὐτῶν*. Discutir se duas atividades exigirem qualidades comuns basta para determinar a natureza de toda virtude.
+5. **73c–d.** Em Lamb, a resposta sobre governar começa em 73c e termina em 73d. Em Jowett, localizar a pergunta sobre uma definição comum antes da nova resposta. Distinguir a objeção acerca de crianças e pessoas escravizadas da exigência posterior de governar com justiça.
+
+**Decisão.** O vínculo `virtude` conserva 71e–73c como núcleo sobre enumeração e definição. Usar 71d como contexto e 73d para ler e contestar a segunda resposta. A atividade sobre uma lista completa de atos corajosos testa se cobrir todos os casos equivale a explicar o que eles têm em comum. As [leituras secundárias](../BIBLIOGRAPHY_RESEARCH.md#interpretações-de-mênon) permitem separar essa pergunta lógica do contexto dramático.
 
 ### Críton · duas decisões de recorte
 

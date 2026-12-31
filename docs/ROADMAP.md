@@ -8,7 +8,7 @@ Esta fila detalha o [plano geral](../ROADMAP.md). Para cada fonte, registrar ver
 - **UFRJ.** O SIGA permitiu separar as duas modalidades. Confrontar o PDF 2024.2 e o PPC do bacharelado de 07/2024 com os nove grupos registrados. Resolver a diferença entre oito e doze segmentos para o máximo. Verificar no PPC da licenciatura de 05/2022 o estágio, a extensão e eventuais regras de transição.
 - **Unicamp e UFMG.** Conferir o PPC do IFCH frente aos catálogos da DAC. Obter os PPCs e as matrizes por turno da FAFICH, com normas de Formação Livre, data de vigência e créditos aproveitáveis.
 - **Harvard, Cambridge e Oxford.** Cotejar a concentração básica com o regulamento por turma. Distinguir o programa 2026–27 de Cambridge das listas de edição e da oferta efetiva. Consultar as regras de exames de Oxford para resolver a divergência de 2025 e 2026 no manual FHS.
-- **Mênon.** Completar o cotejo parcial das traduções inglesas com o grego. Examinar o impresso de Iglésias. A [ficha](research/EDICOES.md) indica a mudança de resposta em 73c e as condições de consulta de cada fonte. Confirmar acesso gratuito em português, direitos e parecer independente.
+- **Mênon.** Revisar com um segundo leitor o cotejo de 71d–73d entre Burnet, Lamb e Jowett. Examinar o impresso de Iglésias citado por Oliveira e Corbani. A [ficha](research/EDICOES.md) indica a mudança de resposta em 73c e as condições de consulta de cada fonte. Confirmar acesso gratuito em português, direitos e parecer independente.
 
 ## Depois da triagem das 26 obras
 

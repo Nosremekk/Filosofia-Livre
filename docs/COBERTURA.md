@@ -6,7 +6,7 @@ A coluna central funciona também como amostra da revisão acadêmica interna da
 
 | Disciplina e IDs dos tópicos | O que testar na atividade | Curadoria necessária e diálogo interdisciplinar |
 |---|---|---|
-| Introdução · `virtude` | Pedir um critério e um caso que o contrarie. Evitar concluir que toda classificação exige uma essência. | Cotejar Jowett com o impresso de Iglésias, verificar acesso em português e buscar comentário sobre o estatuto da definição. Filosofia e linguística. |
+| Introdução · `virtude` | Pedir um critério e um caso que o contrarie. Evitar concluir que toda classificação exige uma essência. | Cotejar Jowett com o impresso de Iglésias e testar as leituras lógica de Bastos e dramática de Oliveira. Filosofia e linguística. |
 | Lógica · `validade` | No piloto, a testemunha da segunda premissa pode ser um cão. Separar demonstração de exemplo favorável. | Cotejar a semântica apresentada em Stanford com um comentário sobre a silogística. Matemática. |
 | Escrita · `caridade` | Separar as premissas da analogia médica de uma interpretação sobre a justiça. | Buscar traduções anotadas e uma defesa rival da analogia. Retórica e escrita. |
 | Antiga · `prazer`, `formas`, `habito` | Não igualar prazer, reminiscência e hábito. Pedir comparação apenas do papel da aprendizagem. | Carta, diálogo e tratado com numeração consistente. Pesquisar controvérsias de tradução e gênero literário. |
