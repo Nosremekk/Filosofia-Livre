@@ -16,6 +16,8 @@ Cada [oficina](data/oficinas.json) começa com um caso fictício, propõe uma ta
 
 Os 28 roteiros distinguem a atividade autoral da obra que está em pesquisa. A [triagem de edições](docs/research/EDICOES.md) motivou seis mudanças de recorte. Em `inducao` e `dialogo`, a passagem seguinte ajuda a examinar a resposta ao problema. Em `situacao` e `conquista`, o contexto permite distinguir as vozes em debate. Em `traducao` e `ensaio`, o capítulo 1 e o postscriptum do mesmo volume têm funções diferentes. A amostra permite trabalhar a narrativa inicial. A elaboração do ensaio com fontes ainda depende do acesso ao postscriptum e da leitura de duas interpretações.
 
+Na segunda revisão, seis atividades receberam [critérios para avaliar a resposta](docs/CURRICULUM_JUSTIFICATION.md#como-avaliar-as-seis-atividades-revistas). Experimente começar pela pergunta de `virtude` e retomar a resposta depois de `referencia`. O que uma lista de atos corajosos ensina sobre a coragem? O que dois nomes de um astro ensinam sobre sua identidade? Compare o tipo de justificativa que falta em cada caso. Trata-se de uma trilha opcional de escrita. Essas seis atividades podem ser feitas antes do acesso às edições candidatas.
+
 ## 1º período
 
 | Disciplina | Formação | Eixo | Problema | ID |

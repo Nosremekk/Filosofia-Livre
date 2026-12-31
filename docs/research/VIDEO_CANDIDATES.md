@@ -23,6 +23,8 @@ A página também situa a série sobre cultura em Estética (FIL032), na seção
 
 A tentativa inicial foi bloqueada. Em nova consulta aos metadados oEmbed do YouTube, os cinco pedidos receberam CONNECT 403. O agrupamento institucional não confirma quem fala em cada gravação nem a conta que a publicou. Permanecem pendentes data, autoria individual, duração, idioma, legendas, condições de uso, minutagem e avaliação integral. Não houve visualização ou aprovação.
 
+**Rechecagem de 31/12/2026.** A página de extensão continuava listando os cinco identificadores nas mesmas duas disciplinas. A tentativa de abrir cada endereço original da tabela no YouTube recebeu CONNECT 403 antes do carregamento das páginas. Esse bloqueio ocorreu no ambiente de consulta e não permite concluir que os vídeos tenham sido removidos. Os cinco continuam sem avaliação audiovisual.
+
 Fontes indicadas pelo mantenedor no §6 da continuação da Missão 003 — [UFBA](https://www.youtube.com/@ufbaphilosophylectures4264), [FFLCH](https://www.youtube.com/@uspfflch), [extensão da UFJF](https://www2.ufjf.br/filosofia/extensao/), [UFSC](https://fil.cfh.ufsc.br/videos/) e [Univesp Integra](https://apps.univesp.br/integra/). Ao receber novos links do mantenedor, distinguir quem publica de quem apresenta e registrar se a análise alcançou metadados, uma amostra ou a íntegra.
 
 ## Novas indicações
