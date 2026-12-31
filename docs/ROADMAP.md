@@ -12,8 +12,8 @@ Esta fila detalha o [plano geral](../ROADMAP.md). Para cada fonte, registrar ver
 
 ## Depois da triagem das 26 obras
 
-- **Sem passagem primária consultada.** Para Nagel, confirmar o fim do artigo. Para Hountondji, confrontar o francês com os prefácios da segunda edição inglesa.
-- **Cotejo entre versões.** Confrontar o capítulo XXIV do GRETIL com uma tradução comentada, o artigo alemão de Frege com a tradução de Black e a cena do restaurante em Tanizaki com a tradução brasileira de Gotoda.
+- **Sem passagem primária consultada.** Para Hountondji, confrontar o original de 1977 com a versão inglesa de 1983 e a segunda edição de 1996. Separar a retrospectiva do autor de 2008 e a leitura de Diagne.
+- **Cotejo entre versões.** Confirmar a página final de Nagel no original de 1974 e os créditos da tradução de 2013 antes de compará-la à de Augusto. Confrontar o capítulo XXIV do GRETIL com uma tradução comentada, o artigo alemão de Frege com a tradução de Black e a cena do restaurante em Tanizaki com a tradução brasileira de Gotoda.
 - **Leitura parcial.** Conferir o manuscrito de Gama e a publicação de 1931. Verificar as intervenções no texto impresso de Freire. Em *A queda do céu*, confrontar o capítulo 1 com o postscriptum da edição de 2015 e distinguir o exemplar citado na ficha da UFRJ.
 - **Parecer por uso.** Priorizar os testes de leitura em português de `virtude`, `validade`, `abolicao` e `dialogo`. Documentar uma objeção e a resposta de um leitor independente, acessibilidade e condições de consulta e reprodução antes de reavaliar cada vínculo.
 

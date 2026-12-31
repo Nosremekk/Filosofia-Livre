@@ -15,7 +15,7 @@ A coluna central funciona também como amostra da revisão acadêmica interna da
 | Metafísica · `vazio` | Exigir resposta à objeção de niilismo sem reduzir vacuidade a ausência física. | Identificar a base do GRETIL e confrontar duas interpretações de 24.18. Filologia. |
 | Moderna · `duvida`, `ideias` | Testar se a resposta ao inatismo distingue disposição e assentimento. | Confrontar fontes em língua de partida e comentários sobre aquisição de ideias. Psicologia. |
 | Conhecimento · `inducao` | Distinguir justificação de previsão e prudência prática no problema do alarme. | Cotejar a tradução portuguesa das seções IV e V com Selby-Bigge e consultar defesa probabilística alternativa. Estatística. |
-| Mente · `perspectiva` | Evitar inferir impossibilidade física de uma dificuldade da imaginação. | Artigo completo e réplica fisicalista, com pesquisa contemporânea sobre percepção. Neurociência. |
+| Mente · `perspectiva` | Evitar inferir impossibilidade física de uma dificuldade da imaginação. | Cotejar a tradução de Augusto com o original e procurar uma réplica fisicalista e pesquisas sobre percepção. Neurociência. |
 | Ética · `maxima` | Explicitar se a exceção altera a descrição da máxima. | Edição com paginação de referência e comentário crítico sobre deveres conflitantes. Direito. |
 | Política · `abolicao` | Distinguir evidência autobiográfica de tese normativa sobre defesa. | Confrontar a transcrição do Literafro com o manuscrito e a hipótese de circulação de Lígia Fonseca Ferreira com a imprensa de 1931. História social. |
 | Direito · `obediencia` | Perguntar se a possibilidade de saída basta para consentimento. | Separar a voz das Leis das interpretações da obrigação. Teoria jurídica. |

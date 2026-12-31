@@ -2,7 +2,7 @@
 
 Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes e a mesma indicação de A queda do céu cumpre duas funções. A origem imediata é o [roteiro editorial](../data/roteiros.json), com 17 vínculos herdados da Missão 001 e 11 propostas de leitura desta revisão. A tabela identifica obras para busca. Os dados históricos da tabela são preliminares. A extensão da consulta varia por exemplar. Os títulos traduzidos servem de identificação, sem atribuição a tradução específica.
 
-**Estado comum a todas as linhas — candidato.** As [fichas de versões e direitos](research/EDICOES.md) distinguem originais, traduções, amostras e registros comerciais. A triagem das 26 obras alcançou trechos ou amostras de 24, incluindo adaptações e textos em outros idiomas. O artigo de Nagel e o livro de Hountondji ainda exigem consulta direta. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
+**Estado comum a todas as linhas — candidato.** As [fichas de versões e direitos](research/EDICOES.md) distinguem originais, traduções, amostras e registros comerciais. A triagem das 26 obras alcançou trechos ou amostras de 25, incluindo traduções, adaptações e textos em outros idiomas. Para o livro de Hountondji, há catálogo, retrospectiva do autor e comentário externo. O volume permanece sem leitura direta. A data da obra não data a tradução. Nenhuma leitura foi aprovada.
 
 | Tópico | Autor, obra e recorte procurado | Época e língua de partida a conferir | Critério para escolher a edição |
 |---|---|---|---|
@@ -19,7 +19,7 @@ Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes
 | duvida | Descartes, Meditações, I | 1641, latim | Identificar a versão de partida, inclusive se francesa. |
 | ideias | John Locke, Ensaio sobre o entendimento humano, I.ii | Fim do XVII, inglês | Conferir argumento do assentimento e suas respostas. |
 | inducao | Hume, Investigação sobre o entendimento humano, seção IV e seção V (parte I, §36) | 1748, inglês | Comparar usos de experiência e necessidade. |
-| perspectiva | Thomas Nagel, What Is It Like to Be a Bat? | 1974, inglês | Procurar o artigo integral em The Philosophical Review 83(4), 435–450. |
+| perspectiva | Thomas Nagel, What Is It Like to Be a Bat? | 1974, inglês | Confrontar a tradução de Augusto com The Philosophical Review 83(4), 435–450. |
 | maxima | Kant, Fundamentação da metafísica dos costumes, II | 1785, alemão | Localizar a falsa promessa e a paginação da Academia. |
 | abolicao | Luiz Gama, Carta a Lúcio de Mendonça | 1880, português | Distinguir transcrição, atualização ortográfica e comentário. |
 | obediencia | Platão, Críton, 50a–54d | IV a.C., grego | Marcar a personificação das Leis e a mudança de voz. |
@@ -29,7 +29,7 @@ Há 28 vínculos de estudo para 26 obras candidatas. O Críton tem dois recortes
 | dialogo | Paulo Freire, Pedagogia do oprimido, cap. 2 e início do cap. 3 | Década de 1960, português | Verificar se o capítulo está completo e contextualizado. |
 | referencia | Frege, Sobre o sentido e a referência | 1892, alemão | Justificar tradução de Sinn e Bedeutung. |
 | situacao | Simone de Beauvoir, Por uma moral da ambiguidade, III.2 | 1947, francês | Localizar passagem sobre opressão e liberdade. |
-| autoria | Paulin Hountondji, Sur la philosophie africaine | Década de 1970, francês | Confrontar prefácios e revisões sobre etnofilosofia. |
+| autoria | Paulin Hountondji, Sur la philosophie africaine | 1977, francês | Confrontar prefácios e revisões sobre etnofilosofia. |
 | conquista | Enrique Dussel, 1492: El encubrimiento del Otro, preliminares e conferência 1 | 1992, espanhol | Distinguir exposição da tese europeia e voz crítica do autor. |
 | sombra | Tanizaki Jun’ichirō, Em louvor da sombra | 1933–34, japonês | Conferir termos materiais e imagens da arquitetura. |
 | traducao | Davi Kopenawa e Bruce Albert, A queda do céu, cap. 1 e postscriptum | Relatos em yanomami, edição francesa de 2010 | Registrar a mediação linguística e distinguir o texto de Albert do testemunho de Kopenawa. |
@@ -63,6 +63,8 @@ A [conferência dos cursos](CURRICULAR_RESEARCH.md) encontrou quatro correspond�
 Os trechos se complementam. Ainda falta um comentário histórico para distinguir semântica moderna e silogística aristotélica, além de leitura em português e parecer independente. As páginas apresentam avisos de direitos autorais. Não presumir autorização de redistribuição.
 
 **Carta de Luiz Gama, `abolicao`.** A [ficha de transmissão](research/EDICOES.md#luiz-gama--abolicao) distingue carta, perfil biográfico e leitura de Lígia Fonseca Ferreira. Verificar o exemplar de 1931 e o manuscrito antes de comparar variantes. A relação com `obediencia` é uma proposta de leitura do projeto.
+
+**Duas leituras em português, 30–31/12/2026.** A [tradução de Nagel](research/EDICOES.md#thomas-nagel--perspectiva) por Luís M. S. Augusto permite examinar o próprio argumento. O [artigo de Hountondji](research/EDICOES.md#paulin-j-hountondji--autoria) traduzido por Inês Martins Ferreira retoma a discussão sobre etnofilosofia em outro contexto. Esse artigo e o comentário de Souleymane Bachir Diagne ficam fora da contagem das 26 obras. A consulta aos textos não altera os níveis ou os estados editoriais.
 
 ## Triagem de recortes · Missão 003
 
