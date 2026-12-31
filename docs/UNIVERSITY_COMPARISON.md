@@ -2,7 +2,7 @@
 
 ## Resultado documental
 
-A [pesquisa de 30/12/2026](CURRICULAR_RESEARCH.md) registra as fontes e versões por instituição. A matriz toma como referência os bacharelados da USP 8010/103, Unicamp AA 2026, UFMG e UFRJ 2024.2, a concentração básica de Harvard, PPE em Oxford e o BA de Cambridge. Para os dois últimos, os prospectos de admissão foram confrontados com manuais de PPE e o programa anual do Tripos. Os valores de créditos e os anos de curso não são unidades comparáveis entre países.
+A [pesquisa de 30 e 31/12/2026](CURRICULAR_RESEARCH.md) registra as fontes e versões por instituição. A matriz toma como referência os bacharelados da USP 8010/103, Unicamp AA 2026, UFMG e UFRJ 2024.2, a concentração básica de Harvard, PPE em Oxford e o BA de Cambridge. Para os dois últimos, os prospectos de admissão foram confrontados com manuais de PPE e o programa anual do Tripos. Os valores de créditos e os anos de curso não são unidades comparáveis entre países.
 
 - **O** indica componente obrigatório identificado. **G** indica área de escolha obrigatória ou alternativa dentro de um grupo obrigatório. Áreas marcadas com G podem compartilhar o mesmo requisito.
 - **E** indica eletiva ou opção curricular, inclusive opções recentes. **I** indica conteúdo integrado ou prática em outro componente. **M** indica menção sem obrigatoriedade estabelecida. **?** indica dados insuficientes.
@@ -10,7 +10,7 @@ A [pesquisa de 30/12/2026](CURRICULAR_RESEARCH.md) registra as fontes e versões
 
 ## Matriz por área
 
-Na UFRJ, a coluna trata do bacharelado 3301020100 a partir de 2024.2. G indica área de escolha restrita e E uma alternativa de escolha condicionada. As letras A–I dos grupos aparecem na [ficha institucional](CURRICULAR_RESEARCH.md). A licenciatura 3301020400 tem distribuição própria, inclusive didáticas, estágio e oito grupos de escolha restrita.
+Na UFRJ, a coluna trata do bacharelado 3301020100 a partir de 2024.2. G indica área de escolha restrita e E uma alternativa de escolha condicionada. As letras A–I dos grupos aparecem na [ficha institucional](CURRICULAR_RESEARCH.md). A licenciatura 3301020400 tem distribuição própria, inclusive didáticas, estágio e oito grupos de escolha restrita. Os oito semestres recomendados para as duas modalidades levam a doze pela regra de cancelamento da CEG 10/2004. Só na licenciatura esse cálculo coincide com o máximo indicado no SIGA. A diferença continua em análise.
 
 | Área | USP | Unicamp | UFMG | UFRJ | Harvard | Oxford | Cambridge |
 |---|---|---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Na USP, FLF0388 reúne ética e política, e FLF0368 reúne conhecimento e ciên
 **Leitura das outras colunas**
 
 - **Unicamp.** A redação tem duas disciplinas fixas. A pesquisa orientada está integrada à monografia. A escolha linguística é entre grego e latim. A exigência de oito créditos CE, HH ou HZ sustenta a marca de interdisciplinaridade. HG671 exemplifica ensino de filosofia entre as opções HG.
-- **UFMG.** O eixo histórico obrigatório é conhecido apenas em conjunto. As línguas aparecem em percursos complementares. Sem matrizes por turno, não inferimos disciplinas obrigatórias específicas.
+- **UFMG.** O eixo histórico obrigatório é conhecido apenas em conjunto. As línguas aparecem em percursos complementares. A [Prograd](https://www.ufmg.br/prograd/apresentacaoft/) distingue a disciplina avulsa do núcleo geral (antiga Formação Livre) do percurso transversal formalizado no colegiado para o núcleo complementar. Uma optativa do núcleo específico é ainda uma terceira possibilidade de escolha. Sem matrizes por turno, não inferimos disciplinas obrigatórias específicas.
 - **Harvard.** Lógica é uma área requerida. Metafísica, epistemologia, linguagem, mente e ciência compartilham uma única escolha. Ética, política e estética compartilham outra. História requer um curso sem divisão obrigatória por época na página consultada. As planilhas departamentais de 2026–27 sustentam as marcas E em Antiga e Moderna por PHIL 7 e PHIL 8. A introdução é opcional. A interdisciplinaridade é encorajada na concentração básica.
 - **Oxford.** As marcas G referem-se ao grupo de alternativas para quem mantém Filosofia em PPE, com conhecimento e realidade aproximados a epistemologia e metafísica. Política e lógica aparecem na formação inicial. O manual Prelims de 2026–27 confirma as três seções da prova inicial e o núcleo 103 mais uma escolha. A turma do manual FHS 2026–28 está em dúvida. Esse percurso conjunto não equivale a uma graduação autônoma em filosofia.
 - **Cambridge.** Conhecimento e linguagem compartilham um componente obrigatório na Part IB. Lógica aparece nas aulas do primeiro ano e como opção avançada. Em 2026–27, a marca I em Antiga e Moderna corresponde a Platão e Descartes em *Set texts*. Há escolha de autores na prova e opções específicas na Part IB. Mente integra a Metafísica inicial e tem opção própria na Part II. A marca de contemporânea refere-se à história da filosofia analítica. O estudo de métodos formais não basta para concluir que exista metodologia de pesquisa obrigatória.

@@ -5,8 +5,8 @@ Esta fila detalha o [plano geral](../ROADMAP.md). Para cada fonte, registrar ver
 ## Prioridades após a consulta ao dossiê
 
 - **USP 8010/103.** As 14 fichas foram lidas. Esclarecer se a extensão para ingressantes desde 2023 segue as 300 h da nota ou as 303 h do quadro de impressão. Conferir a aplicação de FLF0512 e a oferta efetiva das optativas.
-- **UFRJ.** O SIGA permitiu separar as duas modalidades. Confrontar o PDF 2024.2 e o PPC do bacharelado de 07/2024 com os nove grupos registrados. Resolver a diferença entre oito e doze segmentos para o máximo. Verificar no PPC da licenciatura de 05/2022 o estágio, a extensão e eventuais regras de transição.
-- **Unicamp e UFMG.** Conferir o PPC do IFCH frente aos catálogos da DAC. Obter os PPCs e as matrizes por turno da FAFICH, com normas de Formação Livre, data de vigência e créditos aproveitáveis.
+- **UFRJ.** O SIGA permitiu separar as duas modalidades. Confrontar o PDF 2024.2 e o PPC do bacharelado de 07/2024 com os nove grupos registrados. Confirmar com o IFCS a divergência entre oito segmentos no campo de máximo do SIGA e doze pelo cálculo da CEG 10/2004, art. 2º. Verificar no PPC da licenciatura de 05/2022 o estágio, a extensão e eventuais regras de transição.
+- **Unicamp e UFMG.** Conferir o PPC do IFCH frente aos catálogos da DAC. Obter na FAFICH o projeto e o regulamento de cada curso, com suas matrizes por turno. Conferir a partir de qual ingresso se aplicam as normas da Prograd e quantos créditos admitem disciplina avulsa ou percurso complementar.
 - **Harvard, Cambridge e Oxford.** Cotejar a concentração básica com o regulamento por turma. Distinguir o programa 2026–27 de Cambridge das listas de edição e da oferta efetiva. Consultar as regras de exames de Oxford para resolver a divergência de 2025 e 2026 no manual FHS.
 - **Mênon.** Revisar com um segundo leitor o cotejo de 71d–73d entre Burnet, Lamb e Jowett. Examinar o impresso de Iglésias citado por Oliveira e Corbani. A [ficha](research/EDICOES.md) indica a mudança de resposta em 73c e as condições de consulta de cada fonte. Confirmar acesso gratuito em português, direitos e parecer independente.
 
