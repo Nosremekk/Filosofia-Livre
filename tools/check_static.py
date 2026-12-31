@@ -84,6 +84,8 @@ def normalize(value):
 
 def check_readings(pages):
     notes = json.loads((ROOT / "data/roteiros.json").read_text(encoding="utf8"))
+    lessons = json.loads((ROOT / "data/aulas.json").read_text(encoding="utf8"))
+    require(lessons.keys() <= notes.keys(), "Aula sem roteiro")
     expected = Counter()
     for topic, note in notes.items():
         path = f"/topicos/{topic}/"
@@ -92,6 +94,14 @@ def check_readings(pages):
         for key in ("contexto", "atividade", "leitura", "notaEditorial"):
             if note.get(key):
                 require(normalize(note[key]) in texts, f"Revisar {key} em {path}")
+        if topic in lessons:
+            lesson = lessons[topic]
+            for key in ("pergunta", "guia", "resolucao", "revisao"):
+                require(normalize(lesson[key]) in texts, f"Revisar {key} da aula em {path}")
+            for paragraph in lesson["desenvolvimento"]:
+                require(normalize(paragraph) in texts, f"Desenvolvimento incompleto em {path}")
+            limit = normalize("Alcance da resposta · " + lesson["limite"])
+            require(limit in texts, f"Revisar alcance da resposta em {path}")
         label = f"Referência candidata · {note['nivelProposto']} (nível proposto)"
         require(texts.count(label) == 1, f"Revisar estado e nível da leitura em {path}")
         expected[path, normalize("Candidata · " + note["leitura"])] += 1
@@ -104,7 +114,7 @@ def check_readings(pages):
     if not catalog["resources"]:
         require(not any(text.startswith("Recomendada · ") for _, text in entries),
                 "Recomendação sem recurso no catálogo")
-    print(f"{len(notes)} roteiros e respectivos vínculos candidatos conferidos")
+    print(f"{len(lessons)} aulas, {len(notes)} roteiros e vínculos candidatos conferidos")
 
 
 def main():

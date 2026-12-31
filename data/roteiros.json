@@ -9,13 +9,13 @@
   },
   "validade": {
     "contexto": "A investigação antiga do silogismo distingue o que se admite do que se segue necessariamente.",
-    "atividade": "Todos os gatos são animais. Alguns animais são pretos. Logo, alguns gatos são pretos. Desenhe um universo em que só cães sejam pretos e explique o resultado.",
+    "atividade": "Todos os gatos são animais. Alguns animais são pretos. Logo, alguns gatos são pretos. Construa um caso em que as duas premissas sejam verdadeiras e a conclusão seja falsa. Depois mude a cor de um só animal para tornar a conclusão verdadeira sem perder nenhuma premissa. Qual dos dois casos decide se o argumento é válido?",
     "leitura": "Aristóteles, Analíticos anteriores I.1",
     "preparacao": {
       "virtude": "Separar um caso de uma regra prepara o teste por contraexemplo."
     },
     "nivelProposto": "Leitura complementar",
-    "notaEditorial": "Na tradução inglesa de Jenkinson, procure o que deve decorrer necessariamente das premissas. O teste com modelos no laboratório é uma ferramenta moderna para explorar essa exigência."
+    "notaEditorial": "A revista Archai publicou a tradução portuguesa de Wellington Damasceno de Almeida e Mateus R. F. Ferreira (2023, nº 33, e03331), de acesso gratuito. Para o termo grego syllogismós, eles usam “dedução” e Jenkinson usa “syllogism” em inglês. O teste com modelos é uma atividade moderna do projeto."
   },
   "caridade": {
     "contexto": "Na prisão, Sócrates examina o peso da opinião da maioria.",
@@ -97,13 +97,13 @@
   },
   "abolicao": {
     "contexto": "No Brasil escravista, a narrativa de Gama permite investigar o papel da alfabetização e da ação judicial.",
-    "atividade": "Uma pessoa tem o direito de recorrer, mas não consegue redigir a petição. Uma associação passa a oferecer apoio. A igualdade formal bastava? Teste sua resposta quando o apoio depende de favores. Ao ler a carta, separe o que Gama relata da sua hipótese sobre acesso à defesa. O caso da associação é fictício.",
+    "atividade": "Em um caso fictício, duas pessoas têm o mesmo direito de recorrer. Uma pode pagar pela redação da petição. A outra depende de uma associação que só atende a quem apoia sua diretoria. Em que sentido as duas são iguais? Formule uma objeção à ideia de que oferecer ajuda basta para garantir acesso à defesa. Que regra de atendimento responderia à sua objeção? Se consultar a carta de Gama, separe o que ele relata da sua interpretação sobre o acesso à justiça.",
     "leitura": "Luiz Gama, Carta a Lúcio de Mendonça",
     "preparacao": {
       "caridade": "Separar relato e inferência evita atribuir ao autor uma tese do leitor."
     },
     "nivelProposto": "Leitura fundamental",
-    "notaEditorial": "A transcrição do Literafro da UFMG remete à edição organizada por Lígia Fonseca Ferreira em 2011. Compare os relatos de 1847 e 1848 com a defesa de pessoas livres escravizadas descrita após a menção à demissão de 1868. O manuscrito ainda precisa de cotejo."
+    "notaEditorial": "No Literafro da UFMG, a transcrição remete à edição organizada por Lígia Fonseca Ferreira (2011). Nos parágrafos de 1847 e 1848, distinga aprender a ler, obter provas e fugir. Após a menção à demissão de 1868, por que defender uma pessoa livre escravizada e auxiliar uma alforria são ações diferentes? A tradução inglesa de Jordan B. Jones (2026, pp. 247–249) permite comparar os termos. Falta conferir o manuscrito."
   },
   "refutacao": {
     "contexto": "Na física do início do século XX, o teste envolve instrumentos e pressupostos teóricos.",

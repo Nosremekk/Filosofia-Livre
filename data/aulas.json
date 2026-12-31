@@ -1,16 +1,16 @@
 {
   "validade": {
-    "titulo": "Um mundo com dois animais",
+    "titulo": "Quem é o animal preto?",
     "pergunta": "Se a conclusão descreve algo que você já viu, por que ainda examinar o raciocínio?",
     "desenvolvimento": [
       "Imagine que você viu um gato preto ontem. Isso basta para aceitar que há gatos pretos. Agora cubra essa lembrança e leia apenas as razões do exercício. Elas obrigam você a aceitar a mesma conclusão?",
       "A primeira premissa inclui todos os gatos entre os animais. A segunda exige pelo menos um animal preto. Nada exige que a testemunha da segunda frase esteja entre os gatos. O argumento precisa funcionar inclusive em situações que nunca ocorreram, desde que respeitem suas premissas.",
       "Um contraexemplo à validade conserva todas as premissas e torna falsa a conclusão. Um exemplo em que tudo dá certo mostra compatibilidade. Para estabelecer validade seria preciso excluir cada caso em que só a conclusão falha."
     ],
-    "guia": "Ao localizar Analíticos anteriores I.1, procure o que pertence ao ponto de partida e o que decorre dele. Anote como a edição traduz a relação de necessidade. O exercício de conjuntos é uma reconstrução didática contemporânea.",
-    "resolucao": "Considere um gato branco e um cão preto como únicos animais. O gato é animal e existe um animal preto. Nenhum gato é preto. Esse caso satisfaz as razões e nega a conclusão, logo a inferência falha. Um mundo sem nenhum animal preto seria uma resposta inadequada, pois perderia a segunda premissa.",
-    "limite": "Este teste decide a forma dada. Ele não refuta a existência de gatos pretos no mundo real. Para obter uma inferência válida, experimente substituir a segunda razão por duas afirmações, que todos os animais são pretos e que existe pelo menos um gato.",
-    "revisao": "Escreva uma frase para cada premissa e outra para a conclusão. Indique qual animal torna cada frase verdadeira ou falsa.",
+    "guia": "Na tradução de Almeida e Ferreira dos Primeiros Analíticos, abra o capítulo 1 nas páginas 18–19. Em 24b18–22, identifique o que foi admitido e o que precisa decorrer daí. Em 24b22–26, pergunte se uma dedução imperfeita pode ser completada com passos que já se seguem do que foi admitido. Afirmar que todos os animais são pretos seria um desses passos? Explique.",
+    "resolucao": "No papel, bastam um gato branco e um cão preto. No laboratório, há um gato a mais. Deixe os dois gatos sem marcar e marque só o cão. Todos os gatos são animais e o cão é o animal preto exigido pela segunda premissa. Como nenhum gato é preto, a conclusão é falsa. Desmarcar o cão também tornaria falsa a segunda premissa e perderíamos o contraexemplo.",
+    "limite": "Encontrar um contraexemplo não decide a cor de nenhum gato real. Para mudar o argumento, mantenha a primeira premissa e substitua a segunda por duas afirmações. Todos os animais são pretos. Existe pelo menos um gato. Agora a conclusão se segue. Que papel tem a última afirmação?",
+    "revisao": "No papel, imagine que o único animal seja um cão preto. Avalie separadamente as frases “Todos os animais são pretos” e “Existe pelo menos um gato”. Explique por que esse teste exige sair do laboratório. Reescreva o argumento indicando a hipótese que garante a existência de um gato.",
     "termos": ["premissa", "validade", "contraexemplo"]
   },
   "necessidade": {

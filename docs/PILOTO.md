@@ -12,6 +12,18 @@ O laboratório de três animais permite verificar exaustivamente oito estados e 
 
 Há dez entradas de glossário e três guias para futuras leituras. As perguntas de preparação não substituem o trecho original. Antes de ampliar, realizar leitura das edições, verificar atribuições, acrescentar comentário crítico, revisar exemplos e testar se outra pessoa consegue formular uma objeção. Fora do piloto permanecem 25 roteiros sem aula desenvolvida. A expansão por disciplina aguarda essa revisão.
 
+## Revisão dos exercícios de validade e abolição · 31/12/2026
+
+**Validade.** Em [Primeiros Analíticos I.1](research/EDICOES.md#analíticos-anteriores--validade), a passagem de 24b18–26 ajuda a perguntar se a conclusão exige informação adicional. O guia da [aula](../data/aulas.json) distingue a necessidade da conclusão e os passos que tornam a inferência manifesta. Para testar a resposta de um leitor, peça três comparações.
+
+1. Com apenas o cão preto no laboratório, as duas premissas são verdadeiras e a conclusão é falsa. Mude apenas a cor de um gato. Agora a conclusão é verdadeira, mas o primeiro caso continua possível. O que cada caso prova?
+2. Se todos os animais fossem pretos, o primeiro caso continuaria possível? Ele seria excluído por uma nova premissa. Peça ao leitor que mostre qual dos dois gatos do primeiro caso basta para refutar essa premissa nova.
+3. No papel, retire os dois gatos. No universo com um único cão preto, todos os animais são pretos, mas nenhum gato existe. A revisão exige justificar o papel da premissa existencial. A grade interativa não permite mudar o número de animais.
+
+**Abolição.** O [roteiro](../data/roteiros.json) continua sem aula extensa. Na situação fictícia da associação, pergunte se uma pessoa que discorda da diretoria pode recorrer nas mesmas condições de quem a apoia. Uma resposta possível é propor atendimento por ordem de chegada com critérios públicos de urgência. Uma objeção é que a fila pode ultrapassar o prazo para recorrer. Peça uma revisão da regra e uma maneira de verificar se ela funciona. Ao comparar a hipótese com a [carta de Luiz Gama](research/EDICOES.md#luiz-gama--abolicao), distinguir obtenção da prova de liberdade, ação em favor de uma pessoa livre escravizada e auxílio à alforria. A política de atendimento é proposta do leitor.
+
+Os critérios guiam uma futura leitura independente. O verificador estático confere se os parágrafos das três aulas, as perguntas, as resoluções, os limites, as revisões e os guias chegaram ao HTML. A compreensão depende de observação com leitores.
+
 ## Casos das oficinas · revisão interna de 30/12/2026
 
 As [oito oficinas](../data/oficinas.json) oferecem prática curta antes das produções mais amplas da rubrica. Os casos são fictícios. Cada resposta comentada é uma possibilidade de argumentação sujeita a crítica, ainda sem avaliação independente. As três aulas do piloto conservam seus próprios guias.
