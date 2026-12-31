@@ -64,6 +64,12 @@ As [disciplinas consultadas](CURRICULAR_RESEARCH.md) permitem orientar a busca p
 
 A [conferência dos cursos](CURRICULAR_RESEARCH.md) encontrou quatro correspondências no programa 2026–27 de Cambridge. A Part IA inclui *Mênon* e *Meditações*. Duas opções da Part IB mencionam *Fédon* e o artigo de Frege. A descrição de PPE de Oxford de 2024 pede comentário de passagem e ensaio para *Ética a Nicômaco* (116). Isso apoia investigar o uso de passagens na formação inicial e no aprofundamento. Não comprova a edição do projeto, a adoção do recorte proposto ou a autorização de reprodução.
 
+**Edições indicadas nos regulamentos de Oxford.** O [programa geral de Filosofia identificado como 2024/25](https://examregs.admin.ox.ac.uk/Regulation?code=piahsinclphil), consultado em 31/12/2026, permite distinguir três pistas para as próximas verificações. Os dados abaixo vêm da descrição das provas. Faltam os exemplares, as respectivas fichas editoriais completas e os termos de consulta e uso.
+
+- O componente 110 apresenta como alternativas dois recortes da *Suma Teológica* na edição dos Fathers of the English Dominican Province, 1911, revista em 1920. A primeira opção inclui I, questões 2–11 e 75–89, portanto abrange a passagem do roteiro. Na opção medieval de Cambridge, o trecho selecionado é outro, I–II, questões 1–3.
+- O componente 112 usa a *Fundamentação* de Kant com edição e tradução de M. Gregor, Cambridge University Press, 1997. Distinguir o estudo desse volume da comparação entre Abbott e a adaptação de Bennett.
+- O componente 116 identifica a segunda edição da tradução de Irwin da *Ética a Nicômaco*, Hackett, e exige comentário de passagem. O exercício de hábito foi preparado com base em Ross. Falta confrontar o vocabulário das duas versões em II.1 e II.4.
+
 ## Pesquisa complementar
 
 **Piloto de lógica, `validade`.** Em 30/12/2026, foram lidas por amostragem duas fontes secundárias em inglês, com acesso gratuito. Permanecem em triagem, fora da contagem de obras primárias.
@@ -77,6 +83,10 @@ A [conferência dos cursos](CURRICULAR_RESEARCH.md) encontrou quatro correspond�
 - [Problemas de interpretação da teoria do silogismo](https://criticanarede.com/teoriadosilogismo.html), tradução de Rui Daniel Cunha, *Crítica*, 14/01/2016. A página identifica o trecho de “Logic”, em Jonathan Barnes (org.), *The Cambridge Companion to Aristotle*, Cambridge University Press, 1995, pp. 43–44. Smith explica por que uma universal afirmativa na tradução quantificada moderna pode ser verdadeira mesmo sem instâncias do sujeito. O laboratório fixa dois gatos e um cão. No papel, teste um universo diferente, com um único cão preto e nenhum gato. A hipótese de que existe um gato tem função própria.
 
 O confronto oferece duas perguntas para parecer independente. O leitor consegue explicar por que um caso favorável é insuficiente? Consegue distinguir explicitar uma consequência de acrescentar uma hipótese? A resposta ainda deve ser observada com leitores.
+
+**Lógica formal em Cambridge.** P. D. Magnus, *forallx: Cambridge*, adaptação de Tim Button para o curso de Cambridge, em inglês. A [página do adaptador na UCL](https://www.homepages.ucl.ac.uk/~uctytbu/OERs.html) fornece o [PDF de 22/09/2018](https://www.homepages.ucl.ac.uk/~uctytbu/forallxcam.pdf). O expediente distingue o original de Magnus da adaptação e oferece esta versão sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Crédito, fonte, referência à licença e indicação de mudanças são necessários em caso de adaptação. O arquivo é gratuito. A recomendação de estudo independente na p. 7 do programa de Cambridge de 2026–27 não especifica a data da cópia.
+
+Na leitura de 31/12/2026, o §15.3, pp. 60–61, diferencia o domínio de um predicado sem instâncias. O §23.3, pp. 99–100, mostra como construir uma única interpretação que preserve as premissas e torne falsa a conclusão. No [piloto](PILOTO.md), compare o cão preto sozinho com o mesmo cão acompanhado dos dois gatos brancos. Qual hipótese muda de valor? O manual é apoio em investigação para a etapa moderna do teste. Não é uma tradução nem um comentário histórico de Aristóteles.
 
 **Carta de Luiz Gama, `abolicao`.** A [ficha de transmissão](research/EDICOES.md#luiz-gama--abolicao) distingue carta, perfil biográfico e leitura de Lígia Fonseca Ferreira. A tradução inglesa de Jones (2026) permite comparar o vocabulário sobre a obtenção de provas. O registro da Biblioteca Nacional localizado na p. 244 continua inacessível. Verificar a publicação de 1931 e o manuscrito antes de atribuir variantes ao original. A relação com `obediencia` é uma proposta de leitura do projeto.
 

@@ -8,6 +8,13 @@ Na revisão de 30/12/2026, confrontamos o [anexo documental](research/EVIDENCIAS
 
 A consulta ao programa 2026–27 de Cambridge mostra que mente pode ser introduzida na metafísica e retomada como opção avançada. Mantivemos o roteiro sobre perspectiva junto da discussão da experiência. Para preparar a leitura de Frege, vale recuperar a distinção entre validade e verdade antes de avaliar o que alguém aprende com uma identidade. Os códigos de Harvard e Oxford ajudam a distinguir uma escolha dentro de uma área da obrigação de cursar uma obra específica.
 
+### Escolhas após a consulta aos regulamentos de 31/12/2026
+
+- **Escrita e apoio.** Os objetivos da concentração de Harvard e os tutoriais de dois níveis motivam uma tarefa que pode ser repetida sem orientação obrigatória. Na primeira leitura, explicitar uma premissa. Na revisão, formular uma objeção que só se tornou possível depois de explicitá-la. No projeto, o próprio estudante pode comparar as duas versões.
+- **Lógica.** A preparação da Part IB de Cambridge sugere oferecer uma retomada independente de validade antes de discutir conhecimento e linguagem. A [atividade de validade](PILOTO.md) permite testar se o leitor identifica a hipótese de existência que um modelo fixo pode ocultar.
+- **Medieval.** A opção de Cambridge sobre liberdade da vontade permite investigar como uma previsão se relaciona com a necessidade do acontecimento previsto. Começar pelo comentário de al-Farabi a *Da interpretação* 9 e, separadamente, localizar o debate sobre conhecimento divino no tratado 3 de Gersonides. A questão comum é proposta de investigação. Faltam edições, leitura e contextualização próprias antes de atribuir respostas a qualquer dos dois. O roteiro de Tomás de Aquino investiga outro problema.
+- **Contemporânea e religião.** A escolha pós-kantiana 113 e a opção 107 de Oxford ajudam a delimitar duas lacunas. Uma atividade sobre significado em Frege não oferece a comparação entre autores continentais prevista em 113. A terceira via de Tomás de Aquino permite examinar um argumento sobre existência, mas não basta para estudar o conjunto das relações entre Deus e mundo. Manter essas lacunas visíveis até haver bibliografia e revisão específicas.
+
 ## 1º período
 
 Começamos por definições, inferências e paráfrases para que o estudante tenha como mostrar onde discorda de uma leitura. A ênfase em redação e argumentação das fichas HG107 e HG207 da Unicamp, somada aos programas sobre leitura em FLF0113 e fichamento em FLF0115, motiva retomar a escrita a cada período.
