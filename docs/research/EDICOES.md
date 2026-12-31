@@ -11,7 +11,7 @@ Os níveis F (fundamental), C (complementar) e P (pesquisa avançada) indicam a 
 | Obra e vínculos | Nível | Parecer interno e ação sobre o recorte | Conferência editorial específica |
 |---|---|---|---|
 | Mênon · `virtude` | F | Separar o pedido de definição da enumeração. Ler também 73d se a segunda resposta entrar no exercício. | Cotejar a passagem de Jowett com edição numerada. Examinar o impresso de Iglésias e verificar acesso. |
-| Analíticos anteriores · `validade` | C | I.1 é pista para a noção de dedução. O contramodelo com conjuntos é uma atividade moderna do projeto. | Distinguir exemplo editorial do texto traduzido. |
+| Analíticos anteriores · `validade` | C | I.1 é pista para a noção de dedução. O contramodelo com conjuntos é uma atividade moderna do projeto. | Conferir a base grega e os créditos divergentes do portal. |
 | Críton · `caridade`, `obediencia` | F | Conferir separadamente o exemplo do especialista e a voz das Leis. Atribuir o segundo argumento a Sócrates exige discussão. | Procurar ambos na mesma tradução e indicar cada recorte. |
 | Fédon · `formas` | F | Verificar onde começa o exemplo dos iguais. Não confundir padrão de comparação com prova de uma vida anterior. | Cotejar o vocabulário de semelhança. |
 | Ética a Nicômaco · `habito` | F | Ler II.1 com II.4. Se faltar o segundo, o exercício perde a distinção entre ação e disposição. | Checar divisões de capítulo e notas do tradutor. |
@@ -113,7 +113,17 @@ Em 30/12/2026, lemos excertos em inglês no acervo hospedado no MIT. As [fontes 
 
 ### Analíticos anteriores · `validade`
 
-[Prior Analytics, livro I, parte 1](https://classics.mit.edu/Aristotle/prior.1.i.html), tradução de A. J. Jenkinson. O parágrafo que define silogismo requer que algo diferente do que foi posto se siga necessariamente, sem termo externo adicional. Logo depois se distinguem silogismos perfeitos e imperfeitos. Pedir que se identifique qual premissa adicional tornaria válida uma inferência defeituosa. Em seguida, explicar por que acrescentá-la muda o argumento. A semântica de modelos do laboratório é uma comparação moderna. Faltam edição grega e verificação da paginação de Bekker.
+[Prior Analytics, livro I, parte 1](https://classics.mit.edu/Aristotle/prior.1.i.html), tradução de A. J. Jenkinson. O parágrafo que define silogismo requer que algo diferente do que foi posto se siga necessariamente, sem termo externo adicional. Logo depois se distinguem silogismos perfeitos e imperfeitos. Pedir que se identifique qual premissa adicional tornaria válida uma inferência defeituosa. Em seguida, explicar por que acrescentá-la muda o argumento. A semântica de modelos do laboratório é uma comparação moderna. O HTML não marca linhas de Bekker. A correspondência abaixo foi conferida pelo conteúdo e pela posição antes da parte 2.
+
+**Edição em português · 31/12/2026.** Aristóteles, [*Primeiros Analíticos* 1.1–7. Apresentação, tradução e notas](https://impactum-journals.uc.pt/archai/article/view/12079), *Archai* 33, e03331, 20/11/2023, DOI [10.14195/1984-249X_33_31](https://doi.org/10.14195/1984-249X_33_31). No [PDF da revista](https://impactum-journals.uc.pt/archai/article/download/12079/9686), a folha de rosto e a citação sugerida na p. 1 identificam **Wellington Damasceno de Almeida e Mateus R. F. Ferreira**. O portal exibe “Mateus Mateus” para a segunda autoria. Usamos o expediente do PDF e registramos a divergência para conferência. Nas pp. 16–17 os tradutores indicam como base o texto crítico de Ross (1949), com desvios assinalados em notas. A referência da p. 41 identifica *Aristotle’s Prior and Posterior Analytics*, Oxford, Clarendon Press. Não houve consulta direta ao volume de Ross.
+
+**Guia de cotejo.** O capítulo 1 começa na p. 17. Nas pp. 18–19, seguir a numeração de Bekker. A p. 11 da apresentação reproduz expressões gregas que ajudam a conferir a passagem.
+
+- **24b16–20.** Localizar a distinção entre termo e proposição e perguntar o que se segue necessariamente do que foi posto. Para συλλογισμός, Jenkinson emprega *syllogism* e Almeida e Ferreira, “dedução”. Na p. 16, estes justificam a escolha pela possibilidade de designar também o ato de inferir.
+- **24b20–26.** Distinguir o que é necessário para a conclusão decorrer das premissas do que pode ser necessário para tornar isso manifesto. Na dedução imperfeita, os passos a explicitar já decorrem dos termos dados. No caso dos gatos, acrescentar uma hipótese independente sobre a cor dos animais altera as premissas. É outro argumento.
+- **Comparação opcional com I.4, 26a2–9**, pp. 24–25. A apresentação, pp. 5–6, explica o uso de instâncias contrastadas. Compare as tríades que terminam em cavalo e em pedra. A relação entre os extremos varia, embora se mantenham as relações exigidas pelas premissas. No laboratório, basta um modelo que refute a conclusão particular em teste. As premissas do laboratório são autorais.
+
+**Acesso e direitos.** Consulta gratuita. A p. 42 do PDF declara licença de atribuição e a página da revista especifica [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Para reutilizar material abrangido, creditar a autoria, indicar fonte e licença e assinalar alterações. Verificar elementos de terceiros à parte. A licença do artigo não se estende ao volume de Ross nem ao HTML de Jenkinson. A edição permanece candidata ao uso complementar em `validade`.
 
 ### Ética a Nicômaco · `habito`
 
