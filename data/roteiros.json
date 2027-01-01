@@ -77,13 +77,13 @@
   },
   "inducao": {
     "contexto": "O empirismo britânico investiga o fundamento das expectativas causais.",
-    "atividade": "Usar sucessos passados para provar a uniformidade futura já presume essa uniformidade? Distinga hábito de justificação.",
+    "atividade": "Uma colega diz que sempre acertou ao confiar em aparelhos com esse histórico. Reconstrua a razão que ela dá para confiar no alarme amanhã. Em que passo ela usa a própria regra que procura defender?",
     "leitura": "Hume, Investigação sobre o entendimento humano, seção IV e seção V (parte I, §36)",
     "preparacao": {
       "duvida": "O exame da certeza permite avaliar uma inferência apenas provável."
     },
     "nivelProposto": "Leitura fundamental",
-    "notaEditorial": "Na edição inglesa do Project Gutenberg, eBook 9662, procure na seção IV a dificuldade de justificar uma previsão. Na seção V, parte I, §36, pergunte se explicar a expectativa pelo hábito resolve a dificuldade anterior."
+    "notaEditorial": "Em inglês, use o eBook 9662 do Project Gutenberg ou Hume Texts Online. Na seção IV, parte II, o §30 corresponde a E 4.17–19 e o §31 a E 4.20. Na seção V, parte I, o §36 corresponde a E 5.5–6. A numeração muda entre as edições."
   },
   "maxima": {
     "contexto": "A filosofia moral iluminista pergunta pela força obrigatória do dever.",

@@ -127,3 +127,20 @@ test("a leitura de A queda do céu usa os localizadores do sumário da edição 
   assert.doesNotMatch(traducao.leitura, /Pacto etnográfico/);
   assert.match(ensaio.notaEditorial ?? "", /Falta consultar o postscriptum/);
 });
+
+test("os localizadores da aula de indução correspondem às duas edições de Hume", () => {
+  const table = new Map(rows("research/EDICOES.md", "Gutenberg 9662").map(([source, target]) => [source, target]));
+  const note = roteiros.inducao.notaEditorial ?? "";
+  assert.match(note, /9662/);
+  assert.match(note, /Hume Texts Online/);
+  const pairs = Array.from(note.matchAll(/(§\d+)\s+(?:corresponde )?a (E \d+\.\d+(?:–\d+)?)/gu));
+  const references = [
+    ["IV, parte II", "§30", "E 4.17–19"],
+    ["IV, parte II", "§31", "E 4.20"],
+    ["V, parte I", "§36", "E 5.5–6"]
+  ];
+  assert.deepEqual(pairs.map(match => match.slice(1)), references.map(([, paragraph, target]) => [paragraph, target]));
+  for (const [section, paragraph, target] of references) {
+    assert.equal(table.get(section + ", " + paragraph), target);
+  }
+});

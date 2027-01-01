@@ -35,10 +35,10 @@
       "O colega responde que aparelhos com esse histórico costumam continuar funcionando. A defesa usa uma regularidade de segunda ordem. Se a questão era por que projetar regularidades passadas para o futuro, a resposta já usa o procedimento que se propunha justificar.",
       "Há uma objeção prática. Não precisamos de certeza para pôr o alarme. Essa réplica muda a questão com proveito. Quanto risco aceitamos e que evidência adicional tornaria prudente confiar no aparelho?"
     ],
-    "guia": "Na seção IV da Investigação, diferencie descrição de casos passados e inferência sobre um caso novo. Antes de atribuir ao autor uma solução pelo hábito, localize e compare a seção V. Verifique que papel é explicativo e qual seria justificativo.",
+    "guia": "Na seção IV, explique por que uma mudança amanhã seria compatível com os fatos observados. Compare o que esperamos depois de um caso e depois de cem. Na seção V, identifique o papel do hábito. Explicar como a expectativa se formou basta para mostrar que ela é confiável?",
     "resolucao": "A frase 'a indução funcionou até aqui, portanto seguirá funcionando' passa do desempenho observado ao desempenho futuro. Ela pode persuadir quem já aceita esse tipo de passagem, mas não oferece uma justificativa independente a quem o questiona. Inspecionar a bateria melhora a previsão local sem resolver por si o problema geral.",
     "limite": "Falhar como demonstração dedutiva deixa em aberto a força probabilística da previsão. Uma crítica à circularidade de uma defesa não elimina toda possibilidade de justificar expectativas.",
-    "revisao": "Defenda a decisão de usar um segundo alarme. Separe o risco de falha, o custo de se atrasar e o grau de confiança nas observações.",
+    "revisao": "Compare programar dois toques no mesmo aparelho com usar também um despertador de pilha separado. Se a bateria do primeiro acabar, qual plano ainda pode funcionar? Aponte um erro que comprometeria os dois aparelhos. Justifique sua escolha considerando o custo do atraso e diga que informação mudaria sua decisão.",
     "termos": ["inducao", "circularidade", "validade"]
   }
 }
