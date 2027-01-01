@@ -25,6 +25,8 @@ A tentativa inicial foi bloqueada. Em nova consulta aos metadados oEmbed do YouT
 
 **Rechecagem de 31/12/2026.** A página de extensão continuava listando os cinco identificadores nas mesmas duas disciplinas. A tentativa de abrir cada endereço original da tabela no YouTube recebeu CONNECT 403 antes do carregamento das páginas. Esse bloqueio ocorreu no ambiente de consulta e não permite concluir que os vídeos tenham sido removidos. Os cinco continuam sem avaliação audiovisual.
 
+**Consulta de 01/01/2027.** O proxy recusou a conexão aos cinco endereços originais com CONNECT 403 antes de abrir as páginas. Não foi possível reproduzir os vídeos. Os títulos de trabalho e os vínculos com as disciplinas continuam baseados na página institucional. O bloqueio não determina a disponibilidade pública dos itens.
+
 Fontes indicadas pelo mantenedor no §6 da continuação da Missão 003 — [UFBA](https://www.youtube.com/@ufbaphilosophylectures4264), [FFLCH](https://www.youtube.com/@uspfflch), [extensão da UFJF](https://www2.ufjf.br/filosofia/extensao/), [UFSC](https://fil.cfh.ufsc.br/videos/) e [Univesp Integra](https://apps.univesp.br/integra/). Ao receber novos links do mantenedor, distinguir quem publica de quem apresenta e registrar se a análise alcançou metadados, uma amostra ou a íntegra.
 
 ## Novas indicações
