@@ -144,3 +144,26 @@ test("os localizadores da aula de indução correspondem às duas edições de H
     assert.equal(table.get(section + ", " + paragraph), target);
   }
 });
+
+test("optativas de extensão da USP ligam cada programa à ficha do mesmo código", () => {
+  const electives = rows("CURRICULAR_RESEARCH.md", "Código da optativa");
+  const required = rows("CURRICULAR_RESEARCH.md", "Código e endereço original");
+  const codes = new Set<string>();
+  for (const [code, syllabus, record, activation, total, extension] of electives) {
+    assert.match(code, /^FLF\d{4}$/);
+    assert.ok(!required.some(([link]) => link.startsWith("[" + code + "]")), code);
+    assert.ok(!codes.has(code), code);
+    codes.add(code);
+    const pdf = new URL(syllabus.slice(syllabus.indexOf("](") + 2, -1));
+    assert.equal(pdf.origin, "https://cdn.fflch.usp.br");
+    assert.ok(pdf.pathname.endsWith("/2027-1/2027_1_" + code + ".pdf"), code);
+    const url = new URL(record.slice(record.indexOf("](") + 2, -1));
+    assert.equal(url.origin + url.pathname, "https://uspdigital.usp.br/jupiterweb/jupDisciplina");
+    assert.equal(url.searchParams.get("sgldis"), code);
+    assert.equal(url.searchParams.get("codcur"), "8010");
+    assert.equal(url.searchParams.get("codhab"), "103");
+    assert.match(activation, /^\d{2}\/\d{2}\/\d{4}$/);
+    assert.deepEqual([Number(total), Number(extension)], [120, 30], code);
+  }
+  assert.equal(codes.size, 9);
+});
