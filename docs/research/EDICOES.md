@@ -303,6 +303,10 @@ O [expediente da versão inglesa](https://www.marxists.org/archive/marx/works/18
 
 **Indicação brasileira.** O [programa HG591 A do IFCH](https://www.ifch.unicamp.br/pf-ifch/ementa/HG591A.pdf), p. 1, consultado em 01/01/2027, cita *Por uma moral da ambiguidade: seguido de Pirro e Cineias*, tradução de Marcelo Jacques de Moraes e Carolina Parreiras, 2ª edição, Rio de Janeiro, Nova Fronteira, 2025. Confirmar no volume qual texto cabe a cada tradutor, localizar o equivalente a III.2 e conferir direitos e acesso. O cotejo com Saffioti é proposta da turma. O semestre não está identificado no PDF.
 
+**Conferência editorial em 01/01/2027.** A [Nova Fronteira](https://www.novafronteira.com.br/por-uma-moral-da-ambiguidade) confirma que *Por uma moral da ambiguidade* e *Pirro e Cineias* aparecem juntos na 2ª edição, junho de 2025, em português, 216 páginas. A ficha comercial não exibe os tradutores nem o trecho de III.2. A atribuição acima vem do IFCH. A consulta gratuita à ficha não comprova leitura gratuita do livro ou permissão de reprodução.
+
+**Divergência na identificação.** A editora informa ISBN-13 `9786556408781`. A soma de controle com pesos alternados 1 e 3 é 150, divisível por 10. O campo ISBN-10 exibe `6556408781`. Com pesos de 10 a 1, a soma é 281, com resto 6 na divisão por 11. O segundo código falha no teste do dígito verificador. Usar apenas o de treze dígitos na busca e confirmar no impresso. Não inferir outro código. A [orientação da Library of Congress para o campo MARC 020](https://www.loc.gov/marc/bibliographic/bd020.html) distingue a validade da estrutura do número de sua aplicação ao exemplar.
+
 Em [III.2, Freedom and Liberation](https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch03.htm), localizar o parágrafo iniciado por “Moreover, the oppressor” e a objeção seguinte. Reconstruir a inferência que toma a falta de oposição manifesta como desejo positivo de permanecer sob opressão. Identificar quais possibilidades de agir a situação restringe e discutir a objeção de quem diz perder a liberdade de oprimir.
 
 ### Paulin J. Hountondji · `autoria`
