@@ -94,6 +94,38 @@ Na leitura de 31/12/2026, o §15.3, pp. 60–61, diferencia o domínio de um pre
 
 **Autoria e tradução, `autoria`.** Os [quatro registros da Library of Congress](research/EDICOES.md#paulin-j-hountondji--autoria) distinguem o livro francês de 1977, duas publicações inglesas de 1983 e a segunda edição de Indiana de 1996. Atribuir a tradução a Henri Evans com colaboração de Jonathan Rée e a introdução a Abiola Irele, segundo os catálogos. A comparação dos argumentos por capítulo aguarda exemplar.
 
+### Pesquisa medieval complementar
+
+A opção 5 da Part II do [programa de Cambridge de 2026–27](CURRICULAR_RESEARCH.md), pp. 15–16, orientou duas investigações. A primeira trata de liberdade da vontade e a segunda, de felicidade e amor. Os registros abaixo documentam consultas de 31/12/2026, revistas em 01/01/2027. Ficam fora dos 28 vínculos. O material de referência foi lido em inglês. O árabe e o hebraico ainda exigem cotejo.
+
+#### Um resultado previsto é necessário?
+
+**Ponto de partida.** No final da parte 9 de [*On Interpretation*](https://classics.mit.edu/Aristotle/interpretation.1.1.html), de Aristóteles, tradução de E. M. Edghill, o exemplo da batalha naval permite distinguir duas afirmações. Uma das alternativas terá de ocorrer. Qual delas, se alguma, é necessária? Na discussão medieval, separar a pergunta sobre a verdade de uma frase hoje da pergunta sobre o que alguém pode conhecer de antemão. Os [termos do Internet Classics Archive](https://classics.mit.edu/Help/permissions.html) distinguem a distribuição educacional de textos hospedados e a reprodução da apresentação do site. Usar o link para a leitura.
+
+**Al-Farabi.** O programa indica o comentário ao capítulo 9 de *Da interpretação*. Dois verbetes da *Stanford Encyclopedia of Philosophy*, edição arquivada do outono de 2026, dão motivos para retornar à passagem antes de atribuir uma posição ao autor.
+
+- Wilfrid Hodges e Therese-Anne Druart, [*al-Farabi’s Philosophy of Logic and Language*](https://plato.stanford.edu/archives/fall2026/entries/al-farabi-logic/), revisão de 09/05/2023, §8. Na leitura do exemplo da batalha, a disjunção é necessariamente verdadeira, mas nenhum dos dois enunciados isolados é verdadeiro de antemão. O verbete remete a 89.12–100.25 na edição árabe de W. Kutsch e S. Marrow, Beirute, Dar el-Machreq, 1986.
+- Gloria Frost e Simo Knuuttila, [*Medieval Theories of Future Contingents*](https://plato.stanford.edu/archives/fall2026/entries/medieval-futcont/), revisão de 09/04/2025, §2. Ao distinguir a exegese de Aristóteles da posição própria de al-Farabi, os autores atribuem a este a tese de que os futuros contingentes são verdadeiros ou falsos. Indicam as pp. 94–96 da tradução de F. W. Zimmermann, *Al-Fārābī’s Commentary and Short Treatise on Aristotle’s De Interpretatione*, British Academy e Oxford University Press, 1981.
+
+**Pendência interpretativa.** Verificar se as duas leituras estão descrevendo o mesmo momento do argumento e se usam o mesmo critério de verdade determinada. As referências de página e linha do texto árabe não são páginas corridas da tradução. O volume de Zimmermann e o comentário em árabe não foram consultados diretamente. Os dois verbetes têm leitura gratuita e direitos reservados.
+
+**Gersonides (Levi ben Gershom).** A [amostra da Cambridge University Press](https://doi.org/10.1017/CBO9780511811067.010) apresenta a divisão do tratado III de *The Wars of the Lord* em seis capítulos e a abertura do primeiro. A questão inicial indaga se Deus conhece particulares possíveis do mundo sublunar e, em caso afirmativo, de que modo. A abertura propõe avaliar posições rivais e explicar em que sentido uma posição refutada pode ter razão. O restante do capítulo exige acesso adicional.
+
+- A seleção ocupa as pp. 153–191 de *Medieval Jewish Philosophical Writings*, edição de Charles Manekin, Cambridge University Press, 2008, publicação eletrônica em 05/06/2012. A [nota editorial](https://doi.org/10.1017/CBO9780511811067.004), p. xxxix, explica que os colchetes podem indicar acréscimos e que certos pronomes foram substituídos pelos referentes presumidos. A página consultada não basta para identificar o responsável pela tradução desse trecho.
+- Outra publicação é [*The Wars of the Lord*, vol. 2](https://jps.org/books/wars-of-the-lord-volume-2/), Jewish Publication Society, tradução e notas de Seymour Feldman. O [catálogo da distribuidora](https://www.nebraskapress.unl.edu/jps/9780827602755/the-wars-of-the-lord) informa 01/03/1987, 292 páginas e ISBN 9780827602755. Consultamos a ficha. Nenhuma permissão para redistribuir essas traduções foi confirmada.
+- Na leitura de Tamar Rudavsky, [*Gersonides*](https://plato.stanford.edu/archives/fall2026/entries/gersonides/), *Stanford Encyclopedia of Philosophy*, revisão de 17/11/2020, §4, conhecer as possibilidades de um ato contingente deixa em aberto qual delas se realizará. Essa interpretação vem do verbete, de consulta gratuita. Falta confrontá-la com o desenvolvimento do tratado III, em especial os capítulos 4 e 5.
+
+#### O que conta como explicação em *Hayy ibn Yaqzan*?
+
+O [catálogo BiblioVault](https://www.bibliovault.org/BV.landing.epl?ISBN=9780226307763) confirma a edição indicada em Cambridge. *Ibn Tufayl’s Hayy Ibn Yaqzan: A Philosophical Tale*, University of Chicago Press, 2009, tradução inglesa do árabe, introdução e notas de Lenn Evan Goodman, DOI [10.7208/chicago/9780226307763.001.0001](https://doi.org/10.7208/chicago/9780226307763.001.0001). ISBN 9780226303093 em capa dura, 9780226303109 em brochura e 9780226307763 em formato eletrônico. A ficha comercial identifica a edição. Ainda falta ler essa tradução e verificar as condições de uso.
+
+A consulta textual foi feita em outra versão, [*The Improvement of Human Reason*](https://www.gutenberg.org/cache/epub/16831/pg16831-images.html), tradução inglesa de Simon Ockley (1708), [Project Gutenberg 16831](https://www.gutenberg.org/ebooks/16831), lançado em 08/10/2005 e atualizado em 12/12/2020. A numeração abaixo pertence à versão de Ockley.
+
+- Nos §§16–18, Hayy procura entender a morte da corça que o criou. Ele compara a ausência de resposta do animal com o que acontece quando ele próprio fecha os olhos ou tapa os ouvidos. Que evidência o leva a procurar uma causa comum para a interrupção de tantas atividades? A comparação com um impedimento reversível justificaria concluir que a morte também é reversível?
+- No §66, identificar o vínculo proposto entre felicidade e continuidade da contemplação. Explicar por que uma hipótese sobre o funcionamento do corpo, sozinha, ainda não estabelece em que consiste a felicidade. Separar a narrativa do apêndice de Ockley sobre o conhecimento de Deus sem instrução.
+
+A leitura no Project Gutenberg é gratuita. O registro indica domínio público nos Estados Unidos. Os [termos](https://www.gutenberg.org/policy/license.html) requerem atenção à jurisdição e ao uso da marca. A possibilidade de redistribuição no Brasil continua pendente. O aviso não abrange a edição de Goodman.
+
 ## Triagem de recortes · Missão 003
 
 A [revisão por obra e registro de direitos](research/EDICOES.md) distingue hipóteses de leitura, passagens que precisam de ampliação e dados de edição ausentes. O parecer é interno. Nenhuma promoção a catalogado ou aprovado.

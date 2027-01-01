@@ -17,6 +17,8 @@ Esta fila detalha o [plano geral](../ROADMAP.md). Para cada fonte, registrar ver
 - **Leitura parcial.** Obter a ficha 1562310 da Biblioteca Nacional citada por Jones, confirmar a cota e cotejar o manuscrito de Gama, a publicação de 1931 e a edição de Ferreira de 2011. Verificar as intervenções no texto impresso de Freire. Em *A queda do céu*, confrontar o capítulo 1 com o postscriptum da edição de 2015 e distinguir o exemplar citado na ficha da UFRJ.
 - **Parecer por uso.** Priorizar os testes de leitura em português de `virtude`, `validade`, `abolicao` e `dialogo`. Documentar uma objeção e a resposta de um leitor independente, acessibilidade e condições de consulta e reprodução antes de reavaliar cada vínculo.
 
+- **Pesquisa medieval complementar.** Cotejar o comentário de al-Farabi com Zimmermann nas pp. 94–96 e identificar de quem é a posição discutida. Conferir o tratado III de Gersonides, capítulos 4 e 5. Localizar na tradução de Goodman a cena da corça e a discussão da felicidade antes de propor um recorte de Ibn Tufayl. Essas pesquisas não alteram o catálogo.
+
 ## Trabalho que pode prosseguir em paralelo
 
 1. Relacionar cada original ao [registro de consultas](research/CONSULTAS.md) ou aos endereços do anexo. Manter o histórico da tentativa anterior.
