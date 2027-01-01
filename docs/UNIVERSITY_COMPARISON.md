@@ -28,7 +28,7 @@ Na UFRJ, a coluna trata do bacharelado 3301020100 a partir de 2024.2. G indica �
 | Ciência | O | E | ? | E | G | E | E |
 | Linguagem | E | E | ? | E | G | E | O |
 | Mente | E | ? | ? | E | G | E | I |
-| Religião | ? | ? | ? | E | ? | E | M |
+| Religião | I | ? | ? | E | ? | E | M |
 | Direito | I | ? | ? | ? | ? | E | E |
 | Educação | M | E | ? | E | ? | ? | ? |
 | Metodologia de pesquisa | I | I | ? | ? | ? | ? | ? |
@@ -39,6 +39,8 @@ Na UFRJ, a coluna trata do bacharelado 3301020100 a partir de 2024.2. G indica �
 Na USP, FLF0388 reúne ética e política, e FLF0368 reúne conhecimento e ciência. FLF0113 trabalha metafísica em Descartes e Kant. FLF0115 inclui escrita e iniciação à pesquisa. FLF0368 articula filosofia e história da ciência. Essas integrações foram verificadas nos programas. FLF0461 integra filosofia da mente ao estudo da linguagem. Atualizamos a marca de mente de I para E porque [FLF0445](https://cdn.fflch.usp.br/filosofia/public/graduacao/progs_pdf/2027-1/2027_1_FLF0445.pdf), p. 1, dedica a turma optativa de 2027.1 à filosofia da mente e à neurociência da consciência. A marca descreve uma oferta específica. FLF0278 inclui teorias da sociedade e do direito. A menção a educação remete à aplicação ao ensino médio em FLF0115, sem afirmar que exista disciplina autônoma de filosofia da educação. Não se deduz uma exigência de língua clássica pelo estudo de autores gregos. Na UFRJ, A–D pedem duas escolhas por grupo, E–I pedem uma. As optativas FCF014 e FCF015 tratam especificamente de escrita. A monografia FCFK04 é um requisito suplementar obrigatório.
 
 Na [extensão do bacharelado da USP](CURRICULAR_RESEARCH.md#extensão-no-bacharelado-da-usp), as horas de nove optativas fazem parte da carga de cada disciplina. O exemplo do projeto Arethusa inspira uma tarefa opcional de escrita para leitores externos. Escolha um termo do glossário, escreva uma definição para quem está começando e teste-a com um caso que parece satisfazê-la por engano. Revise a definição após a objeção. O exercício pode ficar no caderno e não confere horas de extensão.
+
+Nos [programas das 14 obrigatórias da USP](CURRICULAR_RESEARCH.md#programas-das-obrigatórias-por-semestre-na-usp), FLF0258 aplica quantificação e descrições definidas a argumentos cosmológico e ontológico. A marca de religião muda de ? para I por essa integração na turma de 2027.1. Uma disciplina independente e a cobertura de outras tradições religiosas seguem sem confirmação. Em FLF0368, o contraste entre os dois turnos permite comparar uma organização histórica da filosofia da ciência com outra centrada em problemas.
 
 **Decisão editorial** — conservar a lógica como ponto de entrada disponível a todos. Retomar a escrita em problemas distintos ao longo dos oito períodos, como sugerem a análise de texto em FLF0113 e o fichamento em FLF0115. Manter o eixo histórico e as escolhas temáticas sem importar os mínimos da UFRJ ou as horas da USP. A comparação de FLF0368 com a separação entre o grupo G e a oferta complementar de ciência na UFRJ justifica testar a ligação entre indução e refutação em períodos diferentes.
 

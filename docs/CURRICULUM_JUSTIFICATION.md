@@ -19,6 +19,10 @@ A consulta ao programa 2026–27 de Cambridge mostra que mente pode ser introduz
 
 Os [programas de HG107, HG301 e HG304](CURRICULAR_RESEARCH.md#unicamp--programas-de-turma-e-bibliografias), consultados em 01/01/2027, ajudam a formular uma tarefa de reescrita que dispensa tutoria. Guardar a primeira resposta sobre o alarme. Na segunda versão, separar a objeção à certeza da previsão da objeção à regra que usamos para justificá-la. Indicar em uma frase o que foi preciso mudar e qual razão permaneceu de pé. Ao chegar ao teste de hipóteses, retomar a resposta e perguntar se uma falha do aparelho põe em questão o relógio, a fonte de energia ou a programação. Avaliar a capacidade de localizar o alvo da crítica. A sequência é uma adaptação editorial.
 
+### Variação entre turmas da USP
+
+A [comparação dos programas de 2026.2 e 2027.1](CURRICULAR_RESEARCH.md#programas-das-obrigatórias-por-semestre-na-usp) reforça a decisão de permitir percursos diferentes até um mesmo objetivo. Em `necessidade`, partir do argumento cosmológico ou de uma análise do que significa dizer que algo poderia faltar. Nas duas respostas, pedir que o leitor indique em qual passo passa da possibilidade de faltar cada coisa à possibilidade de faltarem todas juntas. A questão da existência de Deus permanece distinta do exame desse passo. FLF0258 dá um exemplo de análise lógica aplicada à religião. A escolha da terceira via de Tomás e do exercício é do projeto.
+
 ## 1º período
 
 Começamos por definições, inferências e paráfrases para que o estudante tenha como mostrar onde discorda de uma leitura. A ênfase em redação e argumentação das fichas HG107 e HG207 da Unicamp, somada aos programas sobre leitura em FLF0113 e fichamento em FLF0115, motiva retomar a escrita a cada período.
@@ -115,7 +119,7 @@ O roteiro acrescenta o §36 da seção V à seção IV. O estudante deve explica
 
 ### Filosofia da Mente (`mente`)
 
-O intervalo entre explicar um mecanismo e descrever a experiência interessa à neurociência e à metafísica. Referencial preliminar — Cambridge.
+O intervalo entre explicar um mecanismo e descrever a experiência interessa à neurociência e à metafísica. A [turma optativa FLF0445 da USP](https://cdn.fflch.usp.br/filosofia/public/graduacao/progs_pdf/2027-1/2027_1_FLF0445.pdf) aproxima filosofia da mente e neurociência da consciência. Em conjunto com a opção de Cambridge, motiva perguntar que evidência distinguiria uma limitação da imaginação de uma limitação da explicação física.
 
 Consciência, primeira pessoa e explicação objetiva. Experimento mental sobre percepção não humana.
 
