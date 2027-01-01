@@ -62,6 +62,15 @@ As [disciplinas consultadas](CURRICULAR_RESEARCH.md) permitem orientar a busca p
 
 ### Obras e programas anuais
 
+**USP, consulta de 01/01/2027.** Os [programas de turma](CURRICULAR_RESEARCH.md#programas-das-obrigatórias-por-semestre-na-usp) e as [optativas](CURRICULAR_RESEARCH.md#extensão-no-bacharelado-da-usp) orientam a procura de exemplares. As [fichas de edição](research/EDICOES.md) distinguem a evidência obtida para seis obras.
+
+- Para *Mênon*, as capas creditam Nunes e Bini em volumes diferentes. A citação de 98a em FLF0368 não identifica a tradução nem documenta o recorte de virtude.
+- Para *Ética a Nicômaco*, conferir II.1 e II.4 em Malta e Zingano. Para *Confissões*, o sumário de Mammì localiza o livro XI, mas a amostra disponível só permite ler parte do livro I.
+- Nas *Meditações*, verificar o tratamento dos acréscimos franceses por Castilho. Nas *Investigações*, buscar pelo ISBN da edição de Marques de 2004 e manter em aberto a referência de 2003.
+- Para Nagel, a bibliografia de FLF0445 indica uma publicação de 2005 a conferir no periódico. Não se presume identidade com os textos publicados em 2004 e 2013.
+
+A adoção por uma turma não autoriza redistribuição nem determina o nível de uma leitura no projeto. As 26 obras continuam candidatas.
+
 A [conferência dos cursos](CURRICULAR_RESEARCH.md) encontrou quatro correspondências no programa 2026–27 de Cambridge. A Part IA inclui *Mênon* e *Meditações*. Duas opções da Part IB mencionam *Fédon* e o artigo de Frege. A descrição de PPE de Oxford de 2024 pede comentário de passagem e ensaio para *Ética a Nicômaco* (116). Isso apoia investigar o uso de passagens na formação inicial e no aprofundamento. Não comprova a edição do projeto, a adoção do recorte proposto ou a autorização de reprodução.
 
 **Unicamp, consulta de 01/01/2027.** Os [programas do IFCH](CURRICULAR_RESEARCH.md#unicamp--programas-de-turma-e-bibliografias) permitem separar título, edição e tarefa. Em HG643 A, a prioridade da definição pode ser investigada com *Mênon*. O intervalo de 71d a 73d foi escolhido pelo projeto. A bibliografia cita tanto o volume de Paleikat como o de Iglésias. HG108 identifica a tradução das *Investigações* de Hume por José Oscar de Almeida Marques. HG107 A cita outra obra de Hume. HG591 A permite buscar a edição brasileira de 2025 de Beauvoir e investigar o contraste com Saffioti. Os [quatro registros](research/EDICOES.md) orientam buscas de exemplares, sem criar novos vínculos nem autorizar redistribuição.
