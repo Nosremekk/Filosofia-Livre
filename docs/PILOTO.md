@@ -12,6 +12,16 @@ O laboratório de três animais permite verificar exaustivamente oito estados e 
 
 Há dez entradas de glossário e três guias para futuras leituras. As perguntas de preparação não substituem o trecho original. Antes de ampliar, realizar leitura das edições, verificar atribuições, acrescentar comentário crítico, revisar exemplos e testar se outra pessoa consegue formular uma objeção. Fora do piloto permanecem 25 roteiros sem aula desenvolvida. A expansão por disciplina aguarda essa revisão.
 
+## Indução e o segundo alarme
+
+**Roteiro de revisão interna de 01/01/2027.** Na [aula do relógio](../data/aulas.json), variar uma condição de cada vez. Usar os [§§30–31 e 36 de Hume](research/EDICOES.md#david-hume--inducao) para discutir a passagem de um caso a cem e o papel do hábito.
+
+1. O alarme tocou nas cem manhãs anteriores. Imagine que a bateria se esgote hoje. Que afirmação continua verdadeira? Que previsão pode falhar? A resposta deve preservar o registro das cem manhãs e explicar por que ele deixa aberta a possibilidade de falha.
+2. Uma colega diz que sempre acertou quando confiou em registros assim. Que regra usa ao prever que continuará acertando? Uma boa resposta localiza o novo uso da projeção do passado para o futuro e distingue a explicação da confiança pelo hábito da avaliação das razões para confiar.
+3. Compare programar outro toque no mesmo aparelho com usar um despertador de pilha separado. Se a bateria do primeiro falhar, o segundo toque também fica comprometido. O despertador separado evita essa causa comum, mas ambos podem estar ajustados para a hora errada. Peça uma decisão que considere o custo do atraso e indique qual evidência mudaria a decisão.
+
+Aceitar decisões diferentes se a justificativa indicar qual risco mudou. Os dados do caso não permitem atribuir uma probabilidade numérica à falha. Uma leitura independente ainda deve testar se a turma distingue o problema geral da indução da escolha prática.
+
 ## Revisão dos exercícios de validade e abolição · 31/12/2026
 
 **Validade.** Em [Primeiros Analíticos I.1](research/EDICOES.md#analíticos-anteriores--validade), a passagem de 24b18–26 ajuda a perguntar se a conclusão exige informação adicional. O guia da [aula](../data/aulas.json) distingue a necessidade da conclusão e os passos que tornam a inferência manifesta. Para testar a resposta de um leitor, peça três comparações.

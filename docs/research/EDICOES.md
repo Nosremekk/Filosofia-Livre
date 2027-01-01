@@ -4,7 +4,7 @@
 
 Cada linha representa uma obra. A chave em código aponta para a linha da [bibliografia](../BIBLIOGRAPHY_RESEARCH.md) com autoria, título de busca, localizador, língua de partida e período estimado. O parecer é uma revisão da relação entre a tarefa e o recorte informado. A tabela preserva as perguntas da triagem inicial. Os resultados atualizados por edição vêm depois dela. As fichas abaixo registram o que se conseguiu ler, incluindo amostras de textos e páginas de catálogo, e delimitam as lacunas restantes.
 
-**Consultas de 30 e 31/12/2026, pelo relógio da instância.** As datas da obra e o idioma de partida seguem a fila bibliográfica. As datas das fichas pertencem às versões indicadas. Quando não se identifica ISBN, DOI, edição impressa de base, tradutor ou licença, o campo fica sem confirmação. O acesso gratuito a uma página ou amostra não garante acesso à obra inteira. Os termos de uso dizem respeito apenas à versão citada. Não incorporamos os arquivos nem emitimos aprovação por vínculo.
+**Consultas de 30/12/2026 a 01/01/2027, pelo relógio da instância.** As datas da obra e o idioma de partida seguem a fila bibliográfica. As datas das fichas pertencem às versões indicadas. Quando não se identifica ISBN, DOI, edição impressa de base, tradutor ou licença, o campo fica sem confirmação. O acesso gratuito a uma página ou amostra não garante acesso à obra inteira. Os termos de uso dizem respeito apenas à versão citada. Não incorporamos os arquivos nem emitimos aprovação por vínculo.
 
 Os níveis F (fundamental), C (complementar) e P (pesquisa avançada) indicam a função a investigar. Não são exigências de leitura. Mesmo no nível F, manter a atividade autônoma até haver alternativa gratuita confirmada.
 
@@ -189,6 +189,32 @@ Em I.ii, §§2–3, distinguir a existência de um acordo universal de sua sufic
 [An Enquiry Concerning Human Understanding](https://www.gutenberg.org/cache/epub/9662/pg9662-images.html), inglês, sem tradução. O arquivo identifica como fonte a coletânea de L. A. Selby-Bigge, segunda edição, 1902, que remete à edição póstuma de 1777. [Registro 9662](https://www.gutenberg.org/ebooks/9662) de 01/01/2006, atualizado em 30/01/2021. Não retroagir o título dessa versão à primeira publicação.
 
 Em IV, parte I, §§20–27, reconstruir o vínculo entre questões de fato e inferência causal. Na parte II, §§28–33, testar se apelar ao sucesso passado da experiência pressupõe a semelhança que se procura justificar. Em V, parte I, §36, perguntar o que o hábito explica e qual premissa dedutiva continuaria faltando.
+
+**Outra edição inglesa, consultada em 01/01/2027.** As [notas de Peter Millican](https://davidhume.org/texts/e/notes) em *Hume Texts Online* identificam a primeira publicação como *Philosophical Essays Concerning Human Understanding* (Londres, Andrew Millar, 1748). O título *An Enquiry Concerning Human Understanding* data de 1758. A edição digital segue o texto de 1777, com intervenções indicadas nas notas. Consulta gratuita. Não foi confirmada licença de republicação do trabalho editorial.
+
+**Como localizar a passagem.** Conferimos o início de 29 parágrafos nas duas transcrições. A coluna da esquerda usa a numeração do Gutenberg. A da direita usa a seção e o parágrafo de *Hume Texts Online*. A correspondência serve à localização e não atesta identidade em cada palavra ou nota.
+
+| Gutenberg 9662 | [Seção IV](https://davidhume.org/texts/e/4) e [seção V](https://davidhume.org/texts/e/5) |
+|---|---|
+| IV, parte I, §20 | E 4.1 |
+| IV, parte I, §21 | E 4.2–3 |
+| IV, parte I, §22 | E 4.4 |
+| IV, parte I, §23 | E 4.5–6 |
+| IV, parte I, §24 | E 4.7–8 |
+| IV, parte I, §25 | E 4.9–11 |
+| IV, parte I, §26 | E 4.12 |
+| IV, parte I, §27 | E 4.13 |
+| IV, parte II, §28 | E 4.14–15 |
+| IV, parte II, §29 | E 4.16 |
+| IV, parte II, §30 | E 4.17–19 |
+| IV, parte II, §31 | E 4.20 |
+| IV, parte II, §32 | E 4.21 |
+| IV, parte II, §33 | E 4.22–23 |
+| V, parte I, §34 | E 5.1–2 |
+| V, parte I, §35 | E 5.3–4 |
+| V, parte I, §36 | E 5.5–6 |
+
+Para uma leitura curta, começar em E 4.18 (SBN 35). Por que uma mudança no curso da natureza seria concebível? Em E 4.19 (SBN 35–36), identificar a suposição usada na tentativa de justificar pela experiência a confiança na experiência. Ambos estão no §30. Voltar ao exemplo de um caso e cem casos em E 4.20 (§31) e comparar com a explicação pelo costume em E 5.5–6 (§36). Os [comentários sobre indução](../BIBLIOGRAPHY_RESEARCH.md#indução-e-justificação) oferecem reconstruções a discutir. Falta conferir uma tradução portuguesa da obra.
 
 ### Thomas Nagel · `perspectiva`
 

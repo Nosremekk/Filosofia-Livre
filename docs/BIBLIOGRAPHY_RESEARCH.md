@@ -94,6 +94,16 @@ Na leitura de 31/12/2026, o §15.3, pp. 60–61, diferencia o domínio de um pre
 
 **Autoria e tradução, `autoria`.** Os [quatro registros da Library of Congress](research/EDICOES.md#paulin-j-hountondji--autoria) distinguem o livro francês de 1977, duas publicações inglesas de 1983 e a segunda edição de Indiana de 1996. Atribuir a tradução a Henri Evans com colaboração de Jonathan Rée e a introdução a Abiola Irele, segundo os catálogos. A comparação dos argumentos por capítulo aguarda exemplar.
 
+### Indução e justificação
+
+**Consulta de 01/01/2027 · `inducao`.** A [concordância das duas edições inglesas de Hume](research/EDICOES.md#david-hume--inducao) permite testar três interpretações com a [aula do alarme](PILOTO.md#indução-e-o-segundo-alarme). Os comentários são candidatos. Nenhum deles constitui tradução da *Investigação*.
+
+- **Reconstruir a objeção.** Elliott Sober, [A tese céptica de Hume acerca da indução](https://criticanarede.com/epi_hume.html), tradução de Faustino Vaz. Em “O argumento de Hume”, Sober explicita a uniformidade da natureza como premissa. Comparar a previsão sobre o próximo caso com a generalização sobre todos os casos. Que passo, além de apontar a ausência de implicação dedutiva, sustenta a conclusão cética? A página da *Crítica* traz 17/11/2004 e remete a *Core Questions in Philosophy* (Prentice Hall, 2008). Falta identificar a edição efetivamente traduzida.
+- **Distinguir dois sentidos de circularidade.** Leah Henderson, [The Problem of Induction](https://plato.stanford.edu/archives/fall2026/entries/induction-problem/), *Stanford Encyclopedia of Philosophy*, arquivo do outono de 2026, publicado em 21/03/2018 e revisto em 22/11/2022, §§2 e 4.1. Compare pressupor como premissa aquilo que se quer provar com usar a própria regra de inferência para defender a confiabilidade dela. A segunda estratégia é controversa. Peça ao leitor que identifique qual dificuldade atinge sua defesa da previsão e explique por quê.
+- **Examinar uma resposta.** Eduardo Castro, [Uma solução para o problema da indução](https://criticanarede.com/inducao.html), *Crítica*, 05/06/2022. No argumento inicial, inspirado em Armstrong, a hipótese de uma lei procura explicar a regularidade observada. Compare a força dessa hipótese com a de uma explicação concorrente. Justificar a inferência para a melhor explicação é parte do problema. O exemplo de um aparelho sujeito a desgaste exige também especificar condições de funcionamento.
+
+A SEP estava acessível gratuitamente, sem permissão de republicação confirmada. Os [termos da Crítica](https://criticanarede.com/submissoes.html) permitem leitura, impressão e armazenamento gratuitos e proíbem reprodução impressa ou eletrônica. Conservar apenas os links e as perguntas autorais.
+
 ### Pesquisa medieval complementar
 
 A opção 5 da Part II do [programa de Cambridge de 2026–27](CURRICULAR_RESEARCH.md), pp. 15–16, orientou duas investigações. A primeira trata de liberdade da vontade e a segunda, de felicidade e amor. Os registros abaixo documentam consultas de 31/12/2026, revistas em 01/01/2027. Ficam fora dos 28 vínculos. O material de referência foi lido em inglês. O árabe e o hebraico ainda exigem cotejo.
@@ -149,7 +159,7 @@ Os sete endereços do §3 foram bloqueados na primeira tentativa em 30/12/2026. 
 - [Perseus Digital Library](https://www.perseus.tufts.edu/) — submeter o confronto de Mênon 71d–73d e as duas passagens de Críton a um segundo leitor. Conservar os créditos e avisos de cada arquivo.
 - [Project Gutenberg](https://www.gutenberg.org/) — investigar versões de Confissões e Meditações. Identificar exemplar digitalizado, tradutor, idioma e jurisdição dos avisos antes de avaliar o uso no Brasil.
 - [Marxists Internet Archive](https://www.marxists.org/) — cotejar as duas traduções inglesas da seção sobre trabalho estranhado. Distinguir termos da transcrição, organização dos manuscritos e permissão relativa à tradução.
-- [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) — contextualizar o problema da indução e o debate sobre justificação. Preferir versão arquivada datada, com autoria, revisão e referências secundárias. Retornar às seções IV e V de Hume.
-- [Internet Encyclopedia of Philosophy](https://iep.utm.edu/) — contrastar definições de validade após conferir autor e política editorial. Comparar o alcance da definição com o recorte de Aristóteles.
+- [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) — confrontar a distinção de Henderson (§4.1) com uma defesa publicada da circularidade de regra. Identificar os limites da defesa antes de levá-la à aula.
+- [Internet Encyclopedia of Philosophy](https://iep.utm.edu/) — acompanhar a substituição solicitada do verbete anônimo sobre validade e verificar autoria e data de eventual revisão.
 - [PhilPapers](https://philpapers.org/) — procurar respostas ao artigo de Nagel e estudos sobre tradução em Frege. Confirmar metadados, DOI e acesso no periódico ou editora. A indexação não garante qualidade.
 - [Trans/Form/Ação](https://www.scielo.br/j/trans/) — investigar artigos sobre etnofilosofia, crítica da modernidade e pensamento brasileiro. Examinar argumento, fontes, recorte, licença e pertinência de cada artigo antes de vinculá-lo a uma atividade.
